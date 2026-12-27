@@ -1,0 +1,13 @@
+# Bepul Render 15 daqiqa so'rovsiz qolsa uxlaydi. Bot o'zini o'zi ham uyg'otadi,
+# bu esa zaxira: Settings -> Variables -> KEEPALIVE_URL (masalan https://vocab-bot.onrender.com)
+name: keepalive
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    if: ${{ vars.KEEPALIVE_URL != '' }}
+    steps:
+      - run: curl -fsS -m 60 --retry 3 "${{ vars.KEEPALIVE_URL }}/health" || true

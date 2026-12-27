@@ -236,6 +236,10 @@ async def api_tts(request: web.Request) -> web.StreamResponse:
                                            "Cache-Control": "private, max-age=604800"})
 
 
+async def health(request: web.Request) -> web.Response:
+    return web.Response(text="ok")
+
+
 async def index(request: web.Request) -> web.FileResponse:
     return web.FileResponse(STATIC_DIR / "index.html",
                             headers={"Cache-Control": "no-cache"})
@@ -253,6 +257,7 @@ def create_app(db: DB, bot_token: str, default_tz: str,
     app[TZ_KEY] = default_tz
     app[TTS_DIR_KEY] = tts_dir or Path(db_dir_default())
     app.router.add_get("/", index)
+    app.router.add_get("/health", health)
     app.router.add_get("/api/state", api_state)
     app.router.add_post("/api/settings", api_settings)
     app.router.add_post("/api/session", api_session)

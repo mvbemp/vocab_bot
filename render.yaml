@@ -1,0 +1,17 @@
+# Render Blueprint: bepul web-servis (kartasiz).
+# Render -> New -> Blueprint -> shu repo. BOT_TOKEN va BACKUP_CHAT_ID ni so'raydi.
+services:
+  - type: web
+    name: vocab-bot
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: BACKUP_CHAT_ID
+        sync: false
+      - key: DEFAULT_TZ
+        value: Asia/Tashkent

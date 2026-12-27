@@ -69,6 +69,23 @@ pytest -q
 
 Server sifatida Ubuntu 22.04/24.04 VPS misol qilib olingan. Quyidagi ikki usuldan birini tanlang.
 
+### Bepul va kartasiz: Render + bazani Telegram kanalida saqlash ⭐
+
+Render'ning bepul rejasida disk vaqtinchalik, shuning uchun baza **yopiq Telegram kanalida**
+saqlanadi: bot har daqiqada (o'zgarish bo'lsa) mahkamlangan xabardagi faylni yangilaydi,
+qayta ishga tushganda o'sha yerdan tiklaydi, kuniga bir nusxani tarix uchun qoldiradi.
+
+1. Telegram'da **yopiq kanal** yarating va botni unga **admin** qiling — bot kanalga
+   `BACKUP_CHAT_ID=-100...` deb yozadi.
+2. https://render.com ga GitHub orqali kiring → **New → Blueprint** → shu repo.
+   So'ralganda `BOT_TOKEN` va `BACKUP_CHAT_ID` ni kiriting. Qolgani (`render.yaml`) avtomatik.
+3. Tayyor: bot webhook rejimida ishlaydi, Telegram xabari kelsa uxlab qolgan servisni uyg'otadi,
+   bot har 10 daqiqada o'zini ham uyg'otib turadi. Zaxira sifatida GitHub Actions
+   (`.github/workflows/keepalive.yml`) — repo *Settings → Variables* ga `KEEPALIVE_URL` qo'shing.
+
+Bot bir vaqtda faqat bitta joyda ishlashi kerak: Render'da ishga tushgach, lokal nusxa
+webhook'ni ko'rib, bazaga tegmasdan o'zi to'xtaydi.
+
 ### Bepul: shu kompyuterning o'zida doimiy ishlatish (macOS)
 
 ```bash
