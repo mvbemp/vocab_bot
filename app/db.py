@@ -10,7 +10,7 @@ from typing import Iterator
 
 from . import srs
 
-LEVELS = ["A1", "A2", "B1", "B2"]
+LEVELS = ["A1", "A2", "B1", "B2", "C1"]
 GLOBAL_OWNER = 0
 
 SCHEMA = """

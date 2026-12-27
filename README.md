@@ -3,7 +3,7 @@
 Ingliz tili so'zlarini **intervalli takrorlash** usulida yodlatadigan Telegram bot.
 So'z o'rganilgan kundan **1, 2, 7 va 30 kun** o'tib takrorlanadi.
 
-- Darajalar: A1, A2, B1, B2 (har birida 150+ so'z, jami 669 ta)
+- Darajalar: A1, A2, B1, B2, C1 (har birida 240+ so'z, jami 1608 ta)
 - Kunlik eslatma va 20:00 dagi qo'shimcha eslatma
 - `/add` orqali o'z so'zlaringizni qo'shish
 - Statistika: yodlangan so'zlar, jarayondagi so'zlar, ketma-ket kunlar
