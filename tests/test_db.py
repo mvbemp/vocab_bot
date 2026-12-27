@@ -152,3 +152,38 @@ def test_review_in_two_places_counted_once():
     assert db.answer(s_app, 1, 0, "known", d1)
     assert db.get_session(s_app)["correct"] == 0  # qayta hisoblanmadi
     assert db.get_user_word(1, 1)["stage"] == 2
+
+
+def test_reminder_retried_after_network_error():
+    import asyncio
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+
+    from aiogram.exceptions import TelegramNetworkError
+    from aiogram.methods import SendMessage
+
+    from app.scheduler import process_user
+
+    class Bot:
+        def __init__(self):
+            self.fail, self.sent = True, []
+
+        async def send_message(self, chat_id, text, **kw):
+            if self.fail:
+                raise TelegramNetworkError(SendMessage(chat_id=chat_id, text=text), "Request timeout error")
+            self.sent.append(text)
+
+    db = DB(":memory:")
+    db.seed_words([{"word": "apple", "transcription": "", "translation_uz": "olma",
+                    "example_en": "", "example_uz": "", "level": "A1"}])
+    db.ensure_user(1)
+    db.update_user(1, level="A1", onboarded=1, remind_time="19:00")
+    now = datetime(2026, 12, 27, 19, 0, tzinfo=ZoneInfo("Asia/Tashkent"))
+    bot = Bot()
+    assert asyncio.run(process_user(bot, db, db.get_user(1), "20:00", now)) is None
+    assert db.get_user(1)["last_morning_sent"] is None  # belgi qaytarildi
+    bot.fail = False
+    later = now.replace(minute=3)
+    assert asyncio.run(process_user(bot, db, db.get_user(1), "20:00", later)) == "morning"
+    assert len(bot.sent) == 1 and db.get_user(1)["last_morning_sent"] == "2026-12-27"
+    assert asyncio.run(process_user(bot, db, db.get_user(1), "20:00", later)) is None  # takror yo'q

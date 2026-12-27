@@ -7,6 +7,8 @@ cd "$(dirname "$0")/.."
 DIR="$PWD"; LABEL=uz.vocabbot
 PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
 launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
+# bootout asinxron: xizmat to'liq to'xtaguncha kutamiz (aks holda bootstrap "I/O error" beradi)
+for _ in $(seq 1 30); do launchctl print "gui/$(id -u)/$LABEL" >/dev/null 2>&1 || break; sleep 0.5; done
 if [ "$1" = "remove" ]; then rm -f "$PLIST"; echo "Xizmat o'chirildi."; exit 0; fi
 mkdir -p "$HOME/Library/LaunchAgents" storage
 cat > "$PLIST" <<PL
@@ -26,5 +28,9 @@ cat > "$PLIST" <<PL
 </plist>
 PL
 plutil -lint "$PLIST" >/dev/null
-launchctl bootstrap "gui/$(id -u)" "$PLIST"
+for i in 1 2 3; do
+  launchctl bootstrap "gui/$(id -u)" "$PLIST" 2>/dev/null && break
+  [ $i = 3 ] && { echo "Xizmatni ishga tushirib bo'lmadi"; exit 1; }
+  sleep 2
+done
 echo "Xizmat ishga tushdi. Log: $DIR/storage/bot.log"

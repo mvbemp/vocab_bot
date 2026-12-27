@@ -15,7 +15,7 @@ from . import texts as T
 from .progress import progress
 from .common import local_now, today_plan
 from .db import DB
-from .safe_send import safe_send
+from .safe_send import RETRY, send
 
 log = logging.getLogger(__name__)
 
@@ -43,12 +43,25 @@ async def process_user(bot: Bot, db: DB, user, evening_time: str, now: datetime 
     day = now.date()
     due, new = today_plan(db, uid, day)
 
+    prev = {"last_morning_sent": user["last_morning_sent"],
+            "last_evening_sent": user["last_evening_sent"]}
+
+    async def deliver(text: str, claimed: list[str]) -> bool:
+        status = await send(bot, db, uid, text, reply_markup=K.start_today())
+        if status == RETRY:
+            # Internet yoki Telegram vaqtincha ishlamadi: belgini qaytaramiz, eslatma yo'qolmaydi.
+            for field in claimed:
+                db.release_reminder(uid, field, day, prev[field])
+        return status == "ok"
+
     if "morning" in kinds:
         if not db.claim_reminder(uid, "last_morning_sent", day):
             return None
+        claimed = ["last_morning_sent"]
         if "evening" in kinds:
             # Bot kechgacha ishlamagan bo'lsa: bitta eslatma yetarli.
             db.claim_reminder(uid, "last_evening_sent", day)
+            claimed.append("last_evening_sent")
         if due + new == 0:
             return None
         text = T.REMIND_MORNING.format(due=due, new=new)
@@ -59,15 +72,13 @@ async def process_user(bot: Bot, db: DB, user, evening_time: str, now: datetime 
             wk = progress(db, uid, day - timedelta(days=1), days=7)["this_week"]
             if wk["learned"] or wk["reviewed"]:
                 text += T.REMIND_WEEKLY.format(**wk)
-        ok = await safe_send(bot, db, uid, text, reply_markup=K.start_today())
-        return "morning" if ok else None
+        return "morning" if await deliver(text, claimed) else None
 
     if not db.claim_reminder(uid, "last_evening_sent", day):
         return None
     if due + new == 0:
         return None
-    ok = await safe_send(bot, db, uid, T.REMIND_EVENING.format(due=due, new=new),
-                         reply_markup=K.start_today())
+    ok = await deliver(T.REMIND_EVENING.format(due=due, new=new), ["last_evening_sent"])
     return "evening" if ok else None
 
 

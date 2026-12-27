@@ -215,6 +215,13 @@ class DB:
         )
         return cur.rowcount == 1
 
+    def release_reminder(self, user_id: int, field: str, day: date, previous: str | None) -> None:
+        """Yuborilmay qolgan eslatmaning belgisini qaytaradi — keyingi daqiqada qayta urinadi."""
+        if field not in ("last_morning_sent", "last_evening_sent"):
+            raise ValueError(field)
+        self.conn.execute(f"UPDATE users SET {field} = ? WHERE user_id = ? AND {field} = ?",
+                          (previous, user_id, day.isoformat()))
+
     # ---------- kunlik hisob ----------
     def learned_today(self, user_id: int, day: date) -> int:
         return self.conn.execute(
