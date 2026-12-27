@@ -69,6 +69,19 @@ pytest -q
 
 Server sifatida Ubuntu 22.04/24.04 VPS misol qilib olingan. Quyidagi ikki usuldan birini tanlang.
 
+### Bepul: shu kompyuterning o'zida doimiy ishlatish (macOS)
+
+```bash
+brew install cloudflared
+scripts/install_service.sh          # o'chirish: scripts/install_service.sh remove
+```
+
+Bot macOS xizmati bo'lib ishlaydi: kompyuter yoqilganda o'zi ishga tushadi, to'xtab qolsa
+20 soniyada qayta yonadi, ishlayotganda kompyuter uyquga ketmaydi. Mini App uchun bepul
+Cloudflare tunnel ochiladi; uning manzili har qayta ishga tushganda o'zgaradi, lekin bot
+yangi manzilni "📱 Ilova" tugmasiga o'zi ulaydi. Kompyuter o'chsa yoki internet uzilsa, bot ham
+to'xtaydi — butunlay mustaqil ishlashi uchun quyidagi server usulini tanlang.
+
 ### Bepul server: Oracle Cloud "Always Free" + bitta buyruq
 
 1. https://www.oracle.com/cloud/free/ da akkaunt oching (karta faqat tasdiqlash uchun, pul yechilmaydi).
