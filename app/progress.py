@@ -14,11 +14,11 @@ ACHIEVEMENTS = [
     ("w100", "📘", "100 ta so'z", "words", 100),
     ("w300", "📚", "300 ta so'z", "words", 300),
     ("w1000", "🏛", "1000 ta so'z", "words", 1000),
-    ("m10", "🎓", "10 ta so'z to'liq yodlandi", "mastered", 10),
-    ("m100", "🧠", "100 ta so'z to'liq yodlandi", "mastered", 100),
-    ("s3", "🔥", "3 kun ketma-ket", "best_streak", 3),
-    ("s7", "⚡", "7 kun ketma-ket", "best_streak", 7),
-    ("s30", "🏆", "30 kun ketma-ket", "best_streak", 30),
+    ("m10", "🎓", "10 ta yodlangan", "mastered", 10),
+    ("m100", "🧠", "100 ta yodlangan", "mastered", 100),
+    ("s3", "🔥", "3 kun to'xtovsiz", "best_streak", 3),
+    ("s7", "⚡", "7 kun to'xtovsiz", "best_streak", 7),
+    ("s30", "🏆", "30 kun to'xtovsiz", "best_streak", 30),
 ]
 
 

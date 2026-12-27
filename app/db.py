@@ -356,17 +356,19 @@ class DB:
             )
             if cur.rowcount == 0:
                 return False
+            counts = True
             if result == "learn":
                 self._learn(c, user_id, card["w"], day)
             else:
-                self._review(c, user_id, card["w"], result == "known", day)
+                # So'z shu kuni boshqa joyda (bot/ilova) takrorlangan bo'lsa, qayta hisoblanmaydi.
+                counts = self._review(c, user_id, card["w"], result == "known", day)
             finished = int(idx + 1 >= len(cards))
             c.execute(
                 """UPDATE sessions SET pos = pos + 1, revealed = 0,
                        correct = correct + ?, wrong = wrong + ?, learned = learned + ?,
                        finished = ?
                    WHERE id = ?""",
-                (int(result == "known"), int(result == "unknown"),
+                (int(counts and result == "known"), int(counts and result == "unknown"),
                  int(result == "learn"), finished, session_id),
             )
             return True

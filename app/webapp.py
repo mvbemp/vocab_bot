@@ -18,6 +18,7 @@ from .handlers.add import normalize_word
 from .handlers.session import EXTRA_COUNT, REVIEW_LIMIT, build_cards
 from .handlers.start import parse_time
 from .progress import progress
+from . import tts
 from .words import next_level
 
 log = logging.getLogger(__name__)
@@ -26,6 +27,7 @@ MAX_AGE = 24 * 3600  # initData shuncha soniyadan eski bo'lsa rad etiladi
 DB_KEY = web.AppKey("db", DB)
 TOKEN_KEY = web.AppKey("token", str)
 TZ_KEY = web.AppKey("tz", str)
+TTS_DIR_KEY = web.AppKey("tts_dir", Path)
 
 
 class ApiError(web.HTTPException):
@@ -66,6 +68,7 @@ def _state(db: DB, uid: int) -> dict:
     due, new = today_plan(db, uid, day) if user["onboarded"] else (0, 0)
     st = db.stats(uid, day)
     return {
+        "today": day.isoformat(),
         "onboarded": bool(user["onboarded"]),
         "level": user["level"],
         "daily_new": user["daily_new"],
@@ -74,13 +77,14 @@ def _state(db: DB, uid: int) -> dict:
         "plan": {"due": due, "new": new},
         "stats": st,
         "next_level": next_level(user["level"]) if user["level"] and st["unseen"] == 0 else None,
+        "next_review": (lambda d: d.isoformat() if d else None)(db.next_due_date(uid)),
     }
 
 
 def _card(db: DB, idx: int, card: dict) -> dict:
     w = db.get_word(card["w"])
     return {
-        "idx": idx, "type": card["t"], "dir": card["d"],
+        "idx": idx, "id": w["id"], "type": card["t"], "dir": card["d"],
         "word": w["word"], "transcription": w["transcription"] or "",
         "translation": w["translation_uz"], "example_en": w["example_en"] or "",
         "example_uz": w["example_uz"] or "",
@@ -143,7 +147,14 @@ async def api_session(request: web.Request) -> web.Response:
     if not cards:
         return web.json_response({"sid": None, "cards": [], "state": _state(db, uid)})
     sid = db.create_session(uid, kind, day, cards)
-    return web.json_response({"sid": sid, "cards": [_card(db, i, c) for i, c in enumerate(cards)]})
+    out = [_card(db, i, c) for i, c in enumerate(cards)]
+    items = []
+    for c in out:
+        items.append((c["word"], "word"))
+        if c["example_en"]:
+            items.append((c["example_en"], "example"))
+    tts.warm(request.app[TTS_DIR_KEY], items)
+    return web.json_response({"sid": sid, "cards": out})
 
 
 async def api_answer(request: web.Request) -> web.Response:
@@ -161,8 +172,9 @@ async def api_answer(request: web.Request) -> web.Response:
         raise ApiError(404, "Mashg'ulot topilmadi.")
     day = user_today(db, uid)
     counted = db.answer(sid, uid, idx, result, day)
-    if not counted and (sess["pos"] <= idx and not sess["finished"]):
-        raise ApiError(409, "Bu karta hozir ochiq emas.")
+    if not counted and sess["pos"] <= idx:
+        # Mashg'ulot boshqa joyda (bot yoki boshqa oyna) yangisi bilan almashtirilgan.
+        raise ApiError(409, "Bu mashg'ulot yopilgan. Qaytadan boshlang.")
     sess = db.get_session(sid)
     out = {"counted": counted, "finished": bool(sess["finished"])}
     if sess["finished"]:
@@ -205,16 +217,41 @@ async def api_progress(request: web.Request) -> web.Response:
     return web.json_response(progress(db, uid, user_today(db, uid), days=30))
 
 
+async def api_tts(request: web.Request) -> web.StreamResponse:
+    uid = _user_id(request)
+    db = request.app[DB_KEY]
+    kind = request.query.get("k", "word")
+    try:
+        wid = int(request.query.get("w", ""))
+    except ValueError:
+        raise ApiError(400, "Noto'g'ri so'rov.")
+    w = db.get_word(wid)
+    if not w or w["owner_id"] not in (GLOBAL_OWNER, uid) or kind not in tts.RATES:
+        raise ApiError(404, "Topilmadi.")
+    text = w["example_en"] if kind == "example" else w["word"]
+    path = await tts.synthesize(request.app[TTS_DIR_KEY], text, kind)
+    if not path:
+        raise ApiError(503, "Ovoz hozircha mavjud emas.")
+    return web.FileResponse(path, headers={"Content-Type": "audio/mpeg",
+                                           "Cache-Control": "private, max-age=604800"})
+
+
 async def index(request: web.Request) -> web.FileResponse:
     return web.FileResponse(STATIC_DIR / "index.html",
                             headers={"Cache-Control": "no-cache"})
 
 
-def create_app(db: DB, bot_token: str, default_tz: str) -> web.Application:
+def db_dir_default() -> str:
+    return str(Path(__file__).resolve().parent.parent / "storage" / "tts")
+
+
+def create_app(db: DB, bot_token: str, default_tz: str,
+               tts_dir: Path | None = None) -> web.Application:
     app = web.Application(client_max_size=64 * 1024)
     app[DB_KEY] = db
     app[TOKEN_KEY] = bot_token
     app[TZ_KEY] = default_tz
+    app[TTS_DIR_KEY] = tts_dir or Path(db_dir_default())
     app.router.add_get("/", index)
     app.router.add_get("/api/state", api_state)
     app.router.add_post("/api/settings", api_settings)
@@ -222,6 +259,7 @@ def create_app(db: DB, bot_token: str, default_tz: str) -> web.Application:
     app.router.add_post("/api/answer", api_answer)
     app.router.add_post("/api/add", api_add)
     app.router.add_get("/api/progress", api_progress)
+    app.router.add_get("/api/tts", api_tts)
     return app
 
 

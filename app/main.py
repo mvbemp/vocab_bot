@@ -1,4 +1,5 @@
 import asyncio
+from pathlib import Path
 import logging
 from typing import Any, Awaitable, Callable
 
@@ -58,7 +59,8 @@ async def main() -> None:
     dp.include_routers(menu.router, start.router, add.router, session.router, misc.router)
 
     await bot.set_my_commands([BotCommand(command=c, description=d) for c, d in T.COMMANDS])
-    web_runner = await start_web(create_app(db, cfg.bot_token, cfg.default_tz),
+    tts_dir = Path(cfg.db_path).parent / "tts"
+    web_runner = await start_web(create_app(db, cfg.bot_token, cfg.default_tz, tts_dir),
                                  cfg.webapp_host, cfg.webapp_port)
     if cfg.webapp_url.startswith("https://"):
         K.WEBAPP_URL = cfg.webapp_url + "/"

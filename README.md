@@ -13,7 +13,8 @@ So'z o'rganilgan kundan **1, 2, 7 va 30 kun** o'tib takrorlanadi.
   shu hafta va o'tgan hafta taqqoslanishi, eng uzun seriya, yutuqlar (🌱 birinchi so'z … 🏆 30 kun ketma-ket).
   Dushanba kungi eslatmaga o'tgan haftaning qisqa hisoboti qo'shiladi
 - **📱 Mini App** — kartochkalarni Telegram ichida ochiladigan chiroyli ilovada o'rganish
-  (so'zni ovoz chiqarib aytadi). Bot bilan bir xil baza: qayerda o'rgansangiz ham natija bitta
+  Bot bilan bir xil baza: qayerda o'rgansangiz ham natija bitta
+- **🔊 Tabiiy talaffuz**: so'z (oddiy va sekin) hamda misol gap neyron ovoz bilan o'qiladi
 
 Texnologiyalar: Python 3.11+, aiogram 3, SQLite, APScheduler.
 
@@ -140,6 +141,7 @@ sqlite3 storage/bot.db ".backup 'backup-$(date +%F).db'"
 | `WEBAPP_URL`   | —                 | Mini App'ning HTTPS manzili (bo'sh bo'lsa ilova o'chiq) |
 | `WEBAPP_HOST`  | `127.0.0.1`       | Mini App serveri tinglaydigan manzil (Docker'da `0.0.0.0`) |
 | `WEBAPP_PORT`  | `8080`            | Mini App serveri porti      |
+| `TTS_VOICE`    | `en-US-AvaNeural` | Talaffuz ovozi              |
 
 ## 📱 Mini App (Telegram ichidagi ilova)
 
@@ -165,6 +167,14 @@ cloudflared tunnel --url http://127.0.0.1:8080
 
 U bergan `https://....trycloudflare.com` manzilini `WEBAPP_URL` ga yozing. Bu manzil har safar
 o'zgaradi, shuning uchun doimiy ishlatishga domen kerak.
+
+### Talaffuz
+
+Ovoz [edge-tts](https://github.com/rany2/edge-tts) orqali (Microsoft neyron ovozi, `en-US-AvaNeural`)
+yaratiladi va `storage/tts/` papkasida keshlanadi — har bir so'z bir marta yaratiladi.
+Mashg'ulot boshlanganda kartalar ovozi fonda oldindan tayyorlanadi. Ovozni `.env` dagi
+`TTS_VOICE` bilan almashtirish mumkin (masalan `en-GB-SoniaNeural`). Xizmat ishlamasa, ilova
+telefonning o'z ovoziga o'tadi. Ovoz yaratish uchun so'z va misol gap matni Microsoft xizmatiga yuboriladi.
 
 Xavfsizlik: har bir so'rov Telegram bergan `initData` imzosi bilan (bot tokeni orqali)
 tekshiriladi, 24 soatdan eski imzo rad etiladi. Ilovani Telegram'dan tashqarida ochib
@@ -212,6 +222,7 @@ app/
   keyboards.py    tugmalar
   webapp.py       Mini App serveri va API
   progress.py     shaxsiy rivojlanish statistikasi
+  tts.py          talaffuz (neyron ovoz + kesh)
   handlers/       buyruqlar va tugmalar
 data/words.json   so'zlar bazasi
 webapp/           Mini App sahifasi (index.html)

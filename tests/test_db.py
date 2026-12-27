@@ -134,3 +134,21 @@ def test_custom_word(db):
     assert db.find_word("serendipity", U2) is None
     # Shaxsiy so'z kunlik yangi so'zlar limitiga kirmaydi.
     assert db.remaining_new(U1, D0) == 5
+
+
+def test_review_in_two_places_counted_once():
+    from datetime import date, timedelta
+    db = DB(":memory:")
+    db.seed_words([{"word": "apple", "transcription": "", "translation_uz": "olma",
+                    "example_en": "", "example_uz": "", "level": "A1"}])
+    db.ensure_user(1)
+    d0 = date(2026, 1, 1)
+    db.learn(1, 1, d0)
+    d1 = d0 + timedelta(days=1)
+    cards = [{"w": 1, "t": "rev", "d": "en"}]
+    s_bot = db.create_session(1, "today", d1, cards)
+    assert db.answer(s_bot, 1, 0, "known", d1)
+    s_app = db.create_session(1, "today", d1, cards)  # eski ro'yxat bilan boshqa joyda
+    assert db.answer(s_app, 1, 0, "known", d1)
+    assert db.get_session(s_app)["correct"] == 0  # qayta hisoblanmadi
+    assert db.get_user_word(1, 1)["stage"] == 2

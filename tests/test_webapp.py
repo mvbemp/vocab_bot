@@ -139,3 +139,36 @@ def test_progress_endpoint_tracks_activity():
         other = await (await c.get("/api/progress", headers=h(2))).json()
         assert other["total_words"] == 0  # boshqa foydalanuvchiniki ko'rinmaydi
     run(t)
+
+
+def test_closed_session_rejected():
+    async def t(c, db):
+        await c.post("/api/settings", headers=h(1), json={"level": "A1", "daily_new": 5})
+        old = await (await c.post("/api/session", headers=h(1), json={"kind": "today"})).json()
+        await c.post("/api/session", headers=h(1), json={"kind": "today"})  # masalan, botda boshlandi
+        r = await c.post("/api/answer", headers=h(1), json={"sid": old["sid"], "idx": 0, "result": "learn"})
+        assert r.status == 409
+    run(t)
+
+
+def test_tts_access(monkeypatch, tmp_path):
+    from app import tts
+
+    async def fake(cache_dir, text, kind):
+        p = tmp_path / f"{kind}.mp3"
+        p.write_bytes(b"ID3" + text.encode())
+        return p
+    monkeypatch.setattr(tts, "synthesize", fake)
+    monkeypatch.setattr(tts, "warm", lambda *a: None)
+
+    async def t(c, db):
+        await c.post("/api/settings", headers=h(1), json={"level": "A1"})
+        await c.post("/api/add", headers=h(1), json={"word": "sunrise", "translation": "tong", "example": "Nice sunrise."})
+        own = db.find_word("sunrise", 1)["id"]
+        r = await c.get(f"/api/tts?w={own}&k=example", headers=h(1))
+        assert r.status == 200 and (await r.read()).endswith(b"Nice sunrise.")
+        assert (await c.get(f"/api/tts?w={own}&k=word", headers=h(2))).status == 404  # birovning so'zi
+        assert (await c.get("/api/tts?w=1&k=word", headers=h(2))).status == 200
+        assert (await c.get("/api/tts?w=1&k=hack", headers=h(1))).status == 404
+        assert (await c.get("/api/tts?w=1&k=word")).status == 401
+    run(t)
