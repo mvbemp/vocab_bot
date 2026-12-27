@@ -51,6 +51,8 @@ async def _finish_time(bot: Bot, db: DB, user_id: int, mode: str) -> None:
                                   time=user["remind_time"]),
             reply_markup=K.start_today(),
         )
+        if K.open_app():
+            await bot.send_message(user_id, T.WEBAPP_HINT, reply_markup=K.open_app())
     else:
         await bot.send_message(user_id, T.SAVED + "\n\n" + _settings_text(user),
                                reply_markup=K.settings_menu())
@@ -62,6 +64,8 @@ async def cmd_start(message: Message, db: DB, state: FSMContext):
     user = db.get_user(message.from_user.id)
     if user and user["onboarded"]:
         await message.answer(T.WELCOME_BACK, reply_markup=K.main_menu())
+        if K.open_app():
+            await message.answer(T.WEBAPP_HINT, reply_markup=K.open_app())
         return
     await message.answer(T.WELCOME)
     await message.answer(T.ASK_LEVEL, reply_markup=K.levels("ob"))

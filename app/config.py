@@ -14,6 +14,9 @@ class Config:
     db_path: str
     default_tz: str
     evening_time: str
+    webapp_url: str
+    webapp_host: str
+    webapp_port: int
 
 
 def load_config() -> Config:
@@ -32,4 +35,7 @@ def load_config() -> Config:
         db_path=db_path,
         default_tz=os.getenv("DEFAULT_TZ", "Asia/Tashkent"),
         evening_time=os.getenv("EVENING_TIME", "20:00"),
+        webapp_url=os.getenv("WEBAPP_URL", "").strip().rstrip("/"),
+        webapp_host=os.getenv("WEBAPP_HOST", "127.0.0.1"),
+        webapp_port=int(os.getenv("WEBAPP_PORT", "8080")),
     )

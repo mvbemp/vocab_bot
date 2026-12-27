@@ -26,3 +26,5 @@ async def cmd_help(message: Message, db: DB | None = None):
     user = db.get_user(message.from_user.id) if db else None
     kb = K.main_menu() if user and user["onboarded"] else None
     await message.answer(T.HELP, reply_markup=kb)
+    if K.open_app():
+        await message.answer(T.WEBAPP_HINT, reply_markup=K.open_app())

@@ -1,5 +1,9 @@
 from aiogram.types import InlineKeyboardButton as B
-from aiogram.types import InlineKeyboardMarkup, KeyboardButton, ReplyKeyboardMarkup
+from aiogram.types import (InlineKeyboardButton, InlineKeyboardMarkup, KeyboardButton,
+                           ReplyKeyboardMarkup, WebAppInfo)
+
+# main.py ishga tushganda to'ldiradi (WEBAPP_URL berilgan bo'lsa)
+WEBAPP_URL = ""
 
 from . import texts as T
 from .db import LEVELS
@@ -90,3 +94,11 @@ def main_menu() -> ReplyKeyboardMarkup:
         resize_keyboard=True,
         is_persistent=True,
     )
+
+
+def open_app() -> InlineKeyboardMarkup | None:
+    """Mini App'ni ochadigan tugma (ilova ulanmagan bo'lsa None)."""
+    if not WEBAPP_URL:
+        return None
+    return InlineKeyboardMarkup(inline_keyboard=[[
+        InlineKeyboardButton(text=T.WEBAPP_BUTTON, web_app=WebAppInfo(url=WEBAPP_URL))]])

@@ -9,6 +9,8 @@ So'z o'rganilgan kundan **1, 2, 7 va 30 kun** o'tib takrorlanadi.
 - Takrorlash vaqti kelganda har kuni o'zi eslatadi (tanlangan vaqtda), mashg'ulot bajarilmagan bo'lsa 20:00 da yana eslatadi
 - `/add` orqali o'z so'zlaringizni qo'shish
 - Statistika: yodlangan so'zlar, jarayondagi so'zlar, ketma-ket kunlar
+- **📱 Mini App** — kartochkalarni Telegram ichida ochiladigan chiroyli ilovada o'rganish
+  (so'zni ovoz chiqarib aytadi). Bot bilan bir xil baza: qayerda o'rgansangiz ham natija bitta
 
 Texnologiyalar: Python 3.11+, aiogram 3, SQLite, APScheduler.
 
@@ -132,6 +134,38 @@ sqlite3 storage/bot.db ".backup 'backup-$(date +%F).db'"
 | `DB_PATH`      | `storage/bot.db`  | SQLite fayli                |
 | `DEFAULT_TZ`   | `Asia/Tashkent`   | Yangi foydalanuvchilarning vaqt mintaqasi |
 | `EVENING_TIME` | `20:00`           | Kechki qo'shimcha eslatma   |
+| `WEBAPP_URL`   | —                 | Mini App'ning HTTPS manzili (bo'sh bo'lsa ilova o'chiq) |
+| `WEBAPP_HOST`  | `127.0.0.1`       | Mini App serveri tinglaydigan manzil (Docker'da `0.0.0.0`) |
+| `WEBAPP_PORT`  | `8080`            | Mini App serveri porti      |
+
+## 📱 Mini App (Telegram ichidagi ilova)
+
+Bot ishga tushganda `WEBAPP_PORT` portida kichik veb-server ham ochiladi (`webapp/index.html`
+va `/api/...`). Telegram ilovani faqat **HTTPS** manzil orqali ochadi, shuning uchun:
+
+1. Serveringizga domen ulang va HTTPS bilan `127.0.0.1:8080` ga yo'naltiring. Eng oddiysi — Caddy:
+   ```
+   bot.sizningdomen.uz {
+       reverse_proxy 127.0.0.1:8080
+   }
+   ```
+   Caddy HTTPS sertifikatini o'zi oladi.
+2. `.env` ga `WEBAPP_URL=https://bot.sizningdomen.uz` yozing va botni qayta ishga tushiring.
+3. Bot o'zi chat pastidagi **📱 Ilova** tugmasini o'rnatadi. `/start` va `/help` da ham ilova tugmasi chiqadi.
+
+Domen bo'lmasa, sinab ko'rish uchun vaqtinchalik tunnel:
+
+```bash
+brew install cloudflared            # yoki https://github.com/cloudflare/cloudflared
+cloudflared tunnel --url http://127.0.0.1:8080
+```
+
+U bergan `https://....trycloudflare.com` manzilini `WEBAPP_URL` ga yozing. Bu manzil har safar
+o'zgaradi, shuning uchun doimiy ishlatishga domen kerak.
+
+Xavfsizlik: har bir so'rov Telegram bergan `initData` imzosi bilan (bot tokeni orqali)
+tekshiriladi, 24 soatdan eski imzo rad etiladi. Ilovani Telegram'dan tashqarida ochib
+birovning ma'lumotini ko'rib bo'lmaydi.
 
 ## Buyruqlar
 
@@ -173,8 +207,10 @@ app/
   safe_send.py    botni bloklagan foydalanuvchilarni ushlash
   texts.py        barcha matnlar
   keyboards.py    tugmalar
+  webapp.py       Mini App serveri va API
   handlers/       buyruqlar va tugmalar
 data/words.json   so'zlar bazasi
+webapp/           Mini App sahifasi (index.html)
 tests/            pytest testlari
 deploy/           systemd fayli
 ```

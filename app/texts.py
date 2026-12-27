@@ -52,6 +52,8 @@ MENU_STATS = "📊 Natijalarim"
 MENU_ADD = "➕ So'z qo'shish"
 MENU_SETTINGS = "⚙️ Sozlamalar"
 MENU_HELP = "❓ Yordam"
+WEBAPP_BUTTON = "📱 Ilova"
+WEBAPP_HINT = "📱 Kartochkalarni qulay ilovada ham o'rganishingiz mumkin — natijalar bot bilan bir xil."
 MENU_BUTTONS = {MENU_START, MENU_STATS, MENU_ADD, MENU_SETTINGS, MENU_HELP}
 MENU_HINT = (
     "👇 Pastdagi tugmalardan foydalaning.\n"
