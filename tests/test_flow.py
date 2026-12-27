@@ -13,7 +13,7 @@ from aiogram.types import CallbackQuery, Chat, Message, Update, User
 from app.common import user_today
 from app.config import WORDS_PATH
 from app.db import DB
-from app.handlers import add, misc, session, start
+from app.handlers import add, menu, misc, session, start
 from app.main import UserMiddleware
 from app.safe_send import safe_send
 from app.words import load_words
@@ -71,7 +71,7 @@ def make():
     # db esa har testda yangi (workflow_data orqali almashtiriladi).
     if _DP is None:
         _DP = Dispatcher()
-        _DP.include_routers(start.router, add.router, session.router, misc.router)
+        _DP.include_routers(menu.router, start.router, add.router, session.router, misc.router)
     _DP.workflow_data["db"] = db
     _DP.message.outer_middleware._middlewares.clear()
     _DP.callback_query.outer_middleware._middlewares.clear()
@@ -152,6 +152,14 @@ def test_full_flow():
         await send(dp, bot, "/add")
         await send(dp, bot, "apple")
         assert any("allaqachon" in t or "lug'atda" in t for t in fs.texts()[-1:])
+
+        # Menyu tugmasi so'z qo'shish o'rtasida bosilsa ham ishlaydi va jarayonni bekor qiladi
+        from app import texts as T
+        await send(dp, bot, "/add")
+        await send(dp, bot, T.MENU_STATS)
+        assert "Statistika" in fs.texts()[-1]
+        await send(dp, bot, T.MENU_HELP)
+        assert "Qanday ishlaydi" in fs.texts()[-1]
 
         await send(dp, bot, "/stats")
         assert "Statistika" in fs.texts()[-1]

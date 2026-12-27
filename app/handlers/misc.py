@@ -3,6 +3,7 @@ from aiogram import Router
 from aiogram.filters import Command
 from aiogram.types import Message
 
+from .. import keyboards as K
 from .. import texts as T
 from ..common import user_today
 from ..db import DB
@@ -21,5 +22,7 @@ async def cmd_stats(message: Message, db: DB):
 
 
 @router.message(Command("help"))
-async def cmd_help(message: Message):
-    await message.answer(T.HELP)
+async def cmd_help(message: Message, db: DB | None = None):
+    user = db.get_user(message.from_user.id) if db else None
+    kb = K.main_menu() if user and user["onboarded"] else None
+    await message.answer(T.HELP, reply_markup=kb)

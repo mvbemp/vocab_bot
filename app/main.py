@@ -10,7 +10,7 @@ from aiogram.types import BotCommand, ErrorEvent, TelegramObject
 from . import texts as T
 from .config import WORDS_PATH, load_config
 from .db import DB
-from .handlers import add, misc, session, start
+from .handlers import add, menu, misc, session, start
 from .scheduler import setup_scheduler
 from .words import load_words
 
@@ -52,7 +52,7 @@ async def main() -> None:
     dp.message.outer_middleware(mw)
     dp.callback_query.outer_middleware(mw)
     dp.errors.register(on_error)
-    dp.include_routers(start.router, add.router, session.router, misc.router)
+    dp.include_routers(menu.router, start.router, add.router, session.router, misc.router)
 
     await bot.set_my_commands([BotCommand(command=c, description=d) for c, d in T.COMMANDS])
     sched = setup_scheduler(bot, db, cfg.evening_time)

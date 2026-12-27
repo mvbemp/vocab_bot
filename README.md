@@ -3,8 +3,10 @@
 Ingliz tili so'zlarini **intervalli takrorlash** usulida yodlatadigan Telegram bot.
 So'z o'rganilgan kundan **1, 2, 7 va 30 kun** o'tib takrorlanadi.
 
-- Darajalar: A1, A2, B1, B2, C1 (har birida 240+ so'z, jami 1608 ta)
-- Kunlik eslatma va 20:00 dagi qo'shimcha eslatma
+- Darajalar: A1, A2, B1, B2, C1 — jami **2996 ta so'z** (A1 486, A2 540, B1 614, B2 676, C1 680),
+  har birida transkripsiya, o'zbekcha tarjima va misol gap
+- Oddiy foydalanish: pastdagi tugmalar (▶️ Boshlash, 📊 Natijalarim, ➕ So'z qo'shish, ⚙️ Sozlamalar, ❓ Yordam) — buyruqlarni yodlash shart emas
+- Takrorlash vaqti kelganda har kuni o'zi eslatadi (tanlangan vaqtda), mashg'ulot bajarilmagan bo'lsa 20:00 da yana eslatadi
 - `/add` orqali o'z so'zlaringizni qo'shish
 - Statistika: yodlangan so'zlar, jarayondagi so'zlar, ketma-ket kunlar
 
@@ -181,5 +183,17 @@ deploy/           systemd fayli
 
 `data/words.json` faylini tahrirlang. Har bir yozuvda `word`, `transcription`,
 `translation_uz`, `example_en`, `example_uz`, `level` maydonlari bo'lishi shart.
+
+Ko'p so'zni birdaniga qo'shish uchun matnli fayl tayyorlang (har qatorda bitta so'z):
+
+```
+word|/wɜːd/|so'z|What does this word mean?|Bu so'z nimani anglatadi?
+```
+
+va skriptni ishga tushiring (bazada bor so'zlar o'tkazib yuboriladi):
+
+```bash
+python scripts/merge_wordlist.py B1 mening_sozlarim.txt
+```
 Bot qayta ishga tushganda o'zgarishlar bazaga avtomatik yoziladi. Takror so'z
 qo'shib qo'ymaganingizni `pytest` bilan tekshiring.

@@ -122,10 +122,13 @@ def summary_text(db: DB, user_id: int, sess: dict) -> tuple[str, object | None]:
     else:
         due, new = today_plan(db, user_id, day)
         text += T.SUMMARY_LEFT.format(due=due, new=new)
+        kb = K.continue_today()
     user = db.get_user(user_id)
     if db.unseen_count(user_id, user["level"]) == 0:
-        extra, kb = _level_exhausted_reply(user["level"])
+        extra, lvl_kb = _level_exhausted_reply(user["level"])
         text += "\n\n" + extra
+        if lvl_kb:
+            kb = K.merge(lvl_kb, kb)
     return text, kb
 
 

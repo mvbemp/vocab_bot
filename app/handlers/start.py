@@ -44,6 +44,7 @@ async def _finish_time(bot: Bot, db: DB, user_id: int, mode: str) -> None:
     user = db.get_user(user_id)
     if mode == "ob":
         db.update_user(user_id, onboarded=1)
+        await bot.send_message(user_id, T.MENU_HINT, reply_markup=K.main_menu())
         await bot.send_message(
             user_id,
             T.ONBOARD_DONE.format(level=user["level"], count=user["daily_new"],
@@ -60,7 +61,7 @@ async def cmd_start(message: Message, db: DB, state: FSMContext):
     await state.clear()
     user = db.get_user(message.from_user.id)
     if user and user["onboarded"]:
-        await message.answer(T.WELCOME_BACK)
+        await message.answer(T.WELCOME_BACK, reply_markup=K.main_menu())
         return
     await message.answer(T.WELCOME)
     await message.answer(T.ASK_LEVEL, reply_markup=K.levels("ob"))

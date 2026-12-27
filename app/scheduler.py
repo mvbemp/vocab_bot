@@ -50,8 +50,11 @@ async def process_user(bot: Bot, db: DB, user, evening_time: str, now: datetime 
             db.claim_reminder(uid, "last_evening_sent", day)
         if due + new == 0:
             return None
-        ok = await safe_send(bot, db, uid, T.REMIND_MORNING.format(due=due, new=new),
-                             reply_markup=K.start_today())
+        text = T.REMIND_MORNING.format(due=due, new=new)
+        streak = db.current_streak(uid, day)
+        if streak:
+            text += T.REMIND_STREAK.format(streak=streak)
+        ok = await safe_send(bot, db, uid, text, reply_markup=K.start_today())
         return "morning" if ok else None
 
     if not db.claim_reminder(uid, "last_evening_sent", day):

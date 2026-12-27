@@ -1,5 +1,5 @@
 from aiogram.types import InlineKeyboardButton as B
-from aiogram.types import InlineKeyboardMarkup
+from aiogram.types import InlineKeyboardMarkup, KeyboardButton, ReplyKeyboardMarkup
 
 from . import texts as T
 from .db import LEVELS
@@ -65,3 +65,28 @@ def card_revealed(sid: int, idx: int) -> InlineKeyboardMarkup:
 
 def skip() -> InlineKeyboardMarkup:
     return _kb([[B(text=T.BTN_SKIP, callback_data="add:skip")]])
+
+
+def continue_today() -> InlineKeyboardMarkup:
+    return _kb([[B(text=T.BTN_CONTINUE, callback_data="go:today")]])
+
+
+def merge(*markups) -> InlineKeyboardMarkup:
+    rows = []
+    for m in markups:
+        if m is not None:
+            rows.extend(m.inline_keyboard)
+    return _kb(rows)
+
+
+def main_menu() -> ReplyKeyboardMarkup:
+    """Pastda doim turadigan asosiy menyu: buyruqlarni yodlash shart emas."""
+    return ReplyKeyboardMarkup(
+        keyboard=[
+            [KeyboardButton(text=T.MENU_START)],
+            [KeyboardButton(text=T.MENU_STATS), KeyboardButton(text=T.MENU_ADD)],
+            [KeyboardButton(text=T.MENU_SETTINGS), KeyboardButton(text=T.MENU_HELP)],
+        ],
+        resize_keyboard=True,
+        is_persistent=True,
+    )
