@@ -128,6 +128,20 @@ STATS = (
     "🔥 Ketma-ket kunlar: <b>{streak}</b>\n\n"
     "Daraja: <b>{level}</b> (ko'rilmagan so'zlar: {unseen})"
 )
+PROGRESS = (
+    "\n\n📈 <b>Rivojlanishingiz</b>\n"
+    "{level}: <code>{bar}</code> {pct}% ({seen}/{total})\n"
+    "Shu hafta: <b>{w_learned}</b> yangi so'z, <b>{w_reviewed}</b> takrorlash{trend}\n"
+    "Eng uzun seriya: <b>{best}</b> kun · Faol kunlar: <b>{active}</b>"
+)
+PROGRESS_ACC = "\nTo'g'ri javoblar: <b>{acc}%</b>"
+PROGRESS_NEXT = "\n\n🎯 Keyingi yutuq: {emoji} {title} — {have}/{goal}"
+TREND_UP = " ⬆️"
+TREND_DOWN = " ⬇️"
+REMIND_WEEKLY = (
+    "\n\n📈 <b>O'tgan hafta:</b> {learned} ta yangi so'z, {reviewed} ta takrorlash, "
+    "{days} kun faol bo'ldingiz."
+)
 
 HELP = (
     "❓ <b>Qanday ishlaydi?</b>\n\n"

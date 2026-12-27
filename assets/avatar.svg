@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4338CA"/>
+      <stop offset="0.55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.2" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#0B1440" flood-opacity="0.35"/>
+    </filter>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#A3E635"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+
+  <g transform="translate(512 512) scale(1.14) translate(-530 -500)">
+  <!-- orqadagi kartochkalar -->
+  <g filter="url(#shadow)">
+    <rect x="300" y="250" width="380" height="470" rx="48" fill="#ffffff" opacity="0.35"
+          transform="rotate(-12 490 485)"/>
+    <rect x="320" y="245" width="380" height="470" rx="48" fill="#ffffff" opacity="0.6"
+          transform="rotate(-5 510 480)"/>
+    <!-- oldingi kartochka -->
+    <rect x="330" y="240" width="380" height="470" rx="48" fill="#ffffff"/>
+  </g>
+
+  <!-- "Aa" va chiziqlar -->
+  <text x="520" y="460" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial"
+        font-weight="800" font-size="210" fill="#1E3A8A">Aa</text>
+  <rect x="410" y="520" width="220" height="26" rx="13" fill="#C7D2FE"/>
+  <rect x="440" y="572" width="160" height="26" rx="13" fill="#E0E7FF"/>
+
+  <!-- o'sish ustunlari -->
+  <g filter="url(#shadow)">
+    <circle cx="700" cy="700" r="150" fill="#0F172A" opacity="0.92"/>
+    <rect x="618" y="730" width="38" height="50" rx="10" fill="url(#bar)"/>
+    <rect x="681" y="690" width="38" height="90" rx="10" fill="url(#bar)"/>
+    <rect x="744" y="640" width="38" height="140" rx="10" fill="url(#bar)"/>
+    <path d="M612 690 L690 630 L730 655 L790 600" fill="none" stroke="#FACC15"
+          stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M762 596 L796 594 L794 628" fill="none" stroke="#FACC15"
+          stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  </g>
+</svg>

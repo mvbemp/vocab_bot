@@ -120,3 +120,22 @@ def test_index_served():
 def db_today(db, uid):
     from app.common import user_today
     return user_today(db, uid)
+
+
+def test_progress_endpoint_tracks_activity():
+    async def t(c, db):
+        await c.post("/api/settings", headers=h(1), json={"level": "A1", "daily_new": 5})
+        s = await (await c.post("/api/session", headers=h(1), json={"kind": "today"})).json()
+        for i in range(5):
+            await c.post("/api/answer", headers=h(1), json={"sid": s["sid"], "idx": i, "result": "learn"})
+        p = await (await c.get("/api/progress", headers=h(1))).json()
+        assert len(p["daily"]) == 30 and p["daily"][-1]["learned"] == 5
+        assert p["this_week"]["learned"] == 5 and p["last_week"]["learned"] == 0
+        assert p["total_words"] == 5 and p["stages"][0] == 5 and p["current_streak"] == 1
+        a1 = next(x for x in p["levels"] if x["level"] == "A1")
+        assert a1 == {"level": "A1", "total": 12, "seen": 5, "mastered": 0}
+        first = next(a for a in p["achievements"] if a["key"] == "first")
+        assert first["done"] and not next(a for a in p["achievements"] if a["key"] == "w50")["done"]
+        other = await (await c.get("/api/progress", headers=h(2))).json()
+        assert other["total_words"] == 0  # boshqa foydalanuvchiniki ko'rinmaydi
+    run(t)

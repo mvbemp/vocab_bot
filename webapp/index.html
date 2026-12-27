@@ -8,150 +8,324 @@
 <style>
   :root {
     --bg: var(--tg-theme-bg-color, #ffffff);
-    --bg2: var(--tg-theme-secondary-bg-color, #f2f3f5);
-    --text: var(--tg-theme-text-color, #111111);
-    --hint: var(--tg-theme-hint-color, #8a8f98);
-    --accent: var(--tg-theme-button-color, #2f80ed);
+    --bg2: var(--tg-theme-secondary-bg-color, #f2f4f8);
+    --text: var(--tg-theme-text-color, #14161a);
+    --hint: var(--tg-theme-hint-color, #7d8592);
+    --accent: var(--tg-theme-button-color, #2563eb);
     --accent-text: var(--tg-theme-button-text-color, #ffffff);
-    --good: #2bb673;
-    --bad: #e5484d;
-    --radius: 16px;
+    --line: rgba(127, 135, 150, .16);
+    --brand: linear-gradient(135deg, #4338ca 0%, #2563eb 55%, #06b6d4 100%);
+    --good: #0aac23;
+    --bad: #dc3c3d;
+    --gold: #f2a600;
+    /* grafik ranglari (dataviz palitrasi, 1–2 slot) */
+    --s1: #257de0; --s2: #f47230;
+    --r1: #84b9f3; --r2: #519ced; --r3: #2370cd; --r4: #1757ac;
+    --radius: 20px;
+    --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 4px 16px rgba(16, 24, 40, .06);
+  }
+  body.dark {
+    --s1: #338ced; --s2: #e76624;
+    --r1: #1757ac; --r2: #2370cd; --r3: #338ced; --r4: #84b9f3;
+    --shadow: none;
+    --line: rgba(255, 255, 255, .08);
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; background: var(--bg2); color: var(--text);
-    font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 520px; margin: 0 auto; padding: 16px 16px 28px; min-height: 100vh;
-    display: flex; flex-direction: column; gap: 14px; }
-  .screen { display: none; flex-direction: column; gap: 14px; flex: 1; }
+    font: 16px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased; }
+  button { font: inherit; color: inherit; }
+  main { max-width: 520px; margin: 0 auto; padding: 14px 14px 96px; min-height: 100vh; }
+  main.no-tabs { padding-bottom: 24px; }
+  .screen { display: none; flex-direction: column; gap: 12px; animation: in .22s ease; }
   .screen.on { display: flex; }
-  h1 { font-size: 22px; margin: 4px 0 0; }
-  h2 { font-size: 15px; margin: 0 0 8px; color: var(--hint); font-weight: 600; }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  h1 { font-size: 24px; line-height: 1.2; margin: 6px 2px 0; letter-spacing: -.01em; }
+  h2 { font-size: 13px; margin: 0 0 12px; color: var(--hint); font-weight: 700;
+    text-transform: uppercase; letter-spacing: .06em; }
   p { margin: 0; }
   .muted { color: var(--hint); font-size: 14px; }
-  .box { background: var(--bg); border-radius: var(--radius); padding: 16px; }
-  .btn { appearance: none; border: 0; border-radius: 14px; padding: 15px 16px; width: 100%;
-    font: inherit; font-weight: 600; cursor: pointer; background: var(--accent);
-    color: var(--accent-text); transition: transform .08s, opacity .15s; }
+  .box { background: var(--bg); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+  .btn { appearance: none; border: 0; border-radius: 16px; padding: 16px; width: 100%;
+    font-weight: 700; cursor: pointer; background: var(--accent); color: var(--accent-text);
+    transition: transform .08s, opacity .15s; font-size: 16px; }
   .btn:active { transform: scale(.98); }
   .btn:disabled { opacity: .5; }
-  .btn.ghost { background: var(--bg); color: var(--accent); }
+  .btn.ghost { background: var(--bg); color: var(--accent); box-shadow: var(--shadow); }
+  .btn.white { background: #fff; color: #1e3a8a; }
   .btn.good { background: var(--good); color: #fff; }
   .btn.bad { background: var(--bad); color: #fff; }
   .row { display: flex; gap: 10px; }
   .row > * { flex: 1; }
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-  .chip { border: 2px solid transparent; background: var(--bg2); color: var(--text);
-    border-radius: 12px; padding: 10px 14px; font: inherit; font-weight: 600; cursor: pointer;
-    min-width: 58px; }
-  .chip.sel { border-color: var(--accent); color: var(--accent); }
-  input { width: 100%; font: inherit; color: var(--text); background: var(--bg2);
-    border: 0; border-radius: 12px; padding: 13px 14px; outline: none; }
-  input:focus { box-shadow: 0 0 0 2px var(--accent) inset; }
-  label { display: block; font-size: 14px; color: var(--hint); margin: 10px 0 6px; }
-  .today { text-align: center; padding: 22px 16px; }
-  .today .big { font-size: 40px; font-weight: 800; line-height: 1.1; }
-  .today .plan { display: flex; justify-content: center; gap: 28px; margin: 14px 0 18px; }
-  .today .plan div { font-size: 14px; color: var(--hint); }
-  .today .plan b { display: block; font-size: 26px; color: var(--text); }
-  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .stat { background: var(--bg); border-radius: var(--radius); padding: 14px; }
-  .stat b { display: block; font-size: 24px; }
-  .stat span { font-size: 13px; color: var(--hint); }
-  .bar { height: 6px; background: var(--bg); border-radius: 6px; overflow: hidden; }
-  .bar i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .25s; }
-  .card { flex: 1; min-height: 300px; display: flex; flex-direction: column; justify-content: center;
-    align-items: center; text-align: center; gap: 10px; padding: 26px 18px; }
-  .tag { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
-    color: var(--accent); background: var(--bg2); padding: 4px 10px; border-radius: 99px; }
-  .word { font-size: 34px; font-weight: 800; word-break: break-word; }
-  .tr { font-size: 16px; color: var(--hint); }
-  .meaning { font-size: 22px; font-weight: 600; }
-  .ex { margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--bg2); width: 100%;
-    font-size: 15px; }
-  .ex i { display: block; color: var(--hint); font-style: normal; margin-top: 4px; }
-  .say { border: 0; background: var(--bg2); color: var(--accent); width: 44px; height: 44px;
-    border-radius: 50%; font-size: 20px; cursor: pointer; }
   .hidden { display: none !important; }
   .center { text-align: center; }
-  .emoji { font-size: 56px; text-align: center; }
-  .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%);
-    background: rgba(0,0,0,.82); color: #fff; padding: 10px 16px; border-radius: 12px;
-    font-size: 14px; max-width: 90%; z-index: 9; }
-  .links { display: flex; gap: 10px; }
-  .links .btn { padding: 13px 10px; font-size: 15px; }
+
+  /* sozlash */
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { border: 2px solid transparent; background: var(--bg2); border-radius: 14px;
+    padding: 10px 14px; font-weight: 700; cursor: pointer; min-width: 58px; }
+  .chip small { display: block; font-weight: 500; font-size: 11px; color: var(--hint); }
+  .chip.sel { border-color: var(--accent); color: var(--accent); }
+  input { width: 100%; font: inherit; color: var(--text); background: var(--bg2);
+    border: 0; border-radius: 14px; padding: 14px; outline: none; }
+  input:focus { box-shadow: 0 0 0 2px var(--accent) inset; }
+  label { display: block; font-size: 14px; color: var(--hint); margin: 12px 0 6px; }
+
+  /* bosh sahifa */
+  .hero { background: var(--brand); color: #fff; border-radius: 24px; padding: 22px 20px 20px;
+    position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; right: -60px; top: -60px; width: 200px; height: 200px;
+    border-radius: 50%; background: rgba(255,255,255,.10); }
+  .hero .hello { font-size: 14px; opacity: .85; }
+  .hero h1 { margin: 4px 0 16px; color: #fff; }
+  .hero .plan { display: flex; gap: 10px; margin-bottom: 16px; }
+  .hero .plan div { flex: 1; background: rgba(255,255,255,.14); border-radius: 16px; padding: 12px;
+    font-size: 13px; }
+  .hero .plan b { display: block; font-size: 28px; line-height: 1.1; }
+  .week { display: flex; justify-content: space-between; gap: 6px; }
+  .day { flex: 1; text-align: center; font-size: 11px; color: var(--hint); }
+  .day i { display: grid; place-items: center; width: 34px; height: 34px; margin: 0 auto 4px;
+    border-radius: 50%; background: var(--bg2); font-style: normal; font-size: 15px; }
+  .day.on i { background: #fff3d6; }
+  body.dark .day.on i { background: rgba(242,166,0,.2); }
+  .day.today { color: var(--text); font-weight: 700; }
+  .day.today i { box-shadow: 0 0 0 2px var(--accent); }
+  .lvl-line { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+  .lvl-line b { font-size: 18px; }
+  .track { height: 10px; background: var(--bg2); border-radius: 10px; overflow: hidden; }
+  .track i { display: block; height: 100%; width: 0; border-radius: 10px; background: var(--s1);
+    transition: width .5s ease; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .tile { background: var(--bg); border-radius: 18px; padding: 14px 12px; box-shadow: var(--shadow); }
+  .tile b { display: block; font-size: 22px; line-height: 1.2; }
+  .tile span { font-size: 12px; color: var(--hint); }
+
+  /* kartochka */
+  .topbar { display: flex; align-items: center; gap: 12px; }
+  .x { border: 0; background: var(--bg); width: 40px; height: 40px; border-radius: 50%;
+    font-size: 18px; cursor: pointer; box-shadow: var(--shadow); flex: 0 0 auto; }
+  .bar { flex: 1; height: 10px; background: var(--bg); border-radius: 10px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--brand); transition: width .3s; }
+  .card { min-height: 340px; display: flex; flex-direction: column; justify-content: center;
+    align-items: center; text-align: center; gap: 10px; padding: 28px 20px; position: relative; }
+  .tag { font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+    padding: 5px 12px; border-radius: 99px; background: var(--bg2); color: var(--accent); }
+  .tag.new { background: #e0f2fe; color: #0369a1; }
+  body.dark .tag.new { background: rgba(14,165,233,.18); color: #7dd3fc; }
+  .word { font-size: 38px; font-weight: 800; word-break: break-word; letter-spacing: -.01em; }
+  .tr { font-size: 16px; color: var(--hint); }
+  .back { width: 100%; animation: in .25s ease; }
+  .meaning { font-size: 24px; font-weight: 700; }
+  .ex { margin-top: 14px; padding: 14px; background: var(--bg2); border-radius: 14px; font-size: 15px;
+    text-align: left; }
+  .ex i { display: block; color: var(--hint); font-style: normal; margin-top: 4px; }
+  .say { border: 0; background: var(--bg2); color: var(--accent); width: 48px; height: 48px;
+    border-radius: 50%; font-size: 20px; cursor: pointer; }
+  .count { position: absolute; top: 16px; right: 18px; font-size: 13px; color: var(--hint); font-weight: 600; }
+
+  /* natija */
+  .big-emoji { font-size: 64px; line-height: 1; }
+  .result { display: flex; gap: 10px; margin-top: 16px; }
+  .result div { flex: 1; background: var(--bg2); border-radius: 14px; padding: 12px 6px; font-size: 13px;
+    color: var(--hint); }
+  .result b { display: block; font-size: 24px; color: var(--text); }
+
+  /* rivojlanish */
+  .ring-wrap { display: flex; align-items: center; gap: 18px; }
+  .ring { position: relative; width: 112px; height: 112px; flex: 0 0 auto; }
+  .ring svg { transform: rotate(-90deg); }
+  .ring .lbl { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; }
+  .ring .lbl b { font-size: 26px; display: block; line-height: 1; }
+  .ring .lbl span { font-size: 11px; color: var(--hint); }
+  .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .cmp div { background: var(--bg2); border-radius: 14px; padding: 12px; font-size: 13px; color: var(--hint); }
+  .cmp b { display: block; font-size: 22px; color: var(--text); }
+  .delta { font-size: 13px; font-weight: 700; margin-top: 10px; }
+  .chart { position: relative; }
+  .chart svg { display: block; width: 100%; height: 170px; overflow: visible; }
+  .legend { display: flex; gap: 16px; font-size: 13px; color: var(--hint); margin-bottom: 10px; }
+  .legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px;
+    margin-right: 6px; vertical-align: -1px; background: var(--c); }
+  .axis { font-size: 10px; fill: var(--hint); }
+  .tip { position: absolute; pointer-events: none; background: var(--text); color: var(--bg);
+    font-size: 12px; padding: 8px 10px; border-radius: 10px; white-space: nowrap; transform: translate(-50%, -100%);
+    top: 0; z-index: 3; }
+  .linkbtn { border: 0; background: none; color: var(--accent); font-weight: 600; font-size: 13px;
+    padding: 8px 0 0; cursor: pointer; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+  td, th { padding: 6px 4px; text-align: right; border-bottom: 1px solid var(--line); }
+  td:first-child, th:first-child { text-align: left; }
+  th { color: var(--hint); font-weight: 600; }
+  .stages { display: flex; gap: 4px; align-items: flex-end; }
+  .stage { flex: 1; text-align: center; }
+  .stage .col { height: 64px; display: flex; align-items: flex-end; }
+  .stage .col i { display: block; width: 100%; border-radius: 4px 4px 0 0; min-height: 4px; background: var(--c); }
+  .stage b { display: block; font-size: 16px; margin-top: 6px; }
+  .stage span { font-size: 11px; color: var(--hint); }
+  .levels { display: flex; flex-direction: column; gap: 12px; }
+  .lv { display: grid; grid-template-columns: 34px 1fr auto; gap: 10px; align-items: center; font-size: 13px; }
+  .lv b { font-size: 14px; }
+  .lv span { color: var(--hint); }
+  .lv.cur b { color: var(--accent); }
+  .badges { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }
+  .badge { background: var(--bg2); border-radius: 16px; padding: 12px 8px; text-align: center; font-size: 12px; }
+  .badge .e { font-size: 30px; line-height: 1.2; display: block; }
+  .badge.off .e { filter: grayscale(1); opacity: .35; }
+  .badge.off { color: var(--hint); }
+  .badge small { display: block; color: var(--hint); margin-top: 2px; }
+
+  /* tab panel */
+  .tabs { position: fixed; left: 0; right: 0; bottom: 0; background: var(--bg);
+    border-top: 1px solid var(--line); display: flex; justify-content: center;
+    padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); z-index: 5; }
+  .tabs .in { display: flex; width: 100%; max-width: 520px; }
+  .tab { flex: 1; border: 0; background: none; padding: 6px 2px; font-size: 11px; color: var(--hint);
+    cursor: pointer; font-weight: 600; }
+  .tab i { display: block; font-style: normal; font-size: 22px; line-height: 1.2; filter: grayscale(1); opacity: .6; }
+  .tab.on { color: var(--accent); }
+  .tab.on i { filter: none; opacity: 1; }
+  .toast { position: fixed; left: 50%; bottom: 96px; transform: translateX(-50%);
+    background: rgba(20,22,26,.9); color: #fff; padding: 11px 16px; border-radius: 14px;
+    font-size: 14px; max-width: 90%; z-index: 9; animation: in .2s ease; }
 </style>
 </head>
 <body>
-<main>
+<main id="main" class="no-tabs">
 
-  <!-- Yuklanmoqda / xato -->
   <section class="screen on" id="s-loading">
     <div class="box center" style="margin-top:30vh"><p id="loading-text">Yuklanmoqda…</p></div>
   </section>
 
-  <!-- Birinchi sozlash -->
+  <!-- Sozlash -->
   <section class="screen" id="s-setup">
     <h1 id="setup-title">Xush kelibsiz! 👋</h1>
-    <p class="muted" id="setup-sub">3 ta oddiy savol — va boshlaymiz.</p>
+    <p class="muted" id="setup-sub" style="margin:0 2px">3 ta oddiy savol — va boshlaymiz.</p>
     <div class="box">
-      <h2>1. Ingliz tilini qanchalik bilasiz?</h2>
+      <h2>Ingliz tilini qanchalik bilasiz?</h2>
       <div class="chips" id="pick-level"></div>
-      <p class="muted" style="margin-top:8px">A1 — boshlang'ich, C1 — yuqori daraja</p>
     </div>
     <div class="box">
-      <h2>2. Kuniga nechta yangi so'z?</h2>
+      <h2>Kuniga nechta yangi so'z?</h2>
       <div class="chips" id="pick-count"></div>
     </div>
     <div class="box">
-      <h2>3. Qachon eslatay?</h2>
+      <h2>Qachon eslatay?</h2>
       <div class="chips" id="pick-time"></div>
-      <label for="time-input">yoki o'zingiz yozing</label>
+      <label for="time-input">yoki o'zingiz tanlang</label>
       <input id="time-input" type="time" value="09:00">
     </div>
     <button class="btn" id="save-settings">Saqlash</button>
-    <button class="btn ghost hidden" id="cancel-settings">Orqaga</button>
   </section>
 
-  <!-- Bosh sahifa -->
+  <!-- Bugun -->
   <section class="screen" id="s-home">
-    <div class="box today">
-      <div class="big" id="home-emoji">📚</div>
+    <div class="hero">
+      <div class="hello" id="hello">Salom!</div>
       <h1 id="home-title">Bugungi mashg'ulot</h1>
       <div class="plan">
         <div><b id="plan-due">0</b>takrorlash</div>
         <div><b id="plan-new">0</b>yangi so'z</div>
       </div>
-      <button class="btn" id="start">▶️ Boshlash</button>
-      <button class="btn ghost hidden" id="extra" style="margin-top:10px">➕ Yana 5 ta yangi so'z</button>
+      <button class="btn white" id="start">▶️ Boshlash</button>
+      <button class="btn white hidden" id="extra">➕ Yana 5 ta yangi so'z</button>
     </div>
     <div class="box hidden" id="level-up">
       <p id="level-up-text"></p>
       <button class="btn" id="level-up-btn" style="margin-top:12px"></button>
     </div>
-    <div class="stats">
-      <div class="stat"><b id="st-mastered">0</b><span>🎓 yodlangan</span></div>
-      <div class="stat"><b id="st-learning">0</b><span>📖 jarayonda</span></div>
-      <div class="stat"><b id="st-streak">0</b><span>🔥 ketma-ket kun</span></div>
-      <div class="stat"><b id="st-level">—</b><span id="st-unseen">daraja</span></div>
+    <div class="box">
+      <h2>🔥 Seriya: <span id="streak-n">0</span> kun</h2>
+      <div class="week" id="week"></div>
     </div>
-    <div class="links">
-      <button class="btn ghost" id="open-add">➕ So'z qo'shish</button>
-      <button class="btn ghost" id="open-settings">⚙️ Sozlamalar</button>
+    <div class="box">
+      <div class="lvl-line"><b id="lvl-name">A1</b><span class="muted" id="lvl-count"></span></div>
+      <div class="track"><i id="lvl-bar"></i></div>
+      <p class="muted" style="margin-top:8px" id="lvl-hint"></p>
+    </div>
+    <div class="tiles">
+      <div class="tile"><b id="st-words">0</b><span>📖 so'zlarim</span></div>
+      <div class="tile"><b id="st-mastered">0</b><span>🎓 yodlangan</span></div>
+      <div class="tile"><b id="st-acc">—</b><span>🎯 aniqlik</span></div>
     </div>
     <p class="muted center" id="remind-note"></p>
   </section>
 
+  <!-- Rivojlanish -->
+  <section class="screen" id="s-progress">
+    <h1>📈 Rivojlanishim</h1>
+    <div class="box">
+      <div class="ring-wrap">
+        <div class="ring">
+          <svg width="112" height="112" viewBox="0 0 112 112" aria-hidden="true">
+            <circle cx="56" cy="56" r="48" fill="none" stroke="var(--bg2)" stroke-width="12"/>
+            <circle id="ring-arc" cx="56" cy="56" r="48" fill="none" stroke="var(--s1)" stroke-width="12"
+                    stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="301.6"
+                    style="transition: stroke-dashoffset .8s ease"/>
+          </svg>
+          <div class="lbl"><div><b id="ring-pct">0%</b><span id="ring-lvl">A1</span></div></div>
+        </div>
+        <div>
+          <p style="font-weight:700;font-size:17px" id="ring-title"></p>
+          <p class="muted" id="ring-sub" style="margin-top:4px"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>Shu hafta</h2>
+      <div class="cmp">
+        <div><b id="w-learned">0</b>yangi so'z</div>
+        <div><b id="w-reviewed">0</b>takrorlash</div>
+      </div>
+      <p class="delta" id="w-delta"></p>
+    </div>
+
+    <div class="box">
+      <h2>So'nggi 30 kun</h2>
+      <div class="legend">
+        <span style="--c:var(--s1)">Yangi so'zlar</span>
+        <span style="--c:var(--s2)">Takrorlash</span>
+      </div>
+      <div class="chart" id="chart"></div>
+      <button class="linkbtn" id="table-toggle">Jadval ko'rinishi</button>
+      <div id="table-wrap" class="hidden"></div>
+    </div>
+
+    <div class="box">
+      <h2>Xotira bosqichlari</h2>
+      <div class="stages" id="stages"></div>
+      <p class="muted" style="margin-top:12px">So'z har safar to'g'ri topilganda keyingi bosqichga o'tadi. 30 kunlik takrorlashdan o'tsa — umrbod yodlangan hisoblanadi.</p>
+    </div>
+
+    <div class="box">
+      <h2>Darajalar</h2>
+      <div class="levels" id="levels"></div>
+    </div>
+
+    <div class="box">
+      <h2>Yutuqlar</h2>
+      <div class="badges" id="badges"></div>
+    </div>
+
+    <div class="tiles">
+      <div class="tile"><b id="p-best">0</b><span>eng uzun seriya</span></div>
+      <div class="tile"><b id="p-active">0</b><span>faol kunlar</span></div>
+      <div class="tile"><b id="p-reviews">0</b><span>jami javob</span></div>
+    </div>
+  </section>
+
   <!-- Kartochka -->
   <section class="screen" id="s-card">
-    <div class="row" style="align-items:center">
+    <div class="topbar">
+      <button class="x" id="quit" aria-label="Chiqish">✕</button>
       <div class="bar"><i id="progress"></i></div>
-      <span class="muted" id="counter" style="flex:0 0 auto"></span>
     </div>
-    <div class="box card" id="card">
+    <div class="box card">
+      <span class="count" id="counter"></span>
       <span class="tag" id="c-tag"></span>
       <div class="word" id="c-front"></div>
       <div class="tr" id="c-tr"></div>
-      <div id="c-back" class="hidden" style="width:100%">
+      <div id="c-back" class="back hidden">
         <div class="meaning" id="c-meaning"></div>
         <div class="tr" id="c-tr2"></div>
         <div class="ex" id="c-ex"></div>
@@ -168,19 +342,21 @@
 
   <!-- Natija -->
   <section class="screen" id="s-done">
-    <div class="box center" style="padding:28px 16px">
-      <div class="emoji" id="d-emoji">🎉</div>
-      <h1 id="d-title">Barakalla!</h1>
-      <p class="muted" id="d-text" style="margin-top:10px"></p>
+    <div class="box center" style="padding:32px 18px">
+      <div class="big-emoji" id="d-emoji">🎉</div>
+      <h1 id="d-title" style="margin-top:12px">Barakalla!</h1>
+      <div class="result" id="d-result"></div>
+      <p class="muted" id="d-text" style="margin-top:14px"></p>
     </div>
     <button class="btn" id="d-continue">▶️ Davom etish</button>
+    <button class="btn ghost" id="d-progress">📈 Rivojlanishimni ko'rish</button>
     <button class="btn ghost" id="d-home">🏠 Bosh sahifa</button>
   </section>
 
   <!-- So'z qo'shish -->
   <section class="screen" id="s-add">
     <h1>➕ O'z so'zingiz</h1>
-    <p class="muted">Kitob, film yoki darsda uchragan so'zni qo'shing — u ham takrorlanadi.</p>
+    <p class="muted" style="margin:0 2px">Kitob, film yoki darsda uchragan so'zni qo'shing — u ham takrorlanadi.</p>
     <div class="box">
       <label for="a-word" style="margin-top:0">Inglizcha so'z</label>
       <input id="a-word" autocomplete="off" autocapitalize="off" placeholder="masalan: sunrise">
@@ -190,34 +366,55 @@
       <input id="a-ex" autocomplete="off" placeholder="We watched the sunrise.">
     </div>
     <button class="btn" id="a-save">Saqlash</button>
-    <button class="btn ghost" id="a-back">Orqaga</button>
   </section>
 
 </main>
+
+<nav class="tabs hidden" id="tabs">
+  <div class="in">
+    <button class="tab" data-tab="home"><i>🏠</i>Bugun</button>
+    <button class="tab" data-tab="progress"><i>📈</i>Rivojlanish</button>
+    <button class="tab" data-tab="add"><i>➕</i>Qo'shish</button>
+    <button class="tab" data-tab="settings"><i>⚙️</i>Sozlamalar</button>
+  </div>
+</nav>
+
 <script>
 (() => {
   const tg = window.Telegram && Telegram.WebApp;
   const $ = (id) => document.getElementById(id);
-  const haptic = (kind) => { try { tg.HapticFeedback.notificationOccurred(kind); } catch (e) {} };
-  const tap = () => { try { tg.HapticFeedback.impactOccurred("light"); } catch (e) {} };
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const haptic = (k) => { try { tg.HapticFeedback.notificationOccurred(k); } catch (e) {} };
+  const tap = () => { try { tg.HapticFeedback.selectionChanged(); } catch (e) {} };
+  const WEEKDAYS = ["Ya", "Du", "Se", "Ch", "Pa", "Ju", "Sh"];
+  const MONTHS = ["yan", "fev", "mar", "apr", "may", "iyn", "iyl", "avg", "sen", "okt", "noy", "dek"];
+  const fmtDate = (iso) => { const d = new Date(iso + "T00:00:00"); return d.getDate() + "-" + MONTHS[d.getMonth()]; };
 
-  let state = null, session = null, pos = 0, busy = false, editing = false;
+  let state = null, prog = null, session = null, pos = 0, busy = false, editing = false;
   const sel = { level: null, count: 10, time: "09:00" };
+  const TIMES = ["07:00", "09:00", "12:00", "18:00", "21:00"];
 
+  if (tg && tg.colorScheme === "dark") document.body.classList.add("dark");
+  if (tg) tg.onEvent("themeChanged", () => {
+    document.body.classList.toggle("dark", tg.colorScheme === "dark");
+    if (prog && $("s-progress").classList.contains("on")) renderChart();
+  });
+
+  const TAB_OF = { "s-home": "home", "s-progress": "progress", "s-add": "add" };
   function show(id) {
     document.querySelectorAll(".screen").forEach((s) => s.classList.toggle("on", s.id === id));
+    const tab = TAB_OF[id] || (id === "s-setup" && editing ? "settings" : null);
+    $("tabs").classList.toggle("hidden", !tab);
+    $("main").classList.toggle("no-tabs", !tab);
+    document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("on", t.dataset.tab === tab));
     window.scrollTo(0, 0);
-    if (tg && tg.BackButton) {
-      const back = id === "s-add" || (id === "s-setup" && editing) || id === "s-card";
-      back ? tg.BackButton.show() : tg.BackButton.hide();
-    }
+    if (tg && tg.BackButton) (id === "s-card" ? tg.BackButton.show() : tg.BackButton.hide());
   }
   function toast(msg) {
-    const t = document.createElement("div");
-    t.className = "toast"; t.textContent = msg; document.body.appendChild(t);
+    document.querySelectorAll(".toast").forEach((t) => t.remove());
+    const t = el("div", "toast", msg); document.body.appendChild(t);
     setTimeout(() => t.remove(), 2600);
   }
-
   async function api(path, body) {
     const res = await fetch("api/" + path, {
       method: body ? "POST" : "GET",
@@ -230,18 +427,23 @@
     return data;
   }
 
+  document.querySelectorAll(".tab").forEach((t) => t.onclick = () => {
+    tap();
+    const k = t.dataset.tab;
+    if (k === "home") renderHome();
+    if (k === "progress") openProgress();
+    if (k === "add") { ["a-word", "a-tr", "a-ex"].forEach((i) => ($(i).value = "")); show("s-add"); }
+    if (k === "settings") openSetup(true);
+  });
+
   // ---------- sozlash ----------
-  function chips(boxId, values, key, label) {
+  const LEVEL_HINT = { A1: "boshlang'ich", A2: "elementar", B1: "o'rta", B2: "o'rtadan yuqori", C1: "yuqori" };
+  function chips(boxId, values, key, sub) {
     const box = $(boxId); box.innerHTML = "";
     values.forEach((v) => {
-      const b = document.createElement("button");
-      b.className = "chip" + (sel[key] === v ? " sel" : "");
-      b.textContent = label ? label(v) : v;
-      b.onclick = () => {
-        tap(); sel[key] = v;
-        if (key === "time") $("time-input").value = v;
-        chips(boxId, values, key, label);
-      };
+      const b = el("button", "chip" + (sel[key] === v ? " sel" : ""), String(v));
+      if (sub && sub[v]) b.appendChild(el("small", null, sub[v]));
+      b.onclick = () => { tap(); sel[key] = v; if (key === "time") $("time-input").value = v; chips(boxId, values, key, sub); };
       box.appendChild(b);
     });
   }
@@ -250,56 +452,217 @@
     sel.level = state.level; sel.count = state.daily_new || 10; sel.time = state.remind_time || "09:00";
     $("time-input").value = sel.time;
     $("setup-title").textContent = isEdit ? "⚙️ Sozlamalar" : "Xush kelibsiz! 👋";
-    $("setup-sub").textContent = isEdit ? "Istalgan paytda o'zgartirishingiz mumkin."
-                                        : "3 ta oddiy savol — va boshlaymiz.";
-    $("cancel-settings").classList.toggle("hidden", !isEdit);
-    chips("pick-level", state.levels, "level");
-    chips("pick-count", [5, 10, 15], "count");
-    chips("pick-time", ["07:00", "09:00", "12:00", "18:00", "21:00"], "time");
+    $("setup-sub").textContent = isEdit ? "Istalgan paytda o'zgartirishingiz mumkin." : "3 ta oddiy savol — va boshlaymiz.";
+    chips("pick-level", state.levels, "level", LEVEL_HINT);
+    chips("pick-count", [5, 10, 15], "count", { 5: "yengil", 10: "o'rtacha", 15: "jadal" });
+    chips("pick-time", TIMES, "time");
     show("s-setup");
   }
-  $("time-input").onchange = (e) => { sel.time = e.target.value; chips("pick-time", ["07:00", "09:00", "12:00", "18:00", "21:00"], "time"); };
+  $("time-input").onchange = (e) => { sel.time = e.target.value; chips("pick-time", TIMES, "time"); };
   $("save-settings").onclick = async () => {
     if (!sel.level) { toast("Darajani tanlang"); return; }
     const b = $("save-settings"); b.disabled = true;
     try {
       state = await api("settings", { level: sel.level, daily_new: sel.count, remind_time: sel.time || "09:00" });
       haptic("success"); if (editing) toast("Saqlandi ✅");
-      renderHome();
+      prog = null; renderHome();
     } catch (e) { toast(e.message); } finally { b.disabled = false; }
   };
-  $("cancel-settings").onclick = () => renderHome();
 
-  // ---------- bosh sahifa ----------
+  // ---------- bugun ----------
+  async function loadProgress() { prog = await api("progress"); return prog; }
+  function greeting() {
+    const h = new Date().getHours();
+    const name = tg && tg.initDataUnsafe && tg.initDataUnsafe.user ? ", " + tg.initDataUnsafe.user.first_name : "";
+    return (h < 5 ? "Xayrli tun" : h < 12 ? "Xayrli tong" : h < 18 ? "Xayrli kun" : "Xayrli kech") + name + " 👋";
+  }
   function renderHome() {
     editing = false;
-    const p = state.plan, s = state.stats;
+    const p = state.plan, s = state.stats, done = p.due + p.new === 0;
+    $("hello").textContent = greeting();
     $("plan-due").textContent = p.due; $("plan-new").textContent = p.new;
-    const done = p.due + p.new === 0;
-    $("home-emoji").textContent = done ? "✅" : "📚";
-    $("home-title").textContent = done ? "Bugungi reja bajarildi!" : "Bugungi mashg'ulot";
+    $("home-title").textContent = done ? "Bugungi reja bajarildi ✅" : "Bugungi mashg'ulot";
     $("start").classList.toggle("hidden", done);
     $("extra").classList.toggle("hidden", !done || s.unseen === 0);
-    $("st-mastered").textContent = s.mastered; $("st-learning").textContent = s.learning;
-    $("st-streak").textContent = s.streak; $("st-level").textContent = state.level || "—";
-    $("st-unseen").textContent = "daraja · " + s.unseen + " ta yangi so'z bor";
     const lu = $("level-up");
     if (state.next_level) {
       lu.classList.remove("hidden");
       $("level-up-text").textContent = "🏆 " + state.level + " darajasidagi barcha so'zlarni ko'rib chiqdingiz!";
       $("level-up-btn").textContent = state.next_level + " darajasiga o'tish";
     } else lu.classList.add("hidden");
-    $("remind-note").textContent = "🔔 Har kuni " + state.remind_time + " da botda eslataman.";
+    $("remind-note").textContent = "🔔 Har kuni " + state.remind_time + " da botda eslataman";
     show("s-home");
+    (prog ? Promise.resolve(prog) : loadProgress()).then(renderHomeProgress).catch(() => {});
+  }
+  function renderHomeProgress(pr) {
+    $("streak-n").textContent = pr.current_streak;
+    const week = $("week"); week.innerHTML = "";
+    pr.daily.slice(-7).forEach((d, i, arr) => {
+      const active = d.learned + d.reviewed > 0;
+      const c = el("div", "day" + (active ? " on" : "") + (i === arr.length - 1 ? " today" : ""));
+      c.appendChild(el("i", null, active ? "🔥" : ""));
+      c.appendChild(document.createTextNode(WEEKDAYS[new Date(d.date + "T00:00:00").getDay()]));
+      week.appendChild(c);
+    });
+    const lv = pr.levels.find((x) => x.level === state.level) || { seen: 0, total: 0 };
+    const pct = lv.total ? Math.round(lv.seen * 100 / lv.total) : 0;
+    $("lvl-name").textContent = state.level + " darajasi";
+    $("lvl-count").textContent = lv.seen + " / " + lv.total + " so'z";
+    requestAnimationFrame(() => ($("lvl-bar").style.width = pct + "%"));
+    const daysLeft = state.daily_new ? Math.ceil((lv.total - lv.seen) / state.daily_new) : 0;
+    $("lvl-hint").textContent = lv.seen >= lv.total ? "Daraja to'liq ko'rib chiqildi 🎉"
+      : pct + "% bajarildi · shu sur'atda taxminan " + daysLeft + " kunda tugatasiz";
+    $("st-words").textContent = pr.total_words; $("st-mastered").textContent = pr.mastered;
+    $("st-acc").textContent = pr.accuracy == null ? "—" : pr.accuracy + "%";
   }
   $("level-up-btn").onclick = async () => {
-    try { state = await api("settings", { level: state.next_level }); haptic("success"); renderHome(); }
+    try { state = await api("settings", { level: state.next_level }); prog = null; haptic("success"); renderHome(); }
     catch (e) { toast(e.message); }
   };
   $("start").onclick = () => startSession("today");
   $("extra").onclick = () => startSession("extra");
-  $("open-settings").onclick = () => openSetup(true);
-  $("open-add").onclick = () => { ["a-word", "a-tr", "a-ex"].forEach((i) => ($(i).value = "")); show("s-add"); };
+
+  // ---------- rivojlanish ----------
+  async function openProgress() {
+    show("s-progress");
+    try { await loadProgress(); renderProgress(); } catch (e) { toast(e.message); }
+  }
+  function renderProgress() {
+    const pr = prog;
+    const lv = pr.levels.find((x) => x.level === state.level) || { seen: 0, total: 1, mastered: 0 };
+    const pct = lv.total ? Math.round(lv.seen * 100 / lv.total) : 0;
+    $("ring-pct").textContent = pct + "%"; $("ring-lvl").textContent = state.level;
+    requestAnimationFrame(() => ($("ring-arc").style.strokeDashoffset = 301.6 * (1 - pct / 100)));
+    $("ring-title").textContent = lv.seen + " / " + lv.total + " so'z ko'rildi";
+    $("ring-sub").textContent = lv.mastered + " tasi to'liq yodlangan. Jami so'zlaringiz: " + pr.total_words +
+      (pr.custom_words ? " (o'zingiz qo'shgan: " + pr.custom_words + ")" : "");
+
+    const tw = pr.this_week, lw = pr.last_week;
+    $("w-learned").textContent = tw.learned; $("w-reviewed").textContent = tw.reviewed;
+    const a = tw.learned + tw.reviewed, b = lw.learned + lw.reviewed, d = $("w-delta");
+    if (!a && !b) { d.textContent = "Bu hafta hali boshlanmadi — bugundan boshlang!"; d.style.color = "var(--hint)"; }
+    else if (!b) { d.textContent = "🚀 Ajoyib start! Bu hafta " + tw.days + " kun faol bo'ldingiz."; d.style.color = "var(--good)"; }
+    else {
+      const diff = Math.round((a - b) * 100 / b);
+      d.textContent = (diff >= 0 ? "⬆️ O'tgan haftadan " + diff + "% ko'p" : "⬇️ O'tgan haftadan " + Math.abs(diff) + "% kam — bir oz harakat qiling!") +
+        " · " + tw.days + " kun faol";
+      d.style.color = diff >= 0 ? "var(--good)" : "var(--bad)";
+    }
+
+    renderChart(); renderTable();
+
+    const st = $("stages"); st.innerHTML = "";
+    const vals = [...pr.stages, pr.mastered], max = Math.max(1, ...vals);
+    const names = ["1 kun", "2 kun", "7 kun", "30 kun", "Yodlangan"];
+    const cols = ["var(--r1)", "var(--r2)", "var(--r3)", "var(--r4)", "var(--good)"];
+    vals.forEach((v, i) => {
+      const s = el("div", "stage"), col = el("div", "col"), bar = el("i");
+      bar.style.height = Math.max(6, v / max * 100) + "%"; bar.style.setProperty("--c", cols[i]);
+      col.appendChild(bar); s.appendChild(col);
+      s.appendChild(el("b", null, v)); s.appendChild(el("span", null, (i === 4 ? "🎓 " : "") + names[i]));
+      st.appendChild(s);
+    });
+
+    const lvBox = $("levels"); lvBox.innerHTML = "";
+    pr.levels.forEach((x) => {
+      const r = el("div", "lv" + (x.level === state.level ? " cur" : ""));
+      r.appendChild(el("b", null, x.level));
+      const t = el("div", "track"), i = el("i"); t.appendChild(i); r.appendChild(t);
+      r.appendChild(el("span", null, x.seen + "/" + x.total));
+      lvBox.appendChild(r);
+      requestAnimationFrame(() => (i.style.width = (x.total ? x.seen * 100 / x.total : 0) + "%"));
+    });
+
+    const bd = $("badges"); bd.innerHTML = "";
+    pr.achievements.forEach((x) => {
+      const c = el("div", "badge" + (x.done ? "" : " off"));
+      c.appendChild(el("span", "e", x.emoji)); c.appendChild(document.createTextNode(x.title));
+      c.appendChild(el("small", null, x.done ? "✓ olindi" : x.have + " / " + x.goal));
+      bd.appendChild(c);
+    });
+
+    $("p-best").textContent = pr.best_streak; $("p-active").textContent = pr.active_days;
+    $("p-reviews").textContent = pr.reviews_total;
+  }
+
+  function renderChart() {
+    const box = $("chart"), data = prog.daily;
+    const W = Math.max(280, box.clientWidth || 320), H = 170, pad = { l: 26, r: 4, t: 10, b: 22 };
+    const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+    const max = Math.max(4, ...data.map((d) => d.learned + d.reviewed));
+    const step = Math.ceil(max / 4), top = step * 4;
+    const slot = iw / data.length, bw = Math.max(3, Math.min(14, slot - 3));
+    const y = (v) => pad.t + ih - (v / top) * ih;
+    const NS = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", "So'nggi 30 kunlik faollik grafigi");
+    const add = (name, attrs, parent) => { const n = document.createElementNS(NS, name); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || svg).appendChild(n); return n; };
+    for (let g = 0; g <= 4; g++) {
+      const v = g * step, yy = y(v);
+      add("line", { x1: pad.l, x2: W - pad.r, y1: yy, y2: yy, stroke: "var(--line)", "stroke-width": 1 });
+      add("text", { x: pad.l - 6, y: yy + 3, "text-anchor": "end", class: "axis" }).textContent = v;
+    }
+    // ustunning yuqori uchi yumaloq, pastki uchi asosga tegib turadi
+    const roundTop = (x, y0, w, h, r) => {
+      r = Math.min(r, h, w / 2);
+      return "M" + x + "," + (y0 + h) + "V" + (y0 + r) + "Q" + x + "," + y0 + " " + (x + r) + "," + y0 +
+        "H" + (x + w - r) + "Q" + (x + w) + "," + y0 + " " + (x + w) + "," + (y0 + r) + "V" + (y0 + h) + "Z";
+    };
+    data.forEach((d, i) => {
+      const x = pad.l + i * slot + (slot - bw) / 2;
+      const hL = (d.learned / top) * ih, hR = (d.reviewed / top) * ih, gap = d.learned && d.reviewed ? 2 : 0;
+      if (d.learned) {
+        const yy = pad.t + ih - hL;
+        if (d.reviewed) add("rect", { x, y: yy, width: bw, height: hL, fill: "var(--s1)" });
+        else add("path", { d: roundTop(x, yy, bw, hL, 4), fill: "var(--s1)" });
+      }
+      if (d.reviewed) {
+        const yy = pad.t + ih - hL - gap - hR;
+        add("path", { d: roundTop(x, yy, bw, Math.max(1, hR), 4), fill: "var(--s2)" });
+      }
+      if (i % 7 === 2 || i === data.length - 1) {
+        add("text", { x: x + bw / 2, y: H - 6, "text-anchor": "middle", class: "axis" }).textContent = i === data.length - 1 ? "bugun" : fmtDate(d.date);
+      }
+    });
+    add("line", { x1: pad.l, x2: W - pad.r, y1: pad.t + ih, y2: pad.t + ih, stroke: "var(--hint)", "stroke-opacity": .4 });
+    const hl = add("rect", { x: 0, y: pad.t, width: slot, height: ih, fill: "var(--text)", opacity: 0, rx: 4 });
+    box.innerHTML = ""; box.appendChild(svg);
+    const tip = el("div", "tip hidden"); box.appendChild(tip);
+    const pick = (ev) => {
+      const r = svg.getBoundingClientRect(), px = ((ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left) * W / r.width;
+      const i = Math.floor((px - pad.l) / slot);
+      if (i < 0 || i >= data.length) return hide();
+      const d = data[i];
+      hl.setAttribute("x", pad.l + i * slot); hl.setAttribute("opacity", .06);
+      tip.innerHTML = ""; tip.appendChild(el("b", null, fmtDate(d.date)));
+      tip.appendChild(el("div", null, "Yangi: " + d.learned + " · Takrorlash: " + d.reviewed));
+      tip.classList.remove("hidden");
+      const left = (pad.l + (i + .5) * slot) / W * r.width;
+      tip.style.left = Math.min(Math.max(left, 70), r.width - 70) + "px";
+      tip.style.top = (y(d.learned + d.reviewed) / H * r.height - 8) + "px";
+    };
+    const hide = () => { tip.classList.add("hidden"); hl.setAttribute("opacity", 0); };
+    svg.addEventListener("pointermove", pick); svg.addEventListener("pointerdown", pick);
+    svg.addEventListener("pointerleave", hide);
+  }
+  function renderTable() {
+    const w = $("table-wrap"); w.innerHTML = "";
+    const t = el("table"), head = el("tr");
+    ["Sana", "Yangi", "Takrorlash"].forEach((h) => head.appendChild(el("th", null, h)));
+    t.appendChild(head);
+    prog.daily.slice().reverse().filter((d) => d.learned + d.reviewed).forEach((d) => {
+      const r = el("tr");
+      [fmtDate(d.date), d.learned, d.reviewed].forEach((v) => r.appendChild(el("td", null, v)));
+      t.appendChild(r);
+    });
+    if (t.children.length === 1) w.appendChild(el("p", "muted", "Hali faollik yo'q."));
+    else w.appendChild(t);
+  }
+  $("table-toggle").onclick = () => {
+    const h = $("table-wrap").classList.toggle("hidden");
+    $("table-toggle").textContent = h ? "Jadval ko'rinishi" : "Jadvalni yashirish";
+  };
 
   // ---------- mashg'ulot ----------
   async function startSession(kind) {
@@ -323,16 +686,15 @@
     $("counter").textContent = (pos + 1) + " / " + n;
     $("progress").style.width = (pos / n * 100) + "%";
     const isNew = c.type === "new", en = c.dir === "en";
-    $("c-tag").textContent = isNew ? "Yangi so'z" : (en ? "Tarjimasini eslang" : "Inglizchasini eslang");
+    const tag = $("c-tag");
+    tag.textContent = isNew ? "✨ Yangi so'z" : (en ? "Tarjimasini eslang" : "Inglizchasini eslang");
+    tag.classList.toggle("new", isNew);
     $("c-front").textContent = isNew || en ? c.word : c.translation;
     $("c-tr").textContent = isNew || en ? c.transcription : "";
     $("c-meaning").textContent = isNew || en ? c.translation : c.word;
     $("c-tr2").textContent = !isNew && !en ? c.transcription : "";
     const ex = $("c-ex"); ex.innerHTML = "";
-    if (c.example_en) {
-      ex.textContent = c.example_en;
-      if (c.example_uz) { const i = document.createElement("i"); i.textContent = c.example_uz; ex.appendChild(i); }
-    }
+    if (c.example_en) { ex.textContent = c.example_en; if (c.example_uz) ex.appendChild(el("i", null, c.example_uz)); }
     ex.classList.toggle("hidden", !c.example_en);
     $("c-back").classList.toggle("hidden", !isNew);
     $("c-say").classList.toggle("hidden", !(isNew || en));
@@ -345,10 +707,8 @@
   $("c-say").onclick = () => speak(session.cards[pos].word);
   $("b-reveal").onclick = () => {
     tap();
-    $("c-back").classList.remove("hidden");
-    $("c-say").classList.remove("hidden");
-    $("act-reveal").classList.add("hidden");
-    $("act-judge").classList.remove("hidden");
+    $("c-back").classList.remove("hidden"); $("c-say").classList.remove("hidden");
+    $("act-reveal").classList.add("hidden"); $("act-judge").classList.remove("hidden");
     speak(session.cards[pos].word);
   };
   async function answer(result) {
@@ -363,27 +723,38 @@
   $("b-learn").onclick = () => answer("learn");
   $("b-yes").onclick = () => answer("known");
   $("b-no").onclick = () => answer("unknown");
+  async function quit() {
+    try { state = await api("state"); } catch (e) {}
+    prog = null; renderHome();
+  }
+  $("quit").onclick = quit;
+  if (tg && tg.BackButton) tg.BackButton.onClick(quit);
 
   function showSummary(r) {
-    state = r.state; const s = r.summary, lines = [];
-    if (s.learned) lines.push("📘 Yangi so'zlar: " + s.learned);
-    if (s.correct || s.wrong) lines.push("✅ Bildim: " + s.correct + "   ❌ Bilmadim: " + s.wrong);
-    if (s.wrong) lines.push("Bilmagan so'zlaringiz ertaga yana chiqadi.");
-    const left = state.plan.due + state.plan.new;
+    state = r.state; prog = null;
+    const s = r.summary, left = state.plan.due + state.plan.new;
+    const res = $("d-result"); res.innerHTML = "";
+    const cell = (v, t) => { const d = el("div"); d.appendChild(el("b", null, v)); d.appendChild(document.createTextNode(t)); res.appendChild(d); };
+    if (s.learned) cell(s.learned, "yangi so'z");
+    if (s.correct || s.wrong) { cell(s.correct, "✅ bildim"); cell(s.wrong, "❌ bilmadim"); }
+    const lines = [];
+    if (s.wrong) lines.push("Bilmagan so'zlaringiz ertaga yana chiqadi — bu normal holat.");
     if (s.day_done) {
       $("d-emoji").textContent = "🎉"; $("d-title").textContent = "Bugungi reja bajarildi!";
       lines.push("🔥 Ketma-ket " + s.streak + " kun. Ertaga ham kutaman!");
+      haptic("success");
     } else {
-      $("d-emoji").textContent = "👍"; $("d-title").textContent = "Barakalla!";
+      $("d-emoji").textContent = "👏"; $("d-title").textContent = "Barakalla!";
       if (left) lines.push("Yana " + state.plan.due + " ta takrorlash va " + state.plan.new + " ta yangi so'z qoldi.");
     }
-    $("d-text").innerHTML = ""; lines.forEach((l) => { const p = document.createElement("p"); p.textContent = l; p.style.marginTop = "6px"; $("d-text").appendChild(p); });
+    $("d-text").textContent = lines.join(" ");
     $("d-continue").classList.toggle("hidden", !left);
     $("progress").style.width = "100%";
     show("s-done");
   }
   $("d-continue").onclick = () => startSession("today");
   $("d-home").onclick = () => renderHome();
+  $("d-progress").onclick = () => openProgress();
 
   // ---------- so'z qo'shish ----------
   $("a-save").onclick = async () => {
@@ -392,21 +763,16 @@
       const r = await api("add", { word: $("a-word").value, translation: $("a-tr").value, example: $("a-ex").value });
       if (r.status === "exists") toast("Bu so'z allaqachon ro'yxatingizda bor");
       else { haptic("success"); toast("Qo'shildi ✅ Ertaga takrorlaysiz"); }
-      state = await api("state"); renderHome();
+      state = await api("state"); prog = null; renderHome();
     } catch (e) { toast(e.message); } finally { b.disabled = false; }
   };
-  $("a-back").onclick = () => renderHome();
-
-  if (tg && tg.BackButton) tg.BackButton.onClick(async () => {
-    if ($("s-card").classList.contains("on")) {
-      try { state = await api("state"); } catch (e) {}
-    }
-    renderHome();
-  });
 
   // ---------- ishga tushirish ----------
   async function boot() {
-    if (tg) { tg.ready(); tg.expand(); }
+    if (tg) {
+      tg.ready(); tg.expand();
+      try { tg.setHeaderColor("secondary_bg_color"); tg.setBackgroundColor("secondary_bg_color"); } catch (e) {}
+    }
     if (!tg || !tg.initData) {
       $("loading-text").textContent = "Bu ilova Telegram ichida ochiladi. Botga kirib, «📱 Ilova» tugmasini bosing.";
       return;

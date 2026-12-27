@@ -9,6 +9,9 @@ So'z o'rganilgan kundan **1, 2, 7 va 30 kun** o'tib takrorlanadi.
 - Takrorlash vaqti kelganda har kuni o'zi eslatadi (tanlangan vaqtda), mashg'ulot bajarilmagan bo'lsa 20:00 da yana eslatadi
 - `/add` orqali o'z so'zlaringizni qo'shish
 - Statistika: yodlangan so'zlar, jarayondagi so'zlar, ketma-ket kunlar
+- **📈 Shaxsiy rivojlanish**: daraja bo'yicha o'sish, 30 kunlik faollik grafigi, xotira bosqichlari,
+  shu hafta va o'tgan hafta taqqoslanishi, eng uzun seriya, yutuqlar (🌱 birinchi so'z … 🏆 30 kun ketma-ket).
+  Dushanba kungi eslatmaga o'tgan haftaning qisqa hisoboti qo'shiladi
 - **📱 Mini App** — kartochkalarni Telegram ichida ochiladigan chiroyli ilovada o'rganish
   (so'zni ovoz chiqarib aytadi). Bot bilan bir xil baza: qayerda o'rgansangiz ham natija bitta
 
@@ -208,11 +211,20 @@ app/
   texts.py        barcha matnlar
   keyboards.py    tugmalar
   webapp.py       Mini App serveri va API
+  progress.py     shaxsiy rivojlanish statistikasi
   handlers/       buyruqlar va tugmalar
 data/words.json   so'zlar bazasi
 webapp/           Mini App sahifasi (index.html)
 tests/            pytest testlari
 deploy/           systemd fayli
+```
+
+## Bot rasmi va tavsifi
+
+`assets/avatar.svg` (manba) va `assets/avatar.png` — bot rasmi. Rasm va tavsifni bir buyruq bilan o'rnatish:
+
+```bash
+python scripts/set_profile.py
 ```
 
 ## So'z qo'shish yoki tuzatish

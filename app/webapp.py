@@ -17,6 +17,7 @@ from .db import DB, GLOBAL_OWNER, LEVELS
 from .handlers.add import normalize_word
 from .handlers.session import EXTRA_COUNT, REVIEW_LIMIT, build_cards
 from .handlers.start import parse_time
+from .progress import progress
 from .words import next_level
 
 log = logging.getLogger(__name__)
@@ -198,6 +199,12 @@ async def api_add(request: web.Request) -> web.Response:
     return web.json_response({"status": "added", "translation": translation})
 
 
+async def api_progress(request: web.Request) -> web.Response:
+    uid = _user_id(request)
+    db = request.app[DB_KEY]
+    return web.json_response(progress(db, uid, user_today(db, uid), days=30))
+
+
 async def index(request: web.Request) -> web.FileResponse:
     return web.FileResponse(STATIC_DIR / "index.html",
                             headers={"Cache-Control": "no-cache"})
@@ -214,6 +221,7 @@ def create_app(db: DB, bot_token: str, default_tz: str) -> web.Application:
     app.router.add_post("/api/session", api_session)
     app.router.add_post("/api/answer", api_answer)
     app.router.add_post("/api/add", api_add)
+    app.router.add_get("/api/progress", api_progress)
     return app
 
 

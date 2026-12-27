@@ -5,13 +5,14 @@ Har daqiqada bitta vazifa ishlaydi va bazadagi holatga qarab qaror qiladi. Bazad
 tushganda eslatmalar o'zi tiklanadi va bir kunda takror yuborilmaydi.
 """
 import logging
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from aiogram import Bot
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
 
 from . import keyboards as K
 from . import texts as T
+from .progress import progress
 from .common import local_now, today_plan
 from .db import DB
 from .safe_send import safe_send
@@ -54,6 +55,10 @@ async def process_user(bot: Bot, db: DB, user, evening_time: str, now: datetime 
         streak = db.current_streak(uid, day)
         if streak:
             text += T.REMIND_STREAK.format(streak=streak)
+        if day.weekday() == 0:  # dushanba: o'tgan haftaning qisqa hisoboti
+            wk = progress(db, uid, day - timedelta(days=1), days=7)["this_week"]
+            if wk["learned"] or wk["reviewed"]:
+                text += T.REMIND_WEEKLY.format(**wk)
         ok = await safe_send(bot, db, uid, text, reply_markup=K.start_today())
         return "morning" if ok else None
 
