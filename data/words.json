@@ -1,0 +1,5354 @@
+[
+ {
+  "word": "apple",
+  "transcription": "/ˈæpl/",
+  "translation_uz": "olma",
+  "example_en": "I eat an apple every day.",
+  "example_uz": "Men har kuni bitta olma yeyman.",
+  "level": "A1"
+ },
+ {
+  "word": "book",
+  "transcription": "/bʊk/",
+  "translation_uz": "kitob",
+  "example_en": "This book is very interesting.",
+  "example_uz": "Bu kitob juda qiziqarli.",
+  "level": "A1"
+ },
+ {
+  "word": "house",
+  "transcription": "/haʊs/",
+  "translation_uz": "uy",
+  "example_en": "Their house is near the park.",
+  "example_uz": "Ularning uyi bog'ning yonida.",
+  "level": "A1"
+ },
+ {
+  "word": "water",
+  "transcription": "/ˈwɔːtə/",
+  "translation_uz": "suv",
+  "example_en": "Can I have a glass of water?",
+  "example_uz": "Bir stakan suv bera olasizmi?",
+  "level": "A1"
+ },
+ {
+  "word": "friend",
+  "transcription": "/frend/",
+  "translation_uz": "do'st",
+  "example_en": "She is my best friend.",
+  "example_uz": "U mening eng yaqin do'stim.",
+  "level": "A1"
+ },
+ {
+  "word": "family",
+  "transcription": "/ˈfæməli/",
+  "translation_uz": "oila",
+  "example_en": "My family is big.",
+  "example_uz": "Mening oilam katta.",
+  "level": "A1"
+ },
+ {
+  "word": "mother",
+  "transcription": "/ˈmʌðə/",
+  "translation_uz": "ona",
+  "example_en": "My mother is a teacher.",
+  "example_uz": "Onam o'qituvchi.",
+  "level": "A1"
+ },
+ {
+  "word": "father",
+  "transcription": "/ˈfɑːðə/",
+  "translation_uz": "ota",
+  "example_en": "My father works in a bank.",
+  "example_uz": "Otam bankda ishlaydi.",
+  "level": "A1"
+ },
+ {
+  "word": "brother",
+  "transcription": "/ˈbrʌðə/",
+  "translation_uz": "aka, uka",
+  "example_en": "My brother is ten years old.",
+  "example_uz": "Ukam o'n yoshda.",
+  "level": "A1"
+ },
+ {
+  "word": "sister",
+  "transcription": "/ˈsɪstə/",
+  "translation_uz": "opa, singil",
+  "example_en": "I have two sisters.",
+  "example_uz": "Mening ikkita singlim bor.",
+  "level": "A1"
+ },
+ {
+  "word": "child",
+  "transcription": "/tʃaɪld/",
+  "translation_uz": "bola",
+  "example_en": "The child is playing in the garden.",
+  "example_uz": "Bola bog'da o'ynayapti.",
+  "level": "A1"
+ },
+ {
+  "word": "school",
+  "transcription": "/skuːl/",
+  "translation_uz": "maktab",
+  "example_en": "I go to school by bus.",
+  "example_uz": "Men maktabga avtobusda boraman.",
+  "level": "A1"
+ },
+ {
+  "word": "teacher",
+  "transcription": "/ˈtiːtʃə/",
+  "translation_uz": "o'qituvchi",
+  "example_en": "Our teacher is very kind.",
+  "example_uz": "O'qituvchimiz juda mehribon.",
+  "level": "A1"
+ },
+ {
+  "word": "student",
+  "transcription": "/ˈstjuːdnt/",
+  "translation_uz": "talaba, o'quvchi",
+  "example_en": "He is a student at the university.",
+  "example_uz": "U universitet talabasi.",
+  "level": "A1"
+ },
+ {
+  "word": "city",
+  "transcription": "/ˈsɪti/",
+  "translation_uz": "shahar",
+  "example_en": "Tashkent is a big city.",
+  "example_uz": "Toshkent katta shahar.",
+  "level": "A1"
+ },
+ {
+  "word": "country",
+  "transcription": "/ˈkʌntri/",
+  "translation_uz": "mamlakat",
+  "example_en": "Uzbekistan is a beautiful country.",
+  "example_uz": "O'zbekiston go'zal mamlakat.",
+  "level": "A1"
+ },
+ {
+  "word": "car",
+  "transcription": "/kɑː/",
+  "translation_uz": "mashina",
+  "example_en": "His car is black.",
+  "example_uz": "Uning mashinasi qora.",
+  "level": "A1"
+ },
+ {
+  "word": "bus",
+  "transcription": "/bʌs/",
+  "translation_uz": "avtobus",
+  "example_en": "The bus is late today.",
+  "example_uz": "Bugun avtobus kechikdi.",
+  "level": "A1"
+ },
+ {
+  "word": "train",
+  "transcription": "/treɪn/",
+  "translation_uz": "poyezd",
+  "example_en": "We went to Samarkand by train.",
+  "example_uz": "Biz Samarqandga poyezdda bordik.",
+  "level": "A1"
+ },
+ {
+  "word": "street",
+  "transcription": "/striːt/",
+  "translation_uz": "ko'cha",
+  "example_en": "I live on this street.",
+  "example_uz": "Men shu ko'chada yashayman.",
+  "level": "A1"
+ },
+ {
+  "word": "shop",
+  "transcription": "/ʃɒp/",
+  "translation_uz": "do'kon",
+  "example_en": "The shop opens at nine.",
+  "example_uz": "Do'kon soat to'qqizda ochiladi.",
+  "level": "A1"
+ },
+ {
+  "word": "money",
+  "transcription": "/ˈmʌni/",
+  "translation_uz": "pul",
+  "example_en": "I don't have much money.",
+  "example_uz": "Menda ko'p pul yo'q.",
+  "level": "A1"
+ },
+ {
+  "word": "food",
+  "transcription": "/fuːd/",
+  "translation_uz": "ovqat",
+  "example_en": "The food here is very tasty.",
+  "example_uz": "Bu yerdagi ovqat juda mazali.",
+  "level": "A1"
+ },
+ {
+  "word": "bread",
+  "transcription": "/bred/",
+  "translation_uz": "non",
+  "example_en": "We buy fresh bread every morning.",
+  "example_uz": "Biz har tong yangi non olamiz.",
+  "level": "A1"
+ },
+ {
+  "word": "milk",
+  "transcription": "/mɪlk/",
+  "translation_uz": "sut",
+  "example_en": "Children should drink milk.",
+  "example_uz": "Bolalar sut ichishi kerak.",
+  "level": "A1"
+ },
+ {
+  "word": "tea",
+  "transcription": "/tiː/",
+  "translation_uz": "choy",
+  "example_en": "Would you like some green tea?",
+  "example_uz": "Ko'k choy ichasizmi?",
+  "level": "A1"
+ },
+ {
+  "word": "coffee",
+  "transcription": "/ˈkɒfi/",
+  "translation_uz": "qahva",
+  "example_en": "I drink coffee in the morning.",
+  "example_uz": "Men ertalab qahva ichaman.",
+  "level": "A1"
+ },
+ {
+  "word": "egg",
+  "transcription": "/eɡ/",
+  "translation_uz": "tuxum",
+  "example_en": "I had two eggs for breakfast.",
+  "example_uz": "Nonushtaga ikkita tuxum yedim.",
+  "level": "A1"
+ },
+ {
+  "word": "meat",
+  "transcription": "/miːt/",
+  "translation_uz": "go'sht",
+  "example_en": "Plov is made with meat and rice.",
+  "example_uz": "Palov go'sht va guruchdan tayyorlanadi.",
+  "level": "A1"
+ },
+ {
+  "word": "fish",
+  "transcription": "/fɪʃ/",
+  "translation_uz": "baliq",
+  "example_en": "My father likes fish.",
+  "example_uz": "Otam baliqni yaxshi ko'radi.",
+  "level": "A1"
+ },
+ {
+  "word": "fruit",
+  "transcription": "/fruːt/",
+  "translation_uz": "meva",
+  "example_en": "Fruit is good for your health.",
+  "example_uz": "Meva sog'liq uchun foydali.",
+  "level": "A1"
+ },
+ {
+  "word": "vegetable",
+  "transcription": "/ˈvedʒtəbl/",
+  "translation_uz": "sabzavot",
+  "example_en": "Eat more vegetables.",
+  "example_uz": "Ko'proq sabzavot yeng.",
+  "level": "A1"
+ },
+ {
+  "word": "dog",
+  "transcription": "/dɒɡ/",
+  "translation_uz": "it",
+  "example_en": "The dog is sleeping.",
+  "example_uz": "It uxlayapti.",
+  "level": "A1"
+ },
+ {
+  "word": "cat",
+  "transcription": "/kæt/",
+  "translation_uz": "mushuk",
+  "example_en": "Our cat is white.",
+  "example_uz": "Bizning mushukimiz oq.",
+  "level": "A1"
+ },
+ {
+  "word": "bird",
+  "transcription": "/bɜːd/",
+  "translation_uz": "qush",
+  "example_en": "A bird is singing in the tree.",
+  "example_uz": "Daraxtda qush sayrayapti.",
+  "level": "A1"
+ },
+ {
+  "word": "tree",
+  "transcription": "/triː/",
+  "translation_uz": "daraxt",
+  "example_en": "There is a big tree in our yard.",
+  "example_uz": "Hovlimizda katta daraxt bor.",
+  "level": "A1"
+ },
+ {
+  "word": "flower",
+  "transcription": "/ˈflaʊə/",
+  "translation_uz": "gul",
+  "example_en": "She gave me a flower.",
+  "example_uz": "U menga gul berdi.",
+  "level": "A1"
+ },
+ {
+  "word": "sun",
+  "transcription": "/sʌn/",
+  "translation_uz": "quyosh",
+  "example_en": "The sun is very hot today.",
+  "example_uz": "Bugun quyosh juda qizdiryapti.",
+  "level": "A1"
+ },
+ {
+  "word": "rain",
+  "transcription": "/reɪn/",
+  "translation_uz": "yomg'ir",
+  "example_en": "I like the sound of rain.",
+  "example_uz": "Men yomg'ir tovushini yoqtiraman.",
+  "level": "A1"
+ },
+ {
+  "word": "snow",
+  "transcription": "/snəʊ/",
+  "translation_uz": "qor",
+  "example_en": "There is a lot of snow in winter.",
+  "example_uz": "Qishda qor ko'p bo'ladi.",
+  "level": "A1"
+ },
+ {
+  "word": "day",
+  "transcription": "/deɪ/",
+  "translation_uz": "kun",
+  "example_en": "Have a nice day!",
+  "example_uz": "Kuningiz yaxshi o'tsin!",
+  "level": "A1"
+ },
+ {
+  "word": "night",
+  "transcription": "/naɪt/",
+  "translation_uz": "tun, kecha",
+  "example_en": "I sleep eight hours every night.",
+  "example_uz": "Men har kecha sakkiz soat uxlayman.",
+  "level": "A1"
+ },
+ {
+  "word": "morning",
+  "transcription": "/ˈmɔːnɪŋ/",
+  "translation_uz": "ertalab, tong",
+  "example_en": "I run every morning.",
+  "example_uz": "Men har tong yuguraman.",
+  "level": "A1"
+ },
+ {
+  "word": "evening",
+  "transcription": "/ˈiːvnɪŋ/",
+  "translation_uz": "kechqurun",
+  "example_en": "We watch TV in the evening.",
+  "example_uz": "Biz kechqurun televizor ko'ramiz.",
+  "level": "A1"
+ },
+ {
+  "word": "week",
+  "transcription": "/wiːk/",
+  "translation_uz": "hafta",
+  "example_en": "I play football twice a week.",
+  "example_uz": "Men haftada ikki marta futbol o'ynayman.",
+  "level": "A1"
+ },
+ {
+  "word": "month",
+  "transcription": "/mʌnθ/",
+  "translation_uz": "oy",
+  "example_en": "My birthday is next month.",
+  "example_uz": "Tug'ilgan kunim keyingi oyda.",
+  "level": "A1"
+ },
+ {
+  "word": "year",
+  "transcription": "/jɪə/",
+  "translation_uz": "yil",
+  "example_en": "She is twenty years old.",
+  "example_uz": "U yigirma yoshda.",
+  "level": "A1"
+ },
+ {
+  "word": "time",
+  "transcription": "/taɪm/",
+  "translation_uz": "vaqt",
+  "example_en": "I don't have time today.",
+  "example_uz": "Bugun vaqtim yo'q.",
+  "level": "A1"
+ },
+ {
+  "word": "door",
+  "transcription": "/dɔː/",
+  "translation_uz": "eshik",
+  "example_en": "Please close the door.",
+  "example_uz": "Iltimos, eshikni yoping.",
+  "level": "A1"
+ },
+ {
+  "word": "window",
+  "transcription": "/ˈwɪndəʊ/",
+  "translation_uz": "deraza",
+  "example_en": "Open the window, please.",
+  "example_uz": "Derazani oching, iltimos.",
+  "level": "A1"
+ },
+ {
+  "word": "table",
+  "transcription": "/ˈteɪbl/",
+  "translation_uz": "stol",
+  "example_en": "The keys are on the table.",
+  "example_uz": "Kalitlar stol ustida.",
+  "level": "A1"
+ },
+ {
+  "word": "chair",
+  "transcription": "/tʃeə/",
+  "translation_uz": "stul",
+  "example_en": "Sit on this chair.",
+  "example_uz": "Shu stulga o'tiring.",
+  "level": "A1"
+ },
+ {
+  "word": "bed",
+  "transcription": "/bed/",
+  "translation_uz": "karavot",
+  "example_en": "I go to bed at eleven.",
+  "example_uz": "Men soat o'n birda yotaman.",
+  "level": "A1"
+ },
+ {
+  "word": "room",
+  "transcription": "/ruːm/",
+  "translation_uz": "xona",
+  "example_en": "My room is small but clean.",
+  "example_uz": "Xonam kichik, lekin toza.",
+  "level": "A1"
+ },
+ {
+  "word": "kitchen",
+  "transcription": "/ˈkɪtʃɪn/",
+  "translation_uz": "oshxona",
+  "example_en": "Mother is cooking in the kitchen.",
+  "example_uz": "Onam oshxonada ovqat pishiryapti.",
+  "level": "A1"
+ },
+ {
+  "word": "phone",
+  "transcription": "/fəʊn/",
+  "translation_uz": "telefon",
+  "example_en": "My phone is in my bag.",
+  "example_uz": "Telefonim sumkamda.",
+  "level": "A1"
+ },
+ {
+  "word": "computer",
+  "transcription": "/kəmˈpjuːtə/",
+  "translation_uz": "kompyuter",
+  "example_en": "I work on a computer.",
+  "example_uz": "Men kompyuterda ishlayman.",
+  "level": "A1"
+ },
+ {
+  "word": "name",
+  "transcription": "/neɪm/",
+  "translation_uz": "ism",
+  "example_en": "What is your name?",
+  "example_uz": "Ismingiz nima?",
+  "level": "A1"
+ },
+ {
+  "word": "job",
+  "transcription": "/dʒɒb/",
+  "translation_uz": "ish, kasb",
+  "example_en": "He has a good job.",
+  "example_uz": "Uning yaxshi ishi bor.",
+  "level": "A1"
+ },
+ {
+  "word": "work",
+  "transcription": "/wɜːk/",
+  "translation_uz": "ishlamoq",
+  "example_en": "I work from nine to six.",
+  "example_uz": "Men to'qqizdan oltigacha ishlayman.",
+  "level": "A1"
+ },
+ {
+  "word": "go",
+  "transcription": "/ɡəʊ/",
+  "translation_uz": "bormoq",
+  "example_en": "Let's go to the cinema.",
+  "example_uz": "Kinoga boraylik.",
+  "level": "A1"
+ },
+ {
+  "word": "come",
+  "transcription": "/kʌm/",
+  "translation_uz": "kelmoq",
+  "example_en": "Come here, please.",
+  "example_uz": "Bu yoqqa keling, iltimos.",
+  "level": "A1"
+ },
+ {
+  "word": "eat",
+  "transcription": "/iːt/",
+  "translation_uz": "yemoq",
+  "example_en": "What do you want to eat?",
+  "example_uz": "Nima yegingiz keladi?",
+  "level": "A1"
+ },
+ {
+  "word": "drink",
+  "transcription": "/drɪŋk/",
+  "translation_uz": "ichmoq",
+  "example_en": "Drink more water.",
+  "example_uz": "Ko'proq suv iching.",
+  "level": "A1"
+ },
+ {
+  "word": "sleep",
+  "transcription": "/sliːp/",
+  "translation_uz": "uxlamoq",
+  "example_en": "The baby is sleeping now.",
+  "example_uz": "Chaqaloq hozir uxlayapti.",
+  "level": "A1"
+ },
+ {
+  "word": "read",
+  "transcription": "/riːd/",
+  "translation_uz": "o'qimoq",
+  "example_en": "I read a book every week.",
+  "example_uz": "Men har hafta bitta kitob o'qiyman.",
+  "level": "A1"
+ },
+ {
+  "word": "write",
+  "transcription": "/raɪt/",
+  "translation_uz": "yozmoq",
+  "example_en": "Write your name here.",
+  "example_uz": "Ismingizni shu yerga yozing.",
+  "level": "A1"
+ },
+ {
+  "word": "speak",
+  "transcription": "/spiːk/",
+  "translation_uz": "gapirmoq",
+  "example_en": "Do you speak English?",
+  "example_uz": "Inglizcha gapirasizmi?",
+  "level": "A1"
+ },
+ {
+  "word": "listen",
+  "transcription": "/ˈlɪsn/",
+  "translation_uz": "tinglamoq",
+  "example_en": "Listen to the teacher.",
+  "example_uz": "O'qituvchini tinglang.",
+  "level": "A1"
+ },
+ {
+  "word": "see",
+  "transcription": "/siː/",
+  "translation_uz": "ko'rmoq",
+  "example_en": "I can see the mountains from here.",
+  "example_uz": "Bu yerdan tog'larni ko'ra olaman.",
+  "level": "A1"
+ },
+ {
+  "word": "look",
+  "transcription": "/lʊk/",
+  "translation_uz": "qaramoq",
+  "example_en": "Look at this picture.",
+  "example_uz": "Bu rasmga qarang.",
+  "level": "A1"
+ },
+ {
+  "word": "buy",
+  "transcription": "/baɪ/",
+  "translation_uz": "sotib olmoq",
+  "example_en": "I want to buy a new phone.",
+  "example_uz": "Yangi telefon sotib olmoqchiman.",
+  "level": "A1"
+ },
+ {
+  "word": "sell",
+  "transcription": "/sel/",
+  "translation_uz": "sotmoq",
+  "example_en": "They sell fruit at the market.",
+  "example_uz": "Ular bozorda meva sotishadi.",
+  "level": "A1"
+ },
+ {
+  "word": "give",
+  "transcription": "/ɡɪv/",
+  "translation_uz": "bermoq",
+  "example_en": "Give me your hand.",
+  "example_uz": "Qo'lingizni bering.",
+  "level": "A1"
+ },
+ {
+  "word": "take",
+  "transcription": "/teɪk/",
+  "translation_uz": "olmoq",
+  "example_en": "Take an umbrella with you.",
+  "example_uz": "O'zingiz bilan soyabon oling.",
+  "level": "A1"
+ },
+ {
+  "word": "open",
+  "transcription": "/ˈəʊpən/",
+  "translation_uz": "ochmoq",
+  "example_en": "Open your books, please.",
+  "example_uz": "Kitoblaringizni oching.",
+  "level": "A1"
+ },
+ {
+  "word": "close",
+  "transcription": "/kləʊz/",
+  "translation_uz": "yopmoq",
+  "example_en": "Close your eyes.",
+  "example_uz": "Ko'zlaringizni yuming.",
+  "level": "A1"
+ },
+ {
+  "word": "live",
+  "transcription": "/lɪv/",
+  "translation_uz": "yashamoq",
+  "example_en": "We live in Tashkent.",
+  "example_uz": "Biz Toshkentda yashaymiz.",
+  "level": "A1"
+ },
+ {
+  "word": "love",
+  "transcription": "/lʌv/",
+  "translation_uz": "sevmoq",
+  "example_en": "I love my family.",
+  "example_uz": "Men oilamni sevaman.",
+  "level": "A1"
+ },
+ {
+  "word": "like",
+  "transcription": "/laɪk/",
+  "translation_uz": "yoqtirmoq",
+  "example_en": "I like ice cream.",
+  "example_uz": "Men muzqaymoqni yoqtiraman.",
+  "level": "A1"
+ },
+ {
+  "word": "want",
+  "transcription": "/wɒnt/",
+  "translation_uz": "xohlamoq",
+  "example_en": "I want to learn English.",
+  "example_uz": "Men ingliz tilini o'rganmoqchiman.",
+  "level": "A1"
+ },
+ {
+  "word": "know",
+  "transcription": "/nəʊ/",
+  "translation_uz": "bilmoq",
+  "example_en": "I don't know his address.",
+  "example_uz": "Uning manzilini bilmayman.",
+  "level": "A1"
+ },
+ {
+  "word": "think",
+  "transcription": "/θɪŋk/",
+  "translation_uz": "o'ylamoq",
+  "example_en": "I think it will rain.",
+  "example_uz": "Menimcha, yomg'ir yog'adi.",
+  "level": "A1"
+ },
+ {
+  "word": "help",
+  "transcription": "/help/",
+  "translation_uz": "yordam bermoq",
+  "example_en": "Can you help me?",
+  "example_uz": "Menga yordam bera olasizmi?",
+  "level": "A1"
+ },
+ {
+  "word": "play",
+  "transcription": "/pleɪ/",
+  "translation_uz": "o'ynamoq",
+  "example_en": "The children play in the yard.",
+  "example_uz": "Bolalar hovlida o'ynashadi.",
+  "level": "A1"
+ },
+ {
+  "word": "run",
+  "transcription": "/rʌn/",
+  "translation_uz": "yugurmoq",
+  "example_en": "He runs very fast.",
+  "example_uz": "U juda tez yuguradi.",
+  "level": "A1"
+ },
+ {
+  "word": "walk",
+  "transcription": "/wɔːk/",
+  "translation_uz": "yurmoq, piyoda yurmoq",
+  "example_en": "I walk to work.",
+  "example_uz": "Men ishga piyoda boraman.",
+  "level": "A1"
+ },
+ {
+  "word": "sit",
+  "transcription": "/sɪt/",
+  "translation_uz": "o'tirmoq",
+  "example_en": "Please sit down.",
+  "example_uz": "Iltimos, o'tiring.",
+  "level": "A1"
+ },
+ {
+  "word": "stand",
+  "transcription": "/stænd/",
+  "translation_uz": "turmoq",
+  "example_en": "Stand up, please.",
+  "example_uz": "Iltimos, o'rningizdan turing.",
+  "level": "A1"
+ },
+ {
+  "word": "learn",
+  "transcription": "/lɜːn/",
+  "translation_uz": "o'rganmoq",
+  "example_en": "We learn new words every day.",
+  "example_uz": "Biz har kuni yangi so'zlar o'rganamiz.",
+  "level": "A1"
+ },
+ {
+  "word": "big",
+  "transcription": "/bɪɡ/",
+  "translation_uz": "katta",
+  "example_en": "They have a big garden.",
+  "example_uz": "Ularning katta bog'i bor.",
+  "level": "A1"
+ },
+ {
+  "word": "small",
+  "transcription": "/smɔːl/",
+  "translation_uz": "kichik",
+  "example_en": "I live in a small town.",
+  "example_uz": "Men kichik shaharchada yashayman.",
+  "level": "A1"
+ },
+ {
+  "word": "good",
+  "transcription": "/ɡʊd/",
+  "translation_uz": "yaxshi",
+  "example_en": "This is a good idea.",
+  "example_uz": "Bu yaxshi fikr.",
+  "level": "A1"
+ },
+ {
+  "word": "bad",
+  "transcription": "/bæd/",
+  "translation_uz": "yomon",
+  "example_en": "The weather is bad today.",
+  "example_uz": "Bugun havo yomon.",
+  "level": "A1"
+ },
+ {
+  "word": "new",
+  "transcription": "/njuː/",
+  "translation_uz": "yangi",
+  "example_en": "I have a new bag.",
+  "example_uz": "Mening yangi sumkam bor.",
+  "level": "A1"
+ },
+ {
+  "word": "old",
+  "transcription": "/əʊld/",
+  "translation_uz": "eski, keksa",
+  "example_en": "This is a very old building.",
+  "example_uz": "Bu juda eski bino.",
+  "level": "A1"
+ },
+ {
+  "word": "young",
+  "transcription": "/jʌŋ/",
+  "translation_uz": "yosh",
+  "example_en": "My aunt is young.",
+  "example_uz": "Xolam yosh.",
+  "level": "A1"
+ },
+ {
+  "word": "hot",
+  "transcription": "/hɒt/",
+  "translation_uz": "issiq",
+  "example_en": "It is very hot in summer.",
+  "example_uz": "Yozda juda issiq bo'ladi.",
+  "level": "A1"
+ },
+ {
+  "word": "cold",
+  "transcription": "/kəʊld/",
+  "translation_uz": "sovuq",
+  "example_en": "The water is cold.",
+  "example_uz": "Suv sovuq.",
+  "level": "A1"
+ },
+ {
+  "word": "happy",
+  "transcription": "/ˈhæpi/",
+  "translation_uz": "baxtli, xursand",
+  "example_en": "I am happy to see you.",
+  "example_uz": "Sizni ko'rganimdan xursandman.",
+  "level": "A1"
+ },
+ {
+  "word": "sad",
+  "transcription": "/sæd/",
+  "translation_uz": "xafa, g'amgin",
+  "example_en": "Why are you sad?",
+  "example_uz": "Nega xafasiz?",
+  "level": "A1"
+ },
+ {
+  "word": "beautiful",
+  "transcription": "/ˈbjuːtɪfl/",
+  "translation_uz": "chiroyli, go'zal",
+  "example_en": "What a beautiful day!",
+  "example_uz": "Qanday go'zal kun!",
+  "level": "A1"
+ },
+ {
+  "word": "easy",
+  "transcription": "/ˈiːzi/",
+  "translation_uz": "oson",
+  "example_en": "This exercise is easy.",
+  "example_uz": "Bu mashq oson.",
+  "level": "A1"
+ },
+ {
+  "word": "difficult",
+  "transcription": "/ˈdɪfɪkəlt/",
+  "translation_uz": "qiyin",
+  "example_en": "The test was difficult.",
+  "example_uz": "Test qiyin edi.",
+  "level": "A1"
+ },
+ {
+  "word": "fast",
+  "transcription": "/fɑːst/",
+  "translation_uz": "tez",
+  "example_en": "This car is very fast.",
+  "example_uz": "Bu mashina juda tez.",
+  "level": "A1"
+ },
+ {
+  "word": "slow",
+  "transcription": "/sləʊ/",
+  "translation_uz": "sekin",
+  "example_en": "The internet is slow today.",
+  "example_uz": "Bugun internet sekin.",
+  "level": "A1"
+ },
+ {
+  "word": "cheap",
+  "transcription": "/tʃiːp/",
+  "translation_uz": "arzon",
+  "example_en": "Vegetables are cheap in summer.",
+  "example_uz": "Yozda sabzavotlar arzon.",
+  "level": "A1"
+ },
+ {
+  "word": "expensive",
+  "transcription": "/ɪkˈspensɪv/",
+  "translation_uz": "qimmat",
+  "example_en": "This watch is too expensive.",
+  "example_uz": "Bu soat juda qimmat.",
+  "level": "A1"
+ },
+ {
+  "word": "clean",
+  "transcription": "/kliːn/",
+  "translation_uz": "toza",
+  "example_en": "Keep your room clean.",
+  "example_uz": "Xonangizni toza saqlang.",
+  "level": "A1"
+ },
+ {
+  "word": "dirty",
+  "transcription": "/ˈdɜːti/",
+  "translation_uz": "iflos",
+  "example_en": "My shoes are dirty.",
+  "example_uz": "Oyoq kiyimim iflos.",
+  "level": "A1"
+ },
+ {
+  "word": "tall",
+  "transcription": "/tɔːl/",
+  "translation_uz": "baland bo'yli, baland",
+  "example_en": "My brother is very tall.",
+  "example_uz": "Akam juda baland bo'yli.",
+  "level": "A1"
+ },
+ {
+  "word": "short",
+  "transcription": "/ʃɔːt/",
+  "translation_uz": "qisqa, past bo'yli",
+  "example_en": "The film was short.",
+  "example_uz": "Film qisqa edi.",
+  "level": "A1"
+ },
+ {
+  "word": "long",
+  "transcription": "/lɒŋ/",
+  "translation_uz": "uzun",
+  "example_en": "She has long hair.",
+  "example_uz": "Uning sochi uzun.",
+  "level": "A1"
+ },
+ {
+  "word": "red",
+  "transcription": "/red/",
+  "translation_uz": "qizil",
+  "example_en": "I bought a red dress.",
+  "example_uz": "Men qizil ko'ylak sotib oldim.",
+  "level": "A1"
+ },
+ {
+  "word": "green",
+  "transcription": "/ɡriːn/",
+  "translation_uz": "yashil",
+  "example_en": "The grass is green.",
+  "example_uz": "O't yashil.",
+  "level": "A1"
+ },
+ {
+  "word": "blue",
+  "transcription": "/bluː/",
+  "translation_uz": "ko'k, havorang",
+  "example_en": "The sky is blue.",
+  "example_uz": "Osmon ko'k.",
+  "level": "A1"
+ },
+ {
+  "word": "white",
+  "transcription": "/waɪt/",
+  "translation_uz": "oq",
+  "example_en": "He is wearing a white shirt.",
+  "example_uz": "U oq ko'ylak kiygan.",
+  "level": "A1"
+ },
+ {
+  "word": "black",
+  "transcription": "/blæk/",
+  "translation_uz": "qora",
+  "example_en": "I have a black cat.",
+  "example_uz": "Mening qora mushugim bor.",
+  "level": "A1"
+ },
+ {
+  "word": "yellow",
+  "transcription": "/ˈjeləʊ/",
+  "translation_uz": "sariq",
+  "example_en": "Bananas are yellow.",
+  "example_uz": "Bananlar sariq.",
+  "level": "A1"
+ },
+ {
+  "word": "today",
+  "transcription": "/təˈdeɪ/",
+  "translation_uz": "bugun",
+  "example_en": "Today is Monday.",
+  "example_uz": "Bugun dushanba.",
+  "level": "A1"
+ },
+ {
+  "word": "tomorrow",
+  "transcription": "/təˈmɒrəʊ/",
+  "translation_uz": "ertaga",
+  "example_en": "See you tomorrow!",
+  "example_uz": "Ertaga ko'rishguncha!",
+  "level": "A1"
+ },
+ {
+  "word": "yesterday",
+  "transcription": "/ˈjestədeɪ/",
+  "translation_uz": "kecha (o'tgan kun)",
+  "example_en": "I was at home yesterday.",
+  "example_uz": "Kecha uyda edim.",
+  "level": "A1"
+ },
+ {
+  "word": "always",
+  "transcription": "/ˈɔːlweɪz/",
+  "translation_uz": "doim",
+  "example_en": "She is always on time.",
+  "example_uz": "U doim o'z vaqtida keladi.",
+  "level": "A1"
+ },
+ {
+  "word": "never",
+  "transcription": "/ˈnevə/",
+  "translation_uz": "hech qachon",
+  "example_en": "I never drink coffee at night.",
+  "example_uz": "Men kechasi hech qachon qahva ichmayman.",
+  "level": "A1"
+ },
+ {
+  "word": "often",
+  "transcription": "/ˈɒfn/",
+  "translation_uz": "tez-tez",
+  "example_en": "We often visit our grandparents.",
+  "example_uz": "Biz bobom va buvimnikiga tez-tez boramiz.",
+  "level": "A1"
+ },
+ {
+  "word": "here",
+  "transcription": "/hɪə/",
+  "translation_uz": "bu yerda",
+  "example_en": "Wait for me here.",
+  "example_uz": "Meni shu yerda kuting.",
+  "level": "A1"
+ },
+ {
+  "word": "there",
+  "transcription": "/ðeə/",
+  "translation_uz": "u yerda",
+  "example_en": "Put the box over there.",
+  "example_uz": "Qutini ana u yerga qo'ying.",
+  "level": "A1"
+ },
+ {
+  "word": "now",
+  "transcription": "/naʊ/",
+  "translation_uz": "hozir",
+  "example_en": "I am busy now.",
+  "example_uz": "Hozir bandman.",
+  "level": "A1"
+ },
+ {
+  "word": "hand",
+  "transcription": "/hænd/",
+  "translation_uz": "qo'l",
+  "example_en": "Wash your hands before dinner.",
+  "example_uz": "Kechki ovqatdan oldin qo'lingizni yuving.",
+  "level": "A1"
+ },
+ {
+  "word": "head",
+  "transcription": "/hed/",
+  "translation_uz": "bosh",
+  "example_en": "My head hurts.",
+  "example_uz": "Boshim og'riyapti.",
+  "level": "A1"
+ },
+ {
+  "word": "eye",
+  "transcription": "/aɪ/",
+  "translation_uz": "ko'z",
+  "example_en": "She has brown eyes.",
+  "example_uz": "Uning ko'zlari jigarrang.",
+  "level": "A1"
+ },
+ {
+  "word": "face",
+  "transcription": "/feɪs/",
+  "translation_uz": "yuz",
+  "example_en": "Wash your face with cold water.",
+  "example_uz": "Yuzingizni sovuq suv bilan yuving.",
+  "level": "A1"
+ },
+ {
+  "word": "heart",
+  "transcription": "/hɑːt/",
+  "translation_uz": "yurak",
+  "example_en": "Sport is good for your heart.",
+  "example_uz": "Sport yurak uchun foydali.",
+  "level": "A1"
+ },
+ {
+  "word": "doctor",
+  "transcription": "/ˈdɒktə/",
+  "translation_uz": "shifokor",
+  "example_en": "You should see a doctor.",
+  "example_uz": "Shifokorga ko'rinishingiz kerak.",
+  "level": "A1"
+ },
+ {
+  "word": "hospital",
+  "transcription": "/ˈhɒspɪtl/",
+  "translation_uz": "kasalxona, shifoxona",
+  "example_en": "My aunt works at a hospital.",
+  "example_uz": "Xolam kasalxonada ishlaydi.",
+  "level": "A1"
+ },
+ {
+  "word": "river",
+  "transcription": "/ˈrɪvə/",
+  "translation_uz": "daryo",
+  "example_en": "The river is very wide here.",
+  "example_uz": "Bu yerda daryo juda keng.",
+  "level": "A1"
+ },
+ {
+  "word": "sea",
+  "transcription": "/siː/",
+  "translation_uz": "dengiz",
+  "example_en": "We swam in the sea.",
+  "example_uz": "Biz dengizda suzdik.",
+  "level": "A1"
+ },
+ {
+  "word": "mountain",
+  "transcription": "/ˈmaʊntən/",
+  "translation_uz": "tog'",
+  "example_en": "We climbed the mountain.",
+  "example_uz": "Biz tog'ga chiqdik.",
+  "level": "A1"
+ },
+ {
+  "word": "shirt",
+  "transcription": "/ʃɜːt/",
+  "translation_uz": "ko'ylak (erkaklar)",
+  "example_en": "This shirt is too small for me.",
+  "example_uz": "Bu ko'ylak menga kichik.",
+  "level": "A1"
+ },
+ {
+  "word": "shoe",
+  "transcription": "/ʃuː/",
+  "translation_uz": "tufli, poyabzal",
+  "example_en": "I need new shoes.",
+  "example_uz": "Menga yangi tufli kerak.",
+  "level": "A1"
+ },
+ {
+  "word": "hat",
+  "transcription": "/hæt/",
+  "translation_uz": "shapka, shlyapa",
+  "example_en": "Wear a hat, it's cold.",
+  "example_uz": "Shapka kiying, havo sovuq.",
+  "level": "A1"
+ },
+ {
+  "word": "game",
+  "transcription": "/ɡeɪm/",
+  "translation_uz": "o'yin",
+  "example_en": "Chess is a difficult game.",
+  "example_uz": "Shaxmat qiyin o'yin.",
+  "level": "A1"
+ },
+ {
+  "word": "music",
+  "transcription": "/ˈmjuːzɪk/",
+  "translation_uz": "musiqa",
+  "example_en": "I listen to music every day.",
+  "example_uz": "Men har kuni musiqa tinglayman.",
+  "level": "A1"
+ },
+ {
+  "word": "film",
+  "transcription": "/fɪlm/",
+  "translation_uz": "film",
+  "example_en": "Let's watch a film tonight.",
+  "example_uz": "Bugun kechqurun film ko'raylik.",
+  "level": "A1"
+ },
+ {
+  "word": "letter",
+  "transcription": "/ˈletə/",
+  "translation_uz": "xat, harf",
+  "example_en": "I wrote a letter to my grandmother.",
+  "example_uz": "Men buvimga xat yozdim.",
+  "level": "A1"
+ },
+ {
+  "word": "question",
+  "transcription": "/ˈkwestʃən/",
+  "translation_uz": "savol",
+  "example_en": "Can I ask a question?",
+  "example_uz": "Savol bersam bo'ladimi?",
+  "level": "A1"
+ },
+ {
+  "word": "answer",
+  "transcription": "/ˈɑːnsə/",
+  "translation_uz": "javob",
+  "example_en": "I don't know the answer.",
+  "example_uz": "Javobni bilmayman.",
+  "level": "A1"
+ },
+ {
+  "word": "word",
+  "transcription": "/wɜːd/",
+  "translation_uz": "so'z",
+  "example_en": "What does this word mean?",
+  "example_uz": "Bu so'z nimani anglatadi?",
+  "level": "A1"
+ },
+ {
+  "word": "language",
+  "transcription": "/ˈlæŋɡwɪdʒ/",
+  "translation_uz": "til",
+  "example_en": "She speaks three languages.",
+  "example_uz": "U uchta tilda gapiradi.",
+  "level": "A1"
+ },
+ {
+  "word": "weather",
+  "transcription": "/ˈweðə/",
+  "translation_uz": "ob-havo",
+  "example_en": "What's the weather like today?",
+  "example_uz": "Bugun ob-havo qanday?",
+  "level": "A1"
+ },
+ {
+  "word": "breakfast",
+  "transcription": "/ˈbrekfəst/",
+  "translation_uz": "nonushta",
+  "example_en": "I have breakfast at seven.",
+  "example_uz": "Men soat yettida nonushta qilaman.",
+  "level": "A1"
+ },
+ {
+  "word": "lunch",
+  "transcription": "/lʌntʃ/",
+  "translation_uz": "tushlik",
+  "example_en": "Let's have lunch together.",
+  "example_uz": "Birga tushlik qilaylik.",
+  "level": "A1"
+ },
+ {
+  "word": "dinner",
+  "transcription": "/ˈdɪnə/",
+  "translation_uz": "kechki ovqat",
+  "example_en": "Dinner is ready.",
+  "example_uz": "Kechki ovqat tayyor.",
+  "level": "A1"
+ },
+ {
+  "word": "holiday",
+  "transcription": "/ˈhɒlədeɪ/",
+  "translation_uz": "bayram, ta'til",
+  "example_en": "Navruz is my favourite holiday.",
+  "example_uz": "Navro'z mening eng sevimli bayramim.",
+  "level": "A1"
+ },
+ {
+  "word": "park",
+  "transcription": "/pɑːk/",
+  "translation_uz": "bog', park",
+  "example_en": "We walk in the park on Sundays.",
+  "example_uz": "Yakshanba kunlari bog'da sayr qilamiz.",
+  "level": "A1"
+ },
+ {
+  "word": "airport",
+  "transcription": "/ˈeəpɔːt/",
+  "translation_uz": "aeroport",
+  "example_en": "We arrived at the airport early.",
+  "example_uz": "Biz aeroportga erta yetib keldik.",
+  "level": "A2"
+ },
+ {
+  "word": "ticket",
+  "transcription": "/ˈtɪkɪt/",
+  "translation_uz": "chipta",
+  "example_en": "I bought two tickets for the concert.",
+  "example_uz": "Konsertga ikkita chipta oldim.",
+  "level": "A2"
+ },
+ {
+  "word": "hotel",
+  "transcription": "/həʊˈtel/",
+  "translation_uz": "mehmonxona",
+  "example_en": "Our hotel is near the beach.",
+  "example_uz": "Mehmonxonamiz sohil yaqinida.",
+  "level": "A2"
+ },
+ {
+  "word": "journey",
+  "transcription": "/ˈdʒɜːni/",
+  "translation_uz": "sayohat, yo'l",
+  "example_en": "The journey took five hours.",
+  "example_uz": "Yo'l besh soat davom etdi.",
+  "level": "A2"
+ },
+ {
+  "word": "passport",
+  "transcription": "/ˈpɑːspɔːt/",
+  "translation_uz": "pasport",
+  "example_en": "Don't forget your passport.",
+  "example_uz": "Pasportingizni unutmang.",
+  "level": "A2"
+ },
+ {
+  "word": "luggage",
+  "transcription": "/ˈlʌɡɪdʒ/",
+  "translation_uz": "yuk, bagaj",
+  "example_en": "My luggage is too heavy.",
+  "example_uz": "Yukim juda og'ir.",
+  "level": "A2"
+ },
+ {
+  "word": "map",
+  "transcription": "/mæp/",
+  "translation_uz": "xarita",
+  "example_en": "Can you show me on the map?",
+  "example_uz": "Xaritada ko'rsata olasizmi?",
+  "level": "A2"
+ },
+ {
+  "word": "village",
+  "transcription": "/ˈvɪlɪdʒ/",
+  "translation_uz": "qishloq",
+  "example_en": "My grandparents live in a village.",
+  "example_uz": "Bobom va buvim qishloqda yashashadi.",
+  "level": "A2"
+ },
+ {
+  "word": "bridge",
+  "transcription": "/brɪdʒ/",
+  "translation_uz": "ko'prik",
+  "example_en": "Cross the bridge and turn left.",
+  "example_uz": "Ko'prikdan o'tib, chapga buriling.",
+  "level": "A2"
+ },
+ {
+  "word": "market",
+  "transcription": "/ˈmɑːkɪt/",
+  "translation_uz": "bozor",
+  "example_en": "We buy vegetables at the market.",
+  "example_uz": "Biz sabzavotlarni bozordan olamiz.",
+  "level": "A2"
+ },
+ {
+  "word": "price",
+  "transcription": "/praɪs/",
+  "translation_uz": "narx",
+  "example_en": "What is the price of this bag?",
+  "example_uz": "Bu sumkaning narxi qancha?",
+  "level": "A2"
+ },
+ {
+  "word": "bill",
+  "transcription": "/bɪl/",
+  "translation_uz": "hisob (to'lov qog'ozi)",
+  "example_en": "Can we have the bill, please?",
+  "example_uz": "Hisobni olib kelsangiz.",
+  "level": "A2"
+ },
+ {
+  "word": "customer",
+  "transcription": "/ˈkʌstəmə/",
+  "translation_uz": "xaridor, mijoz",
+  "example_en": "The customer is always right.",
+  "example_uz": "Mijoz doim haq.",
+  "level": "A2"
+ },
+ {
+  "word": "waiter",
+  "transcription": "/ˈweɪtə/",
+  "translation_uz": "ofitsiant",
+  "example_en": "The waiter brought our food.",
+  "example_uz": "Ofitsiant ovqatimizni olib keldi.",
+  "level": "A2"
+ },
+ {
+  "word": "menu",
+  "transcription": "/ˈmenjuː/",
+  "translation_uz": "menyu",
+  "example_en": "Could I see the menu, please?",
+  "example_uz": "Menyuni ko'rsam bo'ladimi?",
+  "level": "A2"
+ },
+ {
+  "word": "dish",
+  "transcription": "/dɪʃ/",
+  "translation_uz": "taom, likopcha",
+  "example_en": "Plov is a famous Uzbek dish.",
+  "example_uz": "Palov mashhur o'zbek taomi.",
+  "level": "A2"
+ },
+ {
+  "word": "recipe",
+  "transcription": "/ˈresəpi/",
+  "translation_uz": "retsept",
+  "example_en": "Can you give me the recipe for this cake?",
+  "example_uz": "Bu tortning retseptini bera olasizmi?",
+  "level": "A2"
+ },
+ {
+  "word": "meal",
+  "transcription": "/miːl/",
+  "translation_uz": "ovqat (bir mahal)",
+  "example_en": "We have three meals a day.",
+  "example_uz": "Biz kuniga uch mahal ovqatlanamiz.",
+  "level": "A2"
+ },
+ {
+  "word": "dessert",
+  "transcription": "/dɪˈzɜːt/",
+  "translation_uz": "shirinlik, desert",
+  "example_en": "What would you like for dessert?",
+  "example_uz": "Shirinlikka nima olasiz?",
+  "level": "A2"
+ },
+ {
+  "word": "salt",
+  "transcription": "/sɔːlt/",
+  "translation_uz": "tuz",
+  "example_en": "Pass me the salt, please.",
+  "example_uz": "Tuzni uzatib yuboring, iltimos.",
+  "level": "A2"
+ },
+ {
+  "word": "sugar",
+  "transcription": "/ˈʃʊɡə/",
+  "translation_uz": "shakar",
+  "example_en": "I drink tea without sugar.",
+  "example_uz": "Men choyni shakarsiz ichaman.",
+  "level": "A2"
+ },
+ {
+  "word": "rice",
+  "transcription": "/raɪs/",
+  "translation_uz": "guruch",
+  "example_en": "Rice is the main ingredient of plov.",
+  "example_uz": "Guruch palovning asosiy masallig'i.",
+  "level": "A2"
+ },
+ {
+  "word": "soup",
+  "transcription": "/suːp/",
+  "translation_uz": "sho'rva",
+  "example_en": "Mother made chicken soup.",
+  "example_uz": "Onam tovuq sho'rva qildi.",
+  "level": "A2"
+ },
+ {
+  "word": "health",
+  "transcription": "/helθ/",
+  "translation_uz": "sog'liq",
+  "example_en": "Smoking is bad for your health.",
+  "example_uz": "Chekish sog'liq uchun zararli.",
+  "level": "A2"
+ },
+ {
+  "word": "illness",
+  "transcription": "/ˈɪlnəs/",
+  "translation_uz": "kasallik",
+  "example_en": "He missed school because of illness.",
+  "example_uz": "U kasalligi sababli darsga bormadi.",
+  "level": "A2"
+ },
+ {
+  "word": "medicine",
+  "transcription": "/ˈmedsn/",
+  "translation_uz": "dori",
+  "example_en": "Take this medicine twice a day.",
+  "example_uz": "Bu dorini kuniga ikki marta iching.",
+  "level": "A2"
+ },
+ {
+  "word": "pain",
+  "transcription": "/peɪn/",
+  "translation_uz": "og'riq",
+  "example_en": "I have a pain in my back.",
+  "example_uz": "Belim og'riyapti.",
+  "level": "A2"
+ },
+ {
+  "word": "dentist",
+  "transcription": "/ˈdentɪst/",
+  "translation_uz": "tish shifokori",
+  "example_en": "I go to the dentist twice a year.",
+  "example_uz": "Yiliga ikki marta tish shifokoriga boraman.",
+  "level": "A2"
+ },
+ {
+  "word": "neighbour",
+  "transcription": "/ˈneɪbə/",
+  "translation_uz": "qo'shni",
+  "example_en": "Our neighbours are very friendly.",
+  "example_uz": "Qo'shnilarimiz juda samimiy.",
+  "level": "A2"
+ },
+ {
+  "word": "guest",
+  "transcription": "/ɡest/",
+  "translation_uz": "mehmon",
+  "example_en": "We have guests tonight.",
+  "example_uz": "Bugun kechqurun bizga mehmon keladi.",
+  "level": "A2"
+ },
+ {
+  "word": "husband",
+  "transcription": "/ˈhʌzbənd/",
+  "translation_uz": "er (turmush o'rtog'i)",
+  "example_en": "Her husband is a doctor.",
+  "example_uz": "Uning eri shifokor.",
+  "level": "A2"
+ },
+ {
+  "word": "wife",
+  "transcription": "/waɪf/",
+  "translation_uz": "xotin, rafiqa",
+  "example_en": "He loves his wife very much.",
+  "example_uz": "U rafiqasini juda yaxshi ko'radi.",
+  "level": "A2"
+ },
+ {
+  "word": "parents",
+  "transcription": "/ˈpeərənts/",
+  "translation_uz": "ota-ona",
+  "example_en": "My parents live in Bukhara.",
+  "example_uz": "Ota-onam Buxoroda yashashadi.",
+  "level": "A2"
+ },
+ {
+  "word": "grandmother",
+  "transcription": "/ˈɡrænmʌðə/",
+  "translation_uz": "buvi",
+  "example_en": "My grandmother makes delicious bread.",
+  "example_uz": "Buvim mazali non yopadi.",
+  "level": "A2"
+ },
+ {
+  "word": "uncle",
+  "transcription": "/ˈʌŋkl/",
+  "translation_uz": "amaki, tog'a",
+  "example_en": "My uncle has a farm.",
+  "example_uz": "Amakimning fermasi bor.",
+  "level": "A2"
+ },
+ {
+  "word": "cousin",
+  "transcription": "/ˈkʌzn/",
+  "translation_uz": "amakivachcha, xolavachcha",
+  "example_en": "My cousin studies in Seoul.",
+  "example_uz": "Amakivachcham Seulda o'qiydi.",
+  "level": "A2"
+ },
+ {
+  "word": "birthday",
+  "transcription": "/ˈbɜːθdeɪ/",
+  "translation_uz": "tug'ilgan kun",
+  "example_en": "Happy birthday!",
+  "example_uz": "Tug'ilgan kuningiz muborak!",
+  "level": "A2"
+ },
+ {
+  "word": "gift",
+  "transcription": "/ɡɪft/",
+  "translation_uz": "sovg'a",
+  "example_en": "Thank you for the gift.",
+  "example_uz": "Sovg'a uchun rahmat.",
+  "level": "A2"
+ },
+ {
+  "word": "party",
+  "transcription": "/ˈpɑːti/",
+  "translation_uz": "ziyofat, bazm",
+  "example_en": "We are having a party on Saturday.",
+  "example_uz": "Shanba kuni ziyofat qilyapmiz.",
+  "level": "A2"
+ },
+ {
+  "word": "wedding",
+  "transcription": "/ˈwedɪŋ/",
+  "translation_uz": "to'y",
+  "example_en": "Uzbek weddings are very big.",
+  "example_uz": "O'zbek to'ylari juda katta bo'ladi.",
+  "level": "A2"
+ },
+ {
+  "word": "culture",
+  "transcription": "/ˈkʌltʃə/",
+  "translation_uz": "madaniyat",
+  "example_en": "I am interested in Japanese culture.",
+  "example_uz": "Men yapon madaniyatiga qiziqaman.",
+  "level": "A2"
+ },
+ {
+  "word": "festival",
+  "transcription": "/ˈfestɪvl/",
+  "translation_uz": "festival, sayil",
+  "example_en": "The music festival starts tomorrow.",
+  "example_uz": "Musiqa festivali ertaga boshlanadi.",
+  "level": "A2"
+ },
+ {
+  "word": "museum",
+  "transcription": "/mjuˈziːəm/",
+  "translation_uz": "muzey",
+  "example_en": "We visited the history museum.",
+  "example_uz": "Biz tarix muzeyiga bordik.",
+  "level": "A2"
+ },
+ {
+  "word": "library",
+  "transcription": "/ˈlaɪbrəri/",
+  "translation_uz": "kutubxona",
+  "example_en": "I study in the library.",
+  "example_uz": "Men kutubxonada o'qiyman.",
+  "level": "A2"
+ },
+ {
+  "word": "office",
+  "transcription": "/ˈɒfɪs/",
+  "translation_uz": "ofis, idora",
+  "example_en": "Her office is on the fifth floor.",
+  "example_uz": "Uning ofisi beshinchi qavatda.",
+  "level": "A2"
+ },
+ {
+  "word": "meeting",
+  "transcription": "/ˈmiːtɪŋ/",
+  "translation_uz": "uchrashuv, yig'ilish",
+  "example_en": "The meeting starts at ten.",
+  "example_uz": "Yig'ilish soat o'nda boshlanadi.",
+  "level": "A2"
+ },
+ {
+  "word": "manager",
+  "transcription": "/ˈmænɪdʒə/",
+  "translation_uz": "menejer, rahbar",
+  "example_en": "I want to speak to the manager.",
+  "example_uz": "Rahbar bilan gaplashmoqchiman.",
+  "level": "A2"
+ },
+ {
+  "word": "salary",
+  "transcription": "/ˈsæləri/",
+  "translation_uz": "maosh",
+  "example_en": "He gets a good salary.",
+  "example_uz": "U yaxshi maosh oladi.",
+  "level": "A2"
+ },
+ {
+  "word": "company",
+  "transcription": "/ˈkʌmpəni/",
+  "translation_uz": "kompaniya, firma",
+  "example_en": "She works for an IT company.",
+  "example_uz": "U IT kompaniyasida ishlaydi.",
+  "level": "A2"
+ },
+ {
+  "word": "factory",
+  "transcription": "/ˈfæktri/",
+  "translation_uz": "zavod, fabrika",
+  "example_en": "My uncle works at a car factory.",
+  "example_uz": "Amakim avtomobil zavodida ishlaydi.",
+  "level": "A2"
+ },
+ {
+  "word": "farmer",
+  "transcription": "/ˈfɑːmə/",
+  "translation_uz": "fermer, dehqon",
+  "example_en": "The farmer grows cotton and wheat.",
+  "example_uz": "Dehqon paxta va bug'doy yetishtiradi.",
+  "level": "A2"
+ },
+ {
+  "word": "engineer",
+  "transcription": "/ˌendʒɪˈnɪə/",
+  "translation_uz": "muhandis",
+  "example_en": "My sister wants to be an engineer.",
+  "example_uz": "Singlim muhandis bo'lmoqchi.",
+  "level": "A2"
+ },
+ {
+  "word": "police",
+  "transcription": "/pəˈliːs/",
+  "translation_uz": "politsiya",
+  "example_en": "Call the police!",
+  "example_uz": "Politsiyani chaqiring!",
+  "level": "A2"
+ },
+ {
+  "word": "accident",
+  "transcription": "/ˈæksɪdənt/",
+  "translation_uz": "baxtsiz hodisa, avariya",
+  "example_en": "There was an accident on the road.",
+  "example_uz": "Yo'lda avariya bo'ldi.",
+  "level": "A2"
+ },
+ {
+  "word": "advice",
+  "transcription": "/ədˈvaɪs/",
+  "translation_uz": "maslahat",
+  "example_en": "Thank you for your advice.",
+  "example_uz": "Maslahatingiz uchun rahmat.",
+  "level": "A2"
+ },
+ {
+  "word": "idea",
+  "transcription": "/aɪˈdɪə/",
+  "translation_uz": "fikr, g'oya",
+  "example_en": "That's a great idea!",
+  "example_uz": "Bu ajoyib fikr!",
+  "level": "A2"
+ },
+ {
+  "word": "problem",
+  "transcription": "/ˈprɒbləm/",
+  "translation_uz": "muammo",
+  "example_en": "We have a small problem.",
+  "example_uz": "Bizda kichik muammo bor.",
+  "level": "A2"
+ },
+ {
+  "word": "reason",
+  "transcription": "/ˈriːzn/",
+  "translation_uz": "sabab",
+  "example_en": "Tell me the reason.",
+  "example_uz": "Sababini ayting.",
+  "level": "A2"
+ },
+ {
+  "word": "mistake",
+  "transcription": "/mɪˈsteɪk/",
+  "translation_uz": "xato",
+  "example_en": "Everyone makes mistakes.",
+  "example_uz": "Hamma xato qiladi.",
+  "level": "A2"
+ },
+ {
+  "word": "plan",
+  "transcription": "/plæn/",
+  "translation_uz": "reja",
+  "example_en": "What are your plans for the weekend?",
+  "example_uz": "Dam olish kunlari uchun qanday rejalaringiz bor?",
+  "level": "A2"
+ },
+ {
+  "word": "dream",
+  "transcription": "/driːm/",
+  "translation_uz": "orzu, tush",
+  "example_en": "My dream is to visit London.",
+  "example_uz": "Orzuim — Londonga borish.",
+  "level": "A2"
+ },
+ {
+  "word": "memory",
+  "transcription": "/ˈmeməri/",
+  "translation_uz": "xotira",
+  "example_en": "I have good memories of my school.",
+  "example_uz": "Maktabim haqida yaxshi xotiralarim bor.",
+  "level": "A2"
+ },
+ {
+  "word": "news",
+  "transcription": "/njuːz/",
+  "translation_uz": "yangilik",
+  "example_en": "Have you heard the news?",
+  "example_uz": "Yangilikni eshitdingizmi?",
+  "level": "A2"
+ },
+ {
+  "word": "newspaper",
+  "transcription": "/ˈnjuːzpeɪpə/",
+  "translation_uz": "gazeta",
+  "example_en": "My grandfather reads the newspaper every morning.",
+  "example_uz": "Bobom har tong gazeta o'qiydi.",
+  "level": "A2"
+ },
+ {
+  "word": "message",
+  "transcription": "/ˈmesɪdʒ/",
+  "translation_uz": "xabar",
+  "example_en": "I sent you a message.",
+  "example_uz": "Sizga xabar yubordim.",
+  "level": "A2"
+ },
+ {
+  "word": "email",
+  "transcription": "/ˈiːmeɪl/",
+  "translation_uz": "elektron xat",
+  "example_en": "Please send me an email.",
+  "example_uz": "Menga elektron xat yuboring.",
+  "level": "A2"
+ },
+ {
+  "word": "internet",
+  "transcription": "/ˈɪntənet/",
+  "translation_uz": "internet",
+  "example_en": "I found this information on the internet.",
+  "example_uz": "Bu ma'lumotni internetdan topdim.",
+  "level": "A2"
+ },
+ {
+  "word": "website",
+  "transcription": "/ˈwebsaɪt/",
+  "translation_uz": "veb-sayt",
+  "example_en": "Visit our website for more information.",
+  "example_uz": "Batafsil ma'lumot uchun saytimizga kiring.",
+  "level": "A2"
+ },
+ {
+  "word": "picture",
+  "transcription": "/ˈpɪktʃə/",
+  "translation_uz": "rasm, surat",
+  "example_en": "She painted a beautiful picture.",
+  "example_uz": "U chiroyli rasm chizdi.",
+  "level": "A2"
+ },
+ {
+  "word": "camera",
+  "transcription": "/ˈkæmərə/",
+  "translation_uz": "fotoapparat, kamera",
+  "example_en": "I left my camera at home.",
+  "example_uz": "Fotoapparatimni uyda qoldiribman.",
+  "level": "A2"
+ },
+ {
+  "word": "clothes",
+  "transcription": "/kləʊðz/",
+  "translation_uz": "kiyim-kechak",
+  "example_en": "I need to buy new clothes.",
+  "example_uz": "Yangi kiyim olishim kerak.",
+  "level": "A2"
+ },
+ {
+  "word": "jacket",
+  "transcription": "/ˈdʒækɪt/",
+  "translation_uz": "kurtka",
+  "example_en": "Take your jacket, it's windy.",
+  "example_uz": "Kurtkangizni oling, shamol bor.",
+  "level": "A2"
+ },
+ {
+  "word": "dress",
+  "transcription": "/dres/",
+  "translation_uz": "ko'ylak (ayollar)",
+  "example_en": "She wore a blue dress to the party.",
+  "example_uz": "U ziyofatga ko'k ko'ylak kiydi.",
+  "level": "A2"
+ },
+ {
+  "word": "umbrella",
+  "transcription": "/ʌmˈbrelə/",
+  "translation_uz": "soyabon",
+  "example_en": "Don't forget your umbrella.",
+  "example_uz": "Soyaboningizni unutmang.",
+  "level": "A2"
+ },
+ {
+  "word": "wallet",
+  "transcription": "/ˈwɒlɪt/",
+  "translation_uz": "hamyon",
+  "example_en": "I lost my wallet.",
+  "example_uz": "Hamyonimni yo'qotib qo'ydim.",
+  "level": "A2"
+ },
+ {
+  "word": "key",
+  "transcription": "/kiː/",
+  "translation_uz": "kalit",
+  "example_en": "Where are my keys?",
+  "example_uz": "Kalitlarim qayerda?",
+  "level": "A2"
+ },
+ {
+  "word": "bottle",
+  "transcription": "/ˈbɒtl/",
+  "translation_uz": "shisha, butilka",
+  "example_en": "Buy a bottle of water.",
+  "example_uz": "Bir shisha suv oling.",
+  "level": "A2"
+ },
+ {
+  "word": "box",
+  "transcription": "/bɒks/",
+  "translation_uz": "quti",
+  "example_en": "Put the books in the box.",
+  "example_uz": "Kitoblarni qutiga soling.",
+  "level": "A2"
+ },
+ {
+  "word": "furniture",
+  "transcription": "/ˈfɜːnɪtʃə/",
+  "translation_uz": "mebel",
+  "example_en": "We bought new furniture for the living room.",
+  "example_uz": "Mehmonxona uchun yangi mebel oldik.",
+  "level": "A2"
+ },
+ {
+  "word": "garden",
+  "transcription": "/ˈɡɑːdn/",
+  "translation_uz": "bog'",
+  "example_en": "We grow tomatoes in our garden.",
+  "example_uz": "Bog'imizda pomidor ekamiz.",
+  "level": "A2"
+ },
+ {
+  "word": "floor",
+  "transcription": "/flɔː/",
+  "translation_uz": "pol, qavat",
+  "example_en": "We live on the third floor.",
+  "example_uz": "Biz uchinchi qavatda yashaymiz.",
+  "level": "A2"
+ },
+ {
+  "word": "wall",
+  "transcription": "/wɔːl/",
+  "translation_uz": "devor",
+  "example_en": "There is a clock on the wall.",
+  "example_uz": "Devorda soat bor.",
+  "level": "A2"
+ },
+ {
+  "word": "season",
+  "transcription": "/ˈsiːzn/",
+  "translation_uz": "fasl",
+  "example_en": "Spring is my favourite season.",
+  "example_uz": "Bahor — eng sevimli faslim.",
+  "level": "A2"
+ },
+ {
+  "word": "spring",
+  "transcription": "/sprɪŋ/",
+  "translation_uz": "bahor",
+  "example_en": "Trees turn green in spring.",
+  "example_uz": "Bahorda daraxtlar ko'karadi.",
+  "level": "A2"
+ },
+ {
+  "word": "summer",
+  "transcription": "/ˈsʌmə/",
+  "translation_uz": "yoz",
+  "example_en": "We go to the mountains every summer.",
+  "example_uz": "Har yozda tog'ga boramiz.",
+  "level": "A2"
+ },
+ {
+  "word": "autumn",
+  "transcription": "/ˈɔːtəm/",
+  "translation_uz": "kuz",
+  "example_en": "Autumn is the season of fruit.",
+  "example_uz": "Kuz — mevalar fasli.",
+  "level": "A2"
+ },
+ {
+  "word": "winter",
+  "transcription": "/ˈwɪntə/",
+  "translation_uz": "qish",
+  "example_en": "Winter in Tashkent is not very cold.",
+  "example_uz": "Toshkentda qish unchalik sovuq emas.",
+  "level": "A2"
+ },
+ {
+  "word": "temperature",
+  "transcription": "/ˈtemprətʃə/",
+  "translation_uz": "harorat",
+  "example_en": "The temperature is 35 degrees today.",
+  "example_uz": "Bugun harorat 35 daraja.",
+  "level": "A2"
+ },
+ {
+  "word": "wind",
+  "transcription": "/wɪnd/",
+  "translation_uz": "shamol",
+  "example_en": "The wind is very strong today.",
+  "example_uz": "Bugun shamol juda kuchli.",
+  "level": "A2"
+ },
+ {
+  "word": "cloud",
+  "transcription": "/klaʊd/",
+  "translation_uz": "bulut",
+  "example_en": "There are no clouds in the sky.",
+  "example_uz": "Osmonda bulut yo'q.",
+  "level": "A2"
+ },
+ {
+  "word": "island",
+  "transcription": "/ˈaɪlənd/",
+  "translation_uz": "orol",
+  "example_en": "They spent their holiday on an island.",
+  "example_uz": "Ular ta'tilni orolda o'tkazishdi.",
+  "level": "A2"
+ },
+ {
+  "word": "forest",
+  "transcription": "/ˈfɒrɪst/",
+  "translation_uz": "o'rmon",
+  "example_en": "We got lost in the forest.",
+  "example_uz": "Biz o'rmonda adashib qoldik.",
+  "level": "A2"
+ },
+ {
+  "word": "desert",
+  "transcription": "/ˈdezət/",
+  "translation_uz": "cho'l, sahro",
+  "example_en": "Camels can live in the desert.",
+  "example_uz": "Tuyalar cho'lda yashay oladi.",
+  "level": "A2"
+ },
+ {
+  "word": "lake",
+  "transcription": "/leɪk/",
+  "translation_uz": "ko'l",
+  "example_en": "We swam in the lake.",
+  "example_uz": "Biz ko'lda suzdik.",
+  "level": "A2"
+ },
+ {
+  "word": "sky",
+  "transcription": "/skaɪ/",
+  "translation_uz": "osmon",
+  "example_en": "The sky is full of stars tonight.",
+  "example_uz": "Bu kecha osmon yulduzlarga to'la.",
+  "level": "A2"
+ },
+ {
+  "word": "arrive",
+  "transcription": "/əˈraɪv/",
+  "translation_uz": "yetib kelmoq",
+  "example_en": "The train arrives at six.",
+  "example_uz": "Poyezd soat oltida yetib keladi.",
+  "level": "A2"
+ },
+ {
+  "word": "leave",
+  "transcription": "/liːv/",
+  "translation_uz": "ketmoq, tark etmoq",
+  "example_en": "I leave home at eight.",
+  "example_uz": "Men uydan soat sakkizda chiqaman.",
+  "level": "A2"
+ },
+ {
+  "word": "travel",
+  "transcription": "/ˈtrævl/",
+  "translation_uz": "sayohat qilmoq",
+  "example_en": "I love to travel.",
+  "example_uz": "Men sayohat qilishni yaxshi ko'raman.",
+  "level": "A2"
+ },
+ {
+  "word": "visit",
+  "transcription": "/ˈvɪzɪt/",
+  "translation_uz": "tashrif buyurmoq, borib kelmoq",
+  "example_en": "We visited Khiva last year.",
+  "example_uz": "O'tgan yili Xivaga borib keldik.",
+  "level": "A2"
+ },
+ {
+  "word": "borrow",
+  "transcription": "/ˈbɒrəʊ/",
+  "translation_uz": "qarzga olmoq",
+  "example_en": "Can I borrow your pen?",
+  "example_uz": "Ruchkangizni olib tursam bo'ladimi?",
+  "level": "A2"
+ },
+ {
+  "word": "lend",
+  "transcription": "/lend/",
+  "translation_uz": "qarzga bermoq",
+  "example_en": "Can you lend me some money?",
+  "example_uz": "Menga ozroq qarz bera olasizmi?",
+  "level": "A2"
+ },
+ {
+  "word": "spend",
+  "transcription": "/spend/",
+  "translation_uz": "sarflamoq, o'tkazmoq",
+  "example_en": "I spend a lot of time online.",
+  "example_uz": "Men internetda ko'p vaqt o'tkazaman.",
+  "level": "A2"
+ },
+ {
+  "word": "save",
+  "transcription": "/seɪv/",
+  "translation_uz": "tejamoq, saqlab qolmoq",
+  "example_en": "I am saving money for a car.",
+  "example_uz": "Mashina uchun pul yig'yapman.",
+  "level": "A2"
+ },
+ {
+  "word": "pay",
+  "transcription": "/peɪ/",
+  "translation_uz": "to'lamoq",
+  "example_en": "Can I pay by card?",
+  "example_uz": "Karta orqali to'lasam bo'ladimi?",
+  "level": "A2"
+ },
+ {
+  "word": "cost",
+  "transcription": "/kɒst/",
+  "translation_uz": "turmoq (narxi)",
+  "example_en": "How much does it cost?",
+  "example_uz": "Bu qancha turadi?",
+  "level": "A2"
+ },
+ {
+  "word": "choose",
+  "transcription": "/tʃuːz/",
+  "translation_uz": "tanlamoq",
+  "example_en": "Choose one colour.",
+  "example_uz": "Bitta rang tanlang.",
+  "level": "A2"
+ },
+ {
+  "word": "decide",
+  "transcription": "/dɪˈsaɪd/",
+  "translation_uz": "qaror qilmoq",
+  "example_en": "I decided to learn English.",
+  "example_uz": "Ingliz tilini o'rganishga qaror qildim.",
+  "level": "A2"
+ },
+ {
+  "word": "explain",
+  "transcription": "/ɪkˈspleɪn/",
+  "translation_uz": "tushuntirmoq",
+  "example_en": "Can you explain this rule?",
+  "example_uz": "Bu qoidani tushuntira olasizmi?",
+  "level": "A2"
+ },
+ {
+  "word": "describe",
+  "transcription": "/dɪˈskraɪb/",
+  "translation_uz": "tasvirlamoq",
+  "example_en": "Describe your best friend.",
+  "example_uz": "Eng yaqin do'stingizni tasvirlang.",
+  "level": "A2"
+ },
+ {
+  "word": "remember",
+  "transcription": "/rɪˈmembə/",
+  "translation_uz": "eslamoq, yodda tutmoq",
+  "example_en": "I can't remember his name.",
+  "example_uz": "Uning ismini eslay olmayapman.",
+  "level": "A2"
+ },
+ {
+  "word": "forget",
+  "transcription": "/fəˈɡet/",
+  "translation_uz": "unutmoq",
+  "example_en": "Don't forget to call me.",
+  "example_uz": "Menga qo'ng'iroq qilishni unutmang.",
+  "level": "A2"
+ },
+ {
+  "word": "understand",
+  "transcription": "/ˌʌndəˈstænd/",
+  "translation_uz": "tushunmoq",
+  "example_en": "I don't understand this word.",
+  "example_uz": "Bu so'zni tushunmayapman.",
+  "level": "A2"
+ },
+ {
+  "word": "hope",
+  "transcription": "/həʊp/",
+  "translation_uz": "umid qilmoq",
+  "example_en": "I hope you feel better soon.",
+  "example_uz": "Tezroq tuzalib ketasiz degan umiddaman.",
+  "level": "A2"
+ },
+ {
+  "word": "believe",
+  "transcription": "/bɪˈliːv/",
+  "translation_uz": "ishonmoq",
+  "example_en": "I believe you.",
+  "example_uz": "Men sizga ishonaman.",
+  "level": "A2"
+ },
+ {
+  "word": "agree",
+  "transcription": "/əˈɡriː/",
+  "translation_uz": "rozi bo'lmoq, qo'shilmoq",
+  "example_en": "I agree with you.",
+  "example_uz": "Men siz bilan qo'shilaman.",
+  "level": "A2"
+ },
+ {
+  "word": "invite",
+  "transcription": "/ɪnˈvaɪt/",
+  "translation_uz": "taklif qilmoq",
+  "example_en": "They invited us to the wedding.",
+  "example_uz": "Ular bizni to'yga taklif qilishdi.",
+  "level": "A2"
+ },
+ {
+  "word": "prepare",
+  "transcription": "/prɪˈpeə/",
+  "translation_uz": "tayyorlamoq",
+  "example_en": "I need to prepare for the exam.",
+  "example_uz": "Imtihonga tayyorlanishim kerak.",
+  "level": "A2"
+ },
+ {
+  "word": "cook",
+  "transcription": "/kʊk/",
+  "translation_uz": "pishirmoq",
+  "example_en": "My father cooks plov on Fridays.",
+  "example_uz": "Otam juma kunlari palov damlaydi.",
+  "level": "A2"
+ },
+ {
+  "word": "wash",
+  "transcription": "/wɒʃ/",
+  "translation_uz": "yuvmoq",
+  "example_en": "Wash the dishes, please.",
+  "example_uz": "Idishlarni yuvib qo'ying, iltimos.",
+  "level": "A2"
+ },
+ {
+  "word": "carry",
+  "transcription": "/ˈkæri/",
+  "translation_uz": "ko'tarib bormoq",
+  "example_en": "Can you carry this bag for me?",
+  "example_uz": "Shu sumkani ko'tarishib yuborasizmi?",
+  "level": "A2"
+ },
+ {
+  "word": "catch",
+  "transcription": "/kætʃ/",
+  "translation_uz": "ushlamoq, ulgurmoq",
+  "example_en": "I ran to catch the bus.",
+  "example_uz": "Avtobusga ulgurish uchun yugurdim.",
+  "level": "A2"
+ },
+ {
+  "word": "throw",
+  "transcription": "/θrəʊ/",
+  "translation_uz": "otmoq, tashlamoq",
+  "example_en": "Don't throw rubbish on the street.",
+  "example_uz": "Ko'chaga axlat tashlamang.",
+  "level": "A2"
+ },
+ {
+  "word": "break",
+  "transcription": "/breɪk/",
+  "translation_uz": "sindirmoq",
+  "example_en": "Be careful, don't break the glass.",
+  "example_uz": "Ehtiyot bo'ling, stakanni sindirmang.",
+  "level": "A2"
+ },
+ {
+  "word": "fix",
+  "transcription": "/fɪks/",
+  "translation_uz": "tuzatmoq",
+  "example_en": "Can you fix my bike?",
+  "example_uz": "Velosipedimni tuzata olasizmi?",
+  "level": "A2"
+ },
+ {
+  "word": "build",
+  "transcription": "/bɪld/",
+  "translation_uz": "qurmoq",
+  "example_en": "They are building a new school.",
+  "example_uz": "Ular yangi maktab qurishyapti.",
+  "level": "A2"
+ },
+ {
+  "word": "grow",
+  "transcription": "/ɡrəʊ/",
+  "translation_uz": "o'smoq, yetishtirmoq",
+  "example_en": "Children grow very fast.",
+  "example_uz": "Bolalar juda tez o'sadi.",
+  "level": "A2"
+ },
+ {
+  "word": "change",
+  "transcription": "/tʃeɪndʒ/",
+  "translation_uz": "o'zgartirmoq, o'zgarmoq",
+  "example_en": "The city has changed a lot.",
+  "example_uz": "Shahar ancha o'zgaribdi.",
+  "level": "A2"
+ },
+ {
+  "word": "finish",
+  "transcription": "/ˈfɪnɪʃ/",
+  "translation_uz": "tugatmoq",
+  "example_en": "I finished my homework.",
+  "example_uz": "Uy vazifamni tugatdim.",
+  "level": "A2"
+ },
+ {
+  "word": "begin",
+  "transcription": "/bɪˈɡɪn/",
+  "translation_uz": "boshlamoq",
+  "example_en": "The lesson begins at nine.",
+  "example_uz": "Dars soat to'qqizda boshlanadi.",
+  "level": "A2"
+ },
+ {
+  "word": "wait",
+  "transcription": "/weɪt/",
+  "translation_uz": "kutmoq",
+  "example_en": "Please wait a minute.",
+  "example_uz": "Bir daqiqa kuting, iltimos.",
+  "level": "A2"
+ },
+ {
+  "word": "worry",
+  "transcription": "/ˈwʌri/",
+  "translation_uz": "xavotirlanmoq",
+  "example_en": "Don't worry, everything will be fine.",
+  "example_uz": "Xavotir olmang, hammasi yaxshi bo'ladi.",
+  "level": "A2"
+ },
+ {
+  "word": "laugh",
+  "transcription": "/lɑːf/",
+  "translation_uz": "kulmoq",
+  "example_en": "We laughed at his joke.",
+  "example_uz": "Uning hazilidan kuldik.",
+  "level": "A2"
+ },
+ {
+  "word": "cry",
+  "transcription": "/kraɪ/",
+  "translation_uz": "yig'lamoq",
+  "example_en": "The baby is crying.",
+  "example_uz": "Chaqaloq yig'layapti.",
+  "level": "A2"
+ },
+ {
+  "word": "smile",
+  "transcription": "/smaɪl/",
+  "translation_uz": "jilmaymoq",
+  "example_en": "She always smiles.",
+  "example_uz": "U doim jilmayib yuradi.",
+  "level": "A2"
+ },
+ {
+  "word": "move",
+  "transcription": "/muːv/",
+  "translation_uz": "ko'chmoq, siljitmoq",
+  "example_en": "We moved to a new flat.",
+  "example_uz": "Biz yangi kvartiraga ko'chdik.",
+  "level": "A2"
+ },
+ {
+  "word": "return",
+  "transcription": "/rɪˈtɜːn/",
+  "translation_uz": "qaytmoq, qaytarmoq",
+  "example_en": "Please return the book tomorrow.",
+  "example_uz": "Kitobni ertaga qaytaring.",
+  "level": "A2"
+ },
+ {
+  "word": "send",
+  "transcription": "/send/",
+  "translation_uz": "yubormoq",
+  "example_en": "I will send you the photos.",
+  "example_uz": "Rasmlarni sizga yuboraman.",
+  "level": "A2"
+ },
+ {
+  "word": "receive",
+  "transcription": "/rɪˈsiːv/",
+  "translation_uz": "olmoq (qabul qilmoq)",
+  "example_en": "Did you receive my letter?",
+  "example_uz": "Xatimni oldingizmi?",
+  "level": "A2"
+ },
+ {
+  "word": "win",
+  "transcription": "/wɪn/",
+  "translation_uz": "yutmoq, g'alaba qozonmoq",
+  "example_en": "Our team won the match.",
+  "example_uz": "Jamoamiz o'yinda g'alaba qozondi.",
+  "level": "A2"
+ },
+ {
+  "word": "lose",
+  "transcription": "/luːz/",
+  "translation_uz": "yo'qotmoq, yutqazmoq",
+  "example_en": "I don't want to lose this game.",
+  "example_uz": "Bu o'yinda yutqazishni istamayman.",
+  "level": "A2"
+ },
+ {
+  "word": "share",
+  "transcription": "/ʃeə/",
+  "translation_uz": "baham ko'rmoq",
+  "example_en": "Let's share this cake.",
+  "example_uz": "Bu tortni bo'lishaylik.",
+  "level": "A2"
+ },
+ {
+  "word": "teach",
+  "transcription": "/tiːtʃ/",
+  "translation_uz": "o'rgatmoq, dars bermoq",
+  "example_en": "She teaches maths.",
+  "example_uz": "U matematikadan dars beradi.",
+  "level": "A2"
+ },
+ {
+  "word": "try",
+  "transcription": "/traɪ/",
+  "translation_uz": "urinmoq, sinab ko'rmoq",
+  "example_en": "Try this soup, it's delicious.",
+  "example_uz": "Bu sho'rvani tatib ko'ring, juda mazali.",
+  "level": "A2"
+ },
+ {
+  "word": "busy",
+  "transcription": "/ˈbɪzi/",
+  "translation_uz": "band",
+  "example_en": "I am very busy this week.",
+  "example_uz": "Bu hafta juda bandman.",
+  "level": "A2"
+ },
+ {
+  "word": "free",
+  "transcription": "/friː/",
+  "translation_uz": "bo'sh, tekin",
+  "example_en": "Are you free tonight?",
+  "example_uz": "Bugun kechqurun bo'shmisiz?",
+  "level": "A2"
+ },
+ {
+  "word": "tired",
+  "transcription": "/ˈtaɪəd/",
+  "translation_uz": "charchagan",
+  "example_en": "I am tired after work.",
+  "example_uz": "Ishdan keyin charchaganman.",
+  "level": "A2"
+ },
+ {
+  "word": "hungry",
+  "transcription": "/ˈhʌŋɡri/",
+  "translation_uz": "och",
+  "example_en": "I am hungry, let's eat.",
+  "example_uz": "Qornim och, ovqatlanaylik.",
+  "level": "A2"
+ },
+ {
+  "word": "thirsty",
+  "transcription": "/ˈθɜːsti/",
+  "translation_uz": "chanqagan",
+  "example_en": "I am thirsty. Is there any water?",
+  "example_uz": "Chanqadim. Suv bormi?",
+  "level": "A2"
+ },
+ {
+  "word": "angry",
+  "transcription": "/ˈæŋɡri/",
+  "translation_uz": "jahldor, jahli chiqqan",
+  "example_en": "Why are you angry with me?",
+  "example_uz": "Nega mendan jahlingiz chiqdi?",
+  "level": "A2"
+ },
+ {
+  "word": "afraid",
+  "transcription": "/əˈfreɪd/",
+  "translation_uz": "qo'rqqan",
+  "example_en": "I am afraid of dogs.",
+  "example_uz": "Men itlardan qo'rqaman.",
+  "level": "A2"
+ },
+ {
+  "word": "quiet",
+  "transcription": "/ˈkwaɪət/",
+  "translation_uz": "tinch, jim",
+  "example_en": "The library is very quiet.",
+  "example_uz": "Kutubxona juda jim.",
+  "level": "A2"
+ },
+ {
+  "word": "noisy",
+  "transcription": "/ˈnɔɪzi/",
+  "translation_uz": "shovqinli",
+  "example_en": "Our street is very noisy.",
+  "example_uz": "Ko'chamiz juda shovqinli.",
+  "level": "A2"
+ },
+ {
+  "word": "dangerous",
+  "transcription": "/ˈdeɪndʒərəs/",
+  "translation_uz": "xavfli",
+  "example_en": "Swimming here is dangerous.",
+  "example_uz": "Bu yerda suzish xavfli.",
+  "level": "A2"
+ },
+ {
+  "word": "safe",
+  "transcription": "/seɪf/",
+  "translation_uz": "xavfsiz",
+  "example_en": "This area is safe at night.",
+  "example_uz": "Bu hudud kechasi ham xavfsiz.",
+  "level": "A2"
+ },
+ {
+  "word": "famous",
+  "transcription": "/ˈfeɪməs/",
+  "translation_uz": "mashhur",
+  "example_en": "Samarkand is famous for its history.",
+  "example_uz": "Samarqand o'z tarixi bilan mashhur.",
+  "level": "A2"
+ },
+ {
+  "word": "popular",
+  "transcription": "/ˈpɒpjələ/",
+  "translation_uz": "ommabop, mashhur",
+  "example_en": "Football is very popular here.",
+  "example_uz": "Bu yerda futbol juda ommabop.",
+  "level": "A2"
+ },
+ {
+  "word": "important",
+  "transcription": "/ɪmˈpɔːtnt/",
+  "translation_uz": "muhim",
+  "example_en": "Health is the most important thing.",
+  "example_uz": "Sog'liq eng muhim narsa.",
+  "level": "A2"
+ },
+ {
+  "word": "interesting",
+  "transcription": "/ˈɪntrəstɪŋ/",
+  "translation_uz": "qiziqarli",
+  "example_en": "This is an interesting story.",
+  "example_uz": "Bu qiziqarli hikoya.",
+  "level": "A2"
+ },
+ {
+  "word": "boring",
+  "transcription": "/ˈbɔːrɪŋ/",
+  "translation_uz": "zerikarli",
+  "example_en": "The film was boring.",
+  "example_uz": "Film zerikarli edi.",
+  "level": "A2"
+ },
+ {
+  "word": "comfortable",
+  "transcription": "/ˈkʌmftəbl/",
+  "translation_uz": "qulay",
+  "example_en": "This sofa is very comfortable.",
+  "example_uz": "Bu divan juda qulay.",
+  "level": "A2"
+ },
+ {
+  "word": "delicious",
+  "transcription": "/dɪˈlɪʃəs/",
+  "translation_uz": "mazali",
+  "example_en": "The cake is delicious.",
+  "example_uz": "Tort juda mazali.",
+  "level": "A2"
+ },
+ {
+  "word": "healthy",
+  "transcription": "/ˈhelθi/",
+  "translation_uz": "sog'lom, foydali",
+  "example_en": "Eat healthy food.",
+  "example_uz": "Foydali ovqatlar yeng.",
+  "level": "A2"
+ },
+ {
+  "word": "strong",
+  "transcription": "/strɒŋ/",
+  "translation_uz": "kuchli",
+  "example_en": "He is very strong.",
+  "example_uz": "U juda kuchli.",
+  "level": "A2"
+ },
+ {
+  "word": "weak",
+  "transcription": "/wiːk/",
+  "translation_uz": "kuchsiz, zaif",
+  "example_en": "I feel weak today.",
+  "example_uz": "Bugun o'zimni holsiz his qilyapman.",
+  "level": "A2"
+ },
+ {
+  "word": "rich",
+  "transcription": "/rɪtʃ/",
+  "translation_uz": "boy",
+  "example_en": "He became rich after many years of work.",
+  "example_uz": "U ko'p yillik mehnatdan keyin boyidi.",
+  "level": "A2"
+ },
+ {
+  "word": "poor",
+  "transcription": "/pɔː/",
+  "translation_uz": "kambag'al",
+  "example_en": "They helped poor families.",
+  "example_uz": "Ular kambag'al oilalarga yordam berishdi.",
+  "level": "A2"
+ },
+ {
+  "word": "empty",
+  "transcription": "/ˈempti/",
+  "translation_uz": "bo'sh",
+  "example_en": "The fridge is empty.",
+  "example_uz": "Muzlatgich bo'm-bo'sh.",
+  "level": "A2"
+ },
+ {
+  "word": "full",
+  "transcription": "/fʊl/",
+  "translation_uz": "to'la",
+  "example_en": "The bus was full of people.",
+  "example_uz": "Avtobus odamga to'la edi.",
+  "level": "A2"
+ },
+ {
+  "word": "early",
+  "transcription": "/ˈɜːli/",
+  "translation_uz": "erta",
+  "example_en": "I get up early.",
+  "example_uz": "Men erta turaman.",
+  "level": "A2"
+ },
+ {
+  "word": "late",
+  "transcription": "/leɪt/",
+  "translation_uz": "kech, kechikkan",
+  "example_en": "Sorry, I'm late.",
+  "example_uz": "Kechirasiz, kechikdim.",
+  "level": "A2"
+ },
+ {
+  "word": "different",
+  "transcription": "/ˈdɪfrənt/",
+  "translation_uz": "boshqa, har xil",
+  "example_en": "We have different opinions.",
+  "example_uz": "Bizning fikrlarimiz har xil.",
+  "level": "A2"
+ },
+ {
+  "word": "same",
+  "transcription": "/seɪm/",
+  "translation_uz": "bir xil",
+  "example_en": "We are in the same class.",
+  "example_uz": "Biz bir sinfda o'qiymiz.",
+  "level": "A2"
+ },
+ {
+  "word": "ready",
+  "transcription": "/ˈredi/",
+  "translation_uz": "tayyor",
+  "example_en": "Are you ready to go?",
+  "example_uz": "Ketishga tayyormisiz?",
+  "level": "A2"
+ },
+ {
+  "word": "wrong",
+  "transcription": "/rɒŋ/",
+  "translation_uz": "noto'g'ri",
+  "example_en": "This answer is wrong.",
+  "example_uz": "Bu javob noto'g'ri.",
+  "level": "A2"
+ },
+ {
+  "word": "usually",
+  "transcription": "/ˈjuːʒuəli/",
+  "translation_uz": "odatda",
+  "example_en": "I usually walk to school.",
+  "example_uz": "Odatda maktabga piyoda boraman.",
+  "level": "A2"
+ },
+ {
+  "word": "sometimes",
+  "transcription": "/ˈsʌmtaɪmz/",
+  "translation_uz": "ba'zan",
+  "example_en": "Sometimes I cook dinner.",
+  "example_uz": "Ba'zan kechki ovqatni men pishiraman.",
+  "level": "A2"
+ },
+ {
+  "word": "already",
+  "transcription": "/ɔːlˈredi/",
+  "translation_uz": "allaqachon",
+  "example_en": "I have already eaten.",
+  "example_uz": "Men allaqachon ovqatlandim.",
+  "level": "A2"
+ },
+ {
+  "word": "still",
+  "transcription": "/stɪl/",
+  "translation_uz": "hali ham",
+  "example_en": "He is still at work.",
+  "example_uz": "U hali ham ishda.",
+  "level": "A2"
+ },
+ {
+  "word": "soon",
+  "transcription": "/suːn/",
+  "translation_uz": "tez orada",
+  "example_en": "See you soon!",
+  "example_uz": "Tez orada ko'rishamiz!",
+  "level": "A2"
+ },
+ {
+  "word": "probably",
+  "transcription": "/ˈprɒbəbli/",
+  "translation_uz": "ehtimol",
+  "example_en": "It will probably rain tomorrow.",
+  "example_uz": "Ertaga ehtimol yomg'ir yog'adi.",
+  "level": "A2"
+ },
+ {
+  "word": "together",
+  "transcription": "/təˈɡeðə/",
+  "translation_uz": "birga",
+  "example_en": "Let's do it together.",
+  "example_uz": "Buni birga qilaylik.",
+  "level": "A2"
+ },
+ {
+  "word": "almost",
+  "transcription": "/ˈɔːlməʊst/",
+  "translation_uz": "deyarli",
+  "example_en": "I am almost ready.",
+  "example_uz": "Men deyarli tayyorman.",
+  "level": "A2"
+ },
+ {
+  "word": "environment",
+  "transcription": "/ɪnˈvaɪrənmənt/",
+  "translation_uz": "atrof-muhit",
+  "example_en": "We must protect the environment.",
+  "example_uz": "Biz atrof-muhitni asrashimiz kerak.",
+  "level": "B1"
+ },
+ {
+  "word": "pollution",
+  "transcription": "/pəˈluːʃn/",
+  "translation_uz": "ifloslanish",
+  "example_en": "Air pollution is a big problem in cities.",
+  "example_uz": "Havoning ifloslanishi shaharlarda katta muammo.",
+  "level": "B1"
+ },
+ {
+  "word": "government",
+  "transcription": "/ˈɡʌvənmənt/",
+  "translation_uz": "hukumat",
+  "example_en": "The government built new roads.",
+  "example_uz": "Hukumat yangi yo'llar qurdi.",
+  "level": "B1"
+ },
+ {
+  "word": "election",
+  "transcription": "/ɪˈlekʃn/",
+  "translation_uz": "saylov",
+  "example_en": "The election will be held in spring.",
+  "example_uz": "Saylov bahorda bo'lib o'tadi.",
+  "level": "B1"
+ },
+ {
+  "word": "society",
+  "transcription": "/səˈsaɪəti/",
+  "translation_uz": "jamiyat",
+  "example_en": "Education is important for society.",
+  "example_uz": "Ta'lim jamiyat uchun muhim.",
+  "level": "B1"
+ },
+ {
+  "word": "community",
+  "transcription": "/kəˈmjuːnəti/",
+  "translation_uz": "jamoa, mahalla",
+  "example_en": "Our community helps old people.",
+  "example_uz": "Mahallamiz keksalarga yordam beradi.",
+  "level": "B1"
+ },
+ {
+  "word": "opportunity",
+  "transcription": "/ˌɒpəˈtjuːnəti/",
+  "translation_uz": "imkoniyat",
+  "example_en": "This job is a great opportunity.",
+  "example_uz": "Bu ish ajoyib imkoniyat.",
+  "level": "B1"
+ },
+ {
+  "word": "experience",
+  "transcription": "/ɪkˈspɪəriəns/",
+  "translation_uz": "tajriba",
+  "example_en": "Do you have any work experience?",
+  "example_uz": "Ish tajribangiz bormi?",
+  "level": "B1"
+ },
+ {
+  "word": "knowledge",
+  "transcription": "/ˈnɒlɪdʒ/",
+  "translation_uz": "bilim",
+  "example_en": "Reading increases your knowledge.",
+  "example_uz": "Kitob o'qish bilimingizni oshiradi.",
+  "level": "B1"
+ },
+ {
+  "word": "skill",
+  "transcription": "/skɪl/",
+  "translation_uz": "ko'nikma, mahorat",
+  "example_en": "Communication is an important skill.",
+  "example_uz": "Muloqot — muhim ko'nikma.",
+  "level": "B1"
+ },
+ {
+  "word": "ability",
+  "transcription": "/əˈbɪləti/",
+  "translation_uz": "qobiliyat",
+  "example_en": "She has the ability to learn fast.",
+  "example_uz": "Uning tez o'rganish qobiliyati bor.",
+  "level": "B1"
+ },
+ {
+  "word": "career",
+  "transcription": "/kəˈrɪə/",
+  "translation_uz": "kasbiy yo'l, martaba",
+  "example_en": "He started his career as a teacher.",
+  "example_uz": "U faoliyatini o'qituvchi sifatida boshlagan.",
+  "level": "B1"
+ },
+ {
+  "word": "interview",
+  "transcription": "/ˈɪntəvjuː/",
+  "translation_uz": "suhbat, intervyu",
+  "example_en": "I have a job interview tomorrow.",
+  "example_uz": "Ertaga ishga kirish suhbatim bor.",
+  "level": "B1"
+ },
+ {
+  "word": "colleague",
+  "transcription": "/ˈkɒliːɡ/",
+  "translation_uz": "hamkasb",
+  "example_en": "My colleagues are very helpful.",
+  "example_uz": "Hamkasblarim doim yordam berishadi.",
+  "level": "B1"
+ },
+ {
+  "word": "deadline",
+  "transcription": "/ˈdedlaɪn/",
+  "translation_uz": "muddat, oxirgi muddat",
+  "example_en": "The deadline for the project is Friday.",
+  "example_uz": "Loyihaning oxirgi muddati — juma.",
+  "level": "B1"
+ },
+ {
+  "word": "responsibility",
+  "transcription": "/rɪˌspɒnsəˈbɪləti/",
+  "translation_uz": "mas'uliyat",
+  "example_en": "Children are their parents' responsibility.",
+  "example_uz": "Bolalar ota-onaning mas'uliyatida.",
+  "level": "B1"
+ },
+ {
+  "word": "decision",
+  "transcription": "/dɪˈsɪʒn/",
+  "translation_uz": "qaror",
+  "example_en": "It was a difficult decision.",
+  "example_uz": "Bu qiyin qaror edi.",
+  "level": "B1"
+ },
+ {
+  "word": "solution",
+  "transcription": "/səˈluːʃn/",
+  "translation_uz": "yechim",
+  "example_en": "We need to find a solution.",
+  "example_uz": "Biz yechim topishimiz kerak.",
+  "level": "B1"
+ },
+ {
+  "word": "effect",
+  "transcription": "/ɪˈfekt/",
+  "translation_uz": "ta'sir, natija",
+  "example_en": "Stress has a bad effect on health.",
+  "example_uz": "Stress sog'liqqa yomon ta'sir qiladi.",
+  "level": "B1"
+ },
+ {
+  "word": "influence",
+  "transcription": "/ˈɪnfluəns/",
+  "translation_uz": "ta'sir",
+  "example_en": "My father had a big influence on me.",
+  "example_uz": "Otam menga katta ta'sir ko'rsatgan.",
+  "level": "B1"
+ },
+ {
+  "word": "advantage",
+  "transcription": "/ədˈvɑːntɪdʒ/",
+  "translation_uz": "afzallik",
+  "example_en": "Living in the city has many advantages.",
+  "example_uz": "Shaharda yashashning ko'p afzalliklari bor.",
+  "level": "B1"
+ },
+ {
+  "word": "disadvantage",
+  "transcription": "/ˌdɪsədˈvɑːntɪdʒ/",
+  "translation_uz": "kamchilik",
+  "example_en": "The main disadvantage is the price.",
+  "example_uz": "Asosiy kamchiligi — narxi.",
+  "level": "B1"
+ },
+ {
+  "word": "behaviour",
+  "transcription": "/bɪˈheɪvjə/",
+  "translation_uz": "xulq, xatti-harakat",
+  "example_en": "His behaviour at school is good.",
+  "example_uz": "Uning maktabdagi xulqi yaxshi.",
+  "level": "B1"
+ },
+ {
+  "word": "attitude",
+  "transcription": "/ˈætɪtjuːd/",
+  "translation_uz": "munosabat",
+  "example_en": "She has a positive attitude to life.",
+  "example_uz": "Uning hayotga munosabati ijobiy.",
+  "level": "B1"
+ },
+ {
+  "word": "relationship",
+  "transcription": "/rɪˈleɪʃnʃɪp/",
+  "translation_uz": "munosabat, aloqa",
+  "example_en": "They have a good relationship.",
+  "example_uz": "Ularning munosabatlari yaxshi.",
+  "level": "B1"
+ },
+ {
+  "word": "emotion",
+  "transcription": "/ɪˈməʊʃn/",
+  "translation_uz": "his-tuyg'u",
+  "example_en": "It's hard to hide your emotions.",
+  "example_uz": "His-tuyg'ularni yashirish qiyin.",
+  "level": "B1"
+ },
+ {
+  "word": "confidence",
+  "transcription": "/ˈkɒnfɪdəns/",
+  "translation_uz": "o'ziga ishonch",
+  "example_en": "Practice gives you confidence.",
+  "example_uz": "Mashq o'zingizga ishonch beradi.",
+  "level": "B1"
+ },
+ {
+  "word": "success",
+  "transcription": "/səkˈses/",
+  "translation_uz": "muvaffaqiyat",
+  "example_en": "Hard work is the key to success.",
+  "example_uz": "Mehnat — muvaffaqiyat kaliti.",
+  "level": "B1"
+ },
+ {
+  "word": "failure",
+  "transcription": "/ˈfeɪljə/",
+  "translation_uz": "muvaffaqiyatsizlik",
+  "example_en": "Don't be afraid of failure.",
+  "example_uz": "Muvaffaqiyatsizlikdan qo'rqmang.",
+  "level": "B1"
+ },
+ {
+  "word": "goal",
+  "transcription": "/ɡəʊl/",
+  "translation_uz": "maqsad, gol",
+  "example_en": "My goal is to speak English fluently.",
+  "example_uz": "Maqsadim — ingliz tilida ravon gapirish.",
+  "level": "B1"
+ },
+ {
+  "word": "effort",
+  "transcription": "/ˈefət/",
+  "translation_uz": "harakat, kuch-g'ayrat",
+  "example_en": "Learning a language takes effort.",
+  "example_uz": "Til o'rganish harakat talab qiladi.",
+  "level": "B1"
+ },
+ {
+  "word": "challenge",
+  "transcription": "/ˈtʃælɪndʒ/",
+  "translation_uz": "qiyinchilik, sinov",
+  "example_en": "Moving to a new country is a challenge.",
+  "example_uz": "Yangi mamlakatga ko'chish — katta sinov.",
+  "level": "B1"
+ },
+ {
+  "word": "competition",
+  "transcription": "/ˌkɒmpəˈtɪʃn/",
+  "translation_uz": "musobaqa, raqobat",
+  "example_en": "She won a singing competition.",
+  "example_uz": "U qo'shiqchilik tanlovida g'olib bo'ldi.",
+  "level": "B1"
+ },
+ {
+  "word": "achievement",
+  "transcription": "/əˈtʃiːvmənt/",
+  "translation_uz": "yutuq",
+  "example_en": "Graduating was a great achievement.",
+  "example_uz": "O'qishni bitirish katta yutuq bo'ldi.",
+  "level": "B1"
+ },
+ {
+  "word": "education",
+  "transcription": "/ˌedʒuˈkeɪʃn/",
+  "translation_uz": "ta'lim",
+  "example_en": "Education should be free for everyone.",
+  "example_uz": "Ta'lim hamma uchun bepul bo'lishi kerak.",
+  "level": "B1"
+ },
+ {
+  "word": "university",
+  "transcription": "/ˌjuːnɪˈvɜːsəti/",
+  "translation_uz": "universitet",
+  "example_en": "She studies law at university.",
+  "example_uz": "U universitetda huquqshunoslikni o'qiydi.",
+  "level": "B1"
+ },
+ {
+  "word": "degree",
+  "transcription": "/dɪˈɡriː/",
+  "translation_uz": "daraja, diplom",
+  "example_en": "He has a degree in economics.",
+  "example_uz": "Uning iqtisodiyot bo'yicha diplomi bor.",
+  "level": "B1"
+ },
+ {
+  "word": "research",
+  "transcription": "/rɪˈsɜːtʃ/",
+  "translation_uz": "tadqiqot",
+  "example_en": "Scientists are doing research on cancer.",
+  "example_uz": "Olimlar saraton bo'yicha tadqiqot olib borishyapti.",
+  "level": "B1"
+ },
+ {
+  "word": "science",
+  "transcription": "/ˈsaɪəns/",
+  "translation_uz": "fan, ilm",
+  "example_en": "I am interested in science.",
+  "example_uz": "Men ilm-fanga qiziqaman.",
+  "level": "B1"
+ },
+ {
+  "word": "technology",
+  "transcription": "/tekˈnɒlədʒi/",
+  "translation_uz": "texnologiya",
+  "example_en": "Technology changes our lives.",
+  "example_uz": "Texnologiya hayotimizni o'zgartiradi.",
+  "level": "B1"
+ },
+ {
+  "word": "device",
+  "transcription": "/dɪˈvaɪs/",
+  "translation_uz": "qurilma",
+  "example_en": "Turn off all electronic devices.",
+  "example_uz": "Barcha elektron qurilmalarni o'chiring.",
+  "level": "B1"
+ },
+ {
+  "word": "invention",
+  "transcription": "/ɪnˈvenʃn/",
+  "translation_uz": "ixtiro",
+  "example_en": "The phone is a great invention.",
+  "example_uz": "Telefon — buyuk ixtiro.",
+  "level": "B1"
+ },
+ {
+  "word": "discovery",
+  "transcription": "/dɪˈskʌvəri/",
+  "translation_uz": "kashfiyot",
+  "example_en": "This discovery changed medicine.",
+  "example_uz": "Bu kashfiyot tibbiyotni o'zgartirdi.",
+  "level": "B1"
+ },
+ {
+  "word": "energy",
+  "transcription": "/ˈenədʒi/",
+  "translation_uz": "energiya, kuch",
+  "example_en": "I don't have the energy to go out.",
+  "example_uz": "Tashqariga chiqishga holim yo'q.",
+  "level": "B1"
+ },
+ {
+  "word": "resource",
+  "transcription": "/rɪˈzɔːs/",
+  "translation_uz": "resurs, manba",
+  "example_en": "Water is a valuable resource.",
+  "example_uz": "Suv — qimmatli resurs.",
+  "level": "B1"
+ },
+ {
+  "word": "climate",
+  "transcription": "/ˈklaɪmət/",
+  "translation_uz": "iqlim",
+  "example_en": "The climate here is dry and hot.",
+  "example_uz": "Bu yerning iqlimi quruq va issiq.",
+  "level": "B1"
+ },
+ {
+  "word": "crime",
+  "transcription": "/kraɪm/",
+  "translation_uz": "jinoyat",
+  "example_en": "Crime is falling in our city.",
+  "example_uz": "Shahrimizda jinoyatchilik kamaymoqda.",
+  "level": "B1"
+ },
+ {
+  "word": "law",
+  "transcription": "/lɔː/",
+  "translation_uz": "qonun",
+  "example_en": "Everyone must obey the law.",
+  "example_uz": "Hamma qonunga bo'ysunishi shart.",
+  "level": "B1"
+ },
+ {
+  "word": "rights",
+  "transcription": "/raɪts/",
+  "translation_uz": "huquqlar",
+  "example_en": "Every child has the right to education.",
+  "example_uz": "Har bir bola ta'lim olish huquqiga ega.",
+  "level": "B1"
+ },
+ {
+  "word": "freedom",
+  "transcription": "/ˈfriːdəm/",
+  "translation_uz": "erkinlik",
+  "example_en": "Freedom of speech is important.",
+  "example_uz": "So'z erkinligi muhim.",
+  "level": "B1"
+ },
+ {
+  "word": "purpose",
+  "transcription": "/ˈpɜːpəs/",
+  "translation_uz": "maqsad",
+  "example_en": "What is the purpose of your visit?",
+  "example_uz": "Tashrifingizdan maqsad nima?",
+  "level": "B1"
+ },
+ {
+  "word": "argument",
+  "transcription": "/ˈɑːɡjumənt/",
+  "translation_uz": "bahs, janjal; dalil",
+  "example_en": "They had an argument about money.",
+  "example_uz": "Ular pul sababli janjallashib qolishdi.",
+  "level": "B1"
+ },
+ {
+  "word": "opinion",
+  "transcription": "/əˈpɪnjən/",
+  "translation_uz": "fikr",
+  "example_en": "In my opinion, it's a good film.",
+  "example_uz": "Menimcha, bu yaxshi film.",
+  "level": "B1"
+ },
+ {
+  "word": "belief",
+  "transcription": "/bɪˈliːf/",
+  "translation_uz": "e'tiqod, ishonch",
+  "example_en": "We respect different beliefs.",
+  "example_uz": "Biz turli e'tiqodlarni hurmat qilamiz.",
+  "level": "B1"
+ },
+ {
+  "word": "tradition",
+  "transcription": "/trəˈdɪʃn/",
+  "translation_uz": "an'ana",
+  "example_en": "Making sumalak is a Navruz tradition.",
+  "example_uz": "Sumalak pishirish — Navro'z an'anasi.",
+  "level": "B1"
+ },
+ {
+  "word": "generation",
+  "transcription": "/ˌdʒenəˈreɪʃn/",
+  "translation_uz": "avlod",
+  "example_en": "The young generation uses social media a lot.",
+  "example_uz": "Yosh avlod ijtimoiy tarmoqlardan ko'p foydalanadi.",
+  "level": "B1"
+ },
+ {
+  "word": "population",
+  "transcription": "/ˌpɒpjuˈleɪʃn/",
+  "translation_uz": "aholi",
+  "example_en": "The population of Tashkent is about three million.",
+  "example_uz": "Toshkent aholisi uch millionga yaqin.",
+  "level": "B1"
+ },
+ {
+  "word": "economy",
+  "transcription": "/ɪˈkɒnəmi/",
+  "translation_uz": "iqtisodiyot",
+  "example_en": "Tourism helps the economy.",
+  "example_uz": "Turizm iqtisodiyotga yordam beradi.",
+  "level": "B1"
+ },
+ {
+  "word": "industry",
+  "transcription": "/ˈɪndəstri/",
+  "translation_uz": "sanoat, soha",
+  "example_en": "The car industry is growing.",
+  "example_uz": "Avtomobil sanoati rivojlanmoqda.",
+  "level": "B1"
+ },
+ {
+  "word": "profit",
+  "transcription": "/ˈprɒfɪt/",
+  "translation_uz": "foyda",
+  "example_en": "The company made a big profit.",
+  "example_uz": "Kompaniya katta foyda ko'rdi.",
+  "level": "B1"
+ },
+ {
+  "word": "budget",
+  "transcription": "/ˈbʌdʒɪt/",
+  "translation_uz": "byudjet, mablag'",
+  "example_en": "We are travelling on a small budget.",
+  "example_uz": "Biz kam mablag' bilan sayohat qilyapmiz.",
+  "level": "B1"
+ },
+ {
+  "word": "loan",
+  "transcription": "/ləʊn/",
+  "translation_uz": "kredit, qarz",
+  "example_en": "They took a loan to buy a house.",
+  "example_uz": "Ular uy olish uchun kredit olishdi.",
+  "level": "B1"
+ },
+ {
+  "word": "debt",
+  "transcription": "/det/",
+  "translation_uz": "qarz",
+  "example_en": "He paid all his debts.",
+  "example_uz": "U barcha qarzlarini to'ladi.",
+  "level": "B1"
+ },
+ {
+  "word": "advertisement",
+  "transcription": "/ədˈvɜːtɪsmənt/",
+  "translation_uz": "reklama, e'lon",
+  "example_en": "I saw an advertisement for this job.",
+  "example_uz": "Bu ish haqidagi e'lonni ko'rdim.",
+  "level": "B1"
+ },
+ {
+  "word": "product",
+  "transcription": "/ˈprɒdʌkt/",
+  "translation_uz": "mahsulot",
+  "example_en": "This product is made in Uzbekistan.",
+  "example_uz": "Bu mahsulot O'zbekistonda ishlab chiqarilgan.",
+  "level": "B1"
+ },
+ {
+  "word": "quality",
+  "transcription": "/ˈkwɒləti/",
+  "translation_uz": "sifat",
+  "example_en": "The quality of this fabric is very good.",
+  "example_uz": "Bu matoning sifati juda yaxshi.",
+  "level": "B1"
+ },
+ {
+  "word": "quantity",
+  "transcription": "/ˈkwɒntəti/",
+  "translation_uz": "miqdor",
+  "example_en": "Quality is more important than quantity.",
+  "example_uz": "Sifat miqdordan muhimroq.",
+  "level": "B1"
+ },
+ {
+  "word": "amount",
+  "transcription": "/əˈmaʊnt/",
+  "translation_uz": "miqdor, summa",
+  "example_en": "He spent a large amount of money.",
+  "example_uz": "U katta miqdorda pul sarfladi.",
+  "level": "B1"
+ },
+ {
+  "word": "average",
+  "transcription": "/ˈævərɪdʒ/",
+  "translation_uz": "o'rtacha",
+  "example_en": "The average age of students is twenty.",
+  "example_uz": "Talabalarning o'rtacha yoshi yigirma.",
+  "level": "B1"
+ },
+ {
+  "word": "increase",
+  "transcription": "/ɪnˈkriːs/",
+  "translation_uz": "oshirmoq, ko'paymoq",
+  "example_en": "Prices increased last month.",
+  "example_uz": "O'tgan oy narxlar oshdi.",
+  "level": "B1"
+ },
+ {
+  "word": "decrease",
+  "transcription": "/dɪˈkriːs/",
+  "translation_uz": "kamaymoq, kamaytirmoq",
+  "example_en": "The number of accidents decreased.",
+  "example_uz": "Baxtsiz hodisalar soni kamaydi.",
+  "level": "B1"
+ },
+ {
+  "word": "reduce",
+  "transcription": "/rɪˈdjuːs/",
+  "translation_uz": "qisqartirmoq, kamaytirmoq",
+  "example_en": "We need to reduce plastic waste.",
+  "example_uz": "Plastik chiqindilarni kamaytirishimiz kerak.",
+  "level": "B1"
+ },
+ {
+  "word": "improve",
+  "transcription": "/ɪmˈpruːv/",
+  "translation_uz": "yaxshilamoq",
+  "example_en": "I want to improve my English.",
+  "example_uz": "Ingliz tilimni yaxshilamoqchiman.",
+  "level": "B1"
+ },
+ {
+  "word": "develop",
+  "transcription": "/dɪˈveləp/",
+  "translation_uz": "rivojlantirmoq",
+  "example_en": "The city is developing fast.",
+  "example_uz": "Shahar tez rivojlanmoqda.",
+  "level": "B1"
+ },
+ {
+  "word": "achieve",
+  "transcription": "/əˈtʃiːv/",
+  "translation_uz": "erishmoq",
+  "example_en": "You can achieve anything if you try.",
+  "example_uz": "Harakat qilsangiz, hamma narsaga erisha olasiz.",
+  "level": "B1"
+ },
+ {
+  "word": "avoid",
+  "transcription": "/əˈvɔɪd/",
+  "translation_uz": "qochmoq, chetlab o'tmoq",
+  "example_en": "Avoid eating too much sugar.",
+  "example_uz": "Ko'p shakar yeyishdan saqlaning.",
+  "level": "B1"
+ },
+ {
+  "word": "allow",
+  "transcription": "/əˈlaʊ/",
+  "translation_uz": "ruxsat bermoq",
+  "example_en": "Smoking is not allowed here.",
+  "example_uz": "Bu yerda chekishga ruxsat yo'q.",
+  "level": "B1"
+ },
+ {
+  "word": "prevent",
+  "transcription": "/prɪˈvent/",
+  "translation_uz": "oldini olmoq",
+  "example_en": "Washing hands prevents illness.",
+  "example_uz": "Qo'l yuvish kasallikning oldini oladi.",
+  "level": "B1"
+ },
+ {
+  "word": "protect",
+  "transcription": "/prəˈtekt/",
+  "translation_uz": "himoya qilmoq",
+  "example_en": "Sunglasses protect your eyes.",
+  "example_uz": "Quyosh ko'zoynagi ko'zlarni himoya qiladi.",
+  "level": "B1"
+ },
+ {
+  "word": "suggest",
+  "transcription": "/səˈdʒest/",
+  "translation_uz": "taklif qilmoq",
+  "example_en": "I suggest we leave early.",
+  "example_uz": "Erta yo'lga chiqishni taklif qilaman.",
+  "level": "B1"
+ },
+ {
+  "word": "recommend",
+  "transcription": "/ˌrekəˈmend/",
+  "translation_uz": "tavsiya qilmoq",
+  "example_en": "Can you recommend a good restaurant?",
+  "example_uz": "Yaxshi restoran tavsiya qila olasizmi?",
+  "level": "B1"
+ },
+ {
+  "word": "compare",
+  "transcription": "/kəmˈpeə/",
+  "translation_uz": "solishtirmoq",
+  "example_en": "Compare the prices before you buy.",
+  "example_uz": "Sotib olishdan oldin narxlarni solishtiring.",
+  "level": "B1"
+ },
+ {
+  "word": "consider",
+  "transcription": "/kənˈsɪdə/",
+  "translation_uz": "o'ylab ko'rmoq",
+  "example_en": "I am considering a new job.",
+  "example_uz": "Yangi ish haqida o'ylab ko'ryapman.",
+  "level": "B1"
+ },
+ {
+  "word": "require",
+  "transcription": "/rɪˈkwaɪə/",
+  "translation_uz": "talab qilmoq",
+  "example_en": "This job requires experience.",
+  "example_uz": "Bu ish tajriba talab qiladi.",
+  "level": "B1"
+ },
+ {
+  "word": "provide",
+  "transcription": "/prəˈvaɪd/",
+  "translation_uz": "ta'minlamoq, taqdim etmoq",
+  "example_en": "The hotel provides free breakfast.",
+  "example_uz": "Mehmonxona bepul nonushta beradi.",
+  "level": "B1"
+ },
+ {
+  "word": "support",
+  "transcription": "/səˈpɔːt/",
+  "translation_uz": "qo'llab-quvvatlamoq",
+  "example_en": "My family always supports me.",
+  "example_uz": "Oilam meni doim qo'llab-quvvatlaydi.",
+  "level": "B1"
+ },
+ {
+  "word": "manage",
+  "transcription": "/ˈmænɪdʒ/",
+  "translation_uz": "boshqarmoq, uddalamoq",
+  "example_en": "She manages a team of ten people.",
+  "example_uz": "U o'n kishilik jamoani boshqaradi.",
+  "level": "B1"
+ },
+ {
+  "word": "organize",
+  "transcription": "/ˈɔːɡənaɪz/",
+  "translation_uz": "tashkil qilmoq",
+  "example_en": "We organized a party for her.",
+  "example_uz": "Biz unga ziyofat uyushtirdik.",
+  "level": "B1"
+ },
+ {
+  "word": "encourage",
+  "transcription": "/ɪnˈkʌrɪdʒ/",
+  "translation_uz": "rag'batlantirmoq",
+  "example_en": "My teacher encouraged me to write.",
+  "example_uz": "O'qituvchim meni yozishga undadi.",
+  "level": "B1"
+ },
+ {
+  "word": "discuss",
+  "transcription": "/dɪˈskʌs/",
+  "translation_uz": "muhokama qilmoq",
+  "example_en": "Let's discuss this tomorrow.",
+  "example_uz": "Buni ertaga muhokama qilaylik.",
+  "level": "B1"
+ },
+ {
+  "word": "complain",
+  "transcription": "/kəmˈpleɪn/",
+  "translation_uz": "shikoyat qilmoq",
+  "example_en": "He always complains about the weather.",
+  "example_uz": "U doim ob-havodan shikoyat qiladi.",
+  "level": "B1"
+ },
+ {
+  "word": "apologize",
+  "transcription": "/əˈpɒlədʒaɪz/",
+  "translation_uz": "kechirim so'ramoq",
+  "example_en": "I apologize for being late.",
+  "example_uz": "Kechikkanim uchun uzr so'rayman.",
+  "level": "B1"
+ },
+ {
+  "word": "admit",
+  "transcription": "/ədˈmɪt/",
+  "translation_uz": "tan olmoq",
+  "example_en": "He admitted his mistake.",
+  "example_uz": "U xatosini tan oldi.",
+  "level": "B1"
+ },
+ {
+  "word": "deny",
+  "transcription": "/dɪˈnaɪ/",
+  "translation_uz": "inkor qilmoq",
+  "example_en": "She denied taking the money.",
+  "example_uz": "U pulni olganini inkor qildi.",
+  "level": "B1"
+ },
+ {
+  "word": "expect",
+  "transcription": "/ɪkˈspekt/",
+  "translation_uz": "kutmoq (umid qilmoq)",
+  "example_en": "I didn't expect to see you here.",
+  "example_uz": "Sizni bu yerda ko'raman deb kutmagandim.",
+  "level": "B1"
+ },
+ {
+  "word": "imagine",
+  "transcription": "/ɪˈmædʒɪn/",
+  "translation_uz": "tasavvur qilmoq",
+  "example_en": "Imagine life without the internet.",
+  "example_uz": "Internetsiz hayotni tasavvur qiling.",
+  "level": "B1"
+ },
+ {
+  "word": "realize",
+  "transcription": "/ˈriːəlaɪz/",
+  "translation_uz": "anglamoq, tushunib yetmoq",
+  "example_en": "I realized that I was wrong.",
+  "example_uz": "Noto'g'ri ekanimni angladim.",
+  "level": "B1"
+ },
+ {
+  "word": "recognize",
+  "transcription": "/ˈrekəɡnaɪz/",
+  "translation_uz": "tanimoq",
+  "example_en": "I didn't recognize you with glasses.",
+  "example_uz": "Ko'zoynakda sizni tanimabman.",
+  "level": "B1"
+ },
+ {
+  "word": "respect",
+  "transcription": "/rɪˈspekt/",
+  "translation_uz": "hurmat qilmoq",
+  "example_en": "We should respect older people.",
+  "example_uz": "Kattalarni hurmat qilishimiz kerak.",
+  "level": "B1"
+ },
+ {
+  "word": "trust",
+  "transcription": "/trʌst/",
+  "translation_uz": "ishonmoq",
+  "example_en": "You can trust him.",
+  "example_uz": "Unga ishonsangiz bo'ladi.",
+  "level": "B1"
+ },
+ {
+  "word": "attract",
+  "transcription": "/əˈtrækt/",
+  "translation_uz": "jalb qilmoq",
+  "example_en": "The city attracts many tourists.",
+  "example_uz": "Shahar ko'plab sayyohlarni jalb qiladi.",
+  "level": "B1"
+ },
+ {
+  "word": "convince",
+  "transcription": "/kənˈvɪns/",
+  "translation_uz": "ishontirmoq",
+  "example_en": "She convinced me to come.",
+  "example_uz": "U meni kelishga ko'ndirdi.",
+  "level": "B1"
+ },
+ {
+  "word": "depend",
+  "transcription": "/dɪˈpend/",
+  "translation_uz": "bog'liq bo'lmoq",
+  "example_en": "It depends on the weather.",
+  "example_uz": "Bu ob-havoga bog'liq.",
+  "level": "B1"
+ },
+ {
+  "word": "affect",
+  "transcription": "/əˈfekt/",
+  "translation_uz": "ta'sir qilmoq",
+  "example_en": "Lack of sleep affects your mood.",
+  "example_uz": "Uyqusizlik kayfiyatga ta'sir qiladi.",
+  "level": "B1"
+ },
+ {
+  "word": "include",
+  "transcription": "/ɪnˈkluːd/",
+  "translation_uz": "o'z ichiga olmoq",
+  "example_en": "The price includes breakfast.",
+  "example_uz": "Narxga nonushta ham kiradi.",
+  "level": "B1"
+ },
+ {
+  "word": "involve",
+  "transcription": "/ɪnˈvɒlv/",
+  "translation_uz": "jalb qilmoq, o'z ichiga olmoq",
+  "example_en": "The job involves a lot of travel.",
+  "example_uz": "Bu ish ko'p safarlarni talab qiladi.",
+  "level": "B1"
+ },
+ {
+  "word": "mention",
+  "transcription": "/ˈmenʃn/",
+  "translation_uz": "eslatib o'tmoq, tilga olmoq",
+  "example_en": "He didn't mention the price.",
+  "example_uz": "U narxni tilga olmadi.",
+  "level": "B1"
+ },
+ {
+  "word": "notice",
+  "transcription": "/ˈnəʊtɪs/",
+  "translation_uz": "payqamoq, sezmoq",
+  "example_en": "Did you notice anything strange?",
+  "example_uz": "G'alati narsani payqadingizmi?",
+  "level": "B1"
+ },
+ {
+  "word": "persuade",
+  "transcription": "/pəˈsweɪd/",
+  "translation_uz": "ko'ndirmoq",
+  "example_en": "I persuaded my father to buy a dog.",
+  "example_uz": "Otamni it olishga ko'ndirdim.",
+  "level": "B1"
+ },
+ {
+  "word": "refuse",
+  "transcription": "/rɪˈfjuːz/",
+  "translation_uz": "rad etmoq",
+  "example_en": "He refused to answer.",
+  "example_uz": "U javob berishdan bosh tortdi.",
+  "level": "B1"
+ },
+ {
+  "word": "replace",
+  "transcription": "/rɪˈpleɪs/",
+  "translation_uz": "almashtirmoq",
+  "example_en": "We need to replace the old windows.",
+  "example_uz": "Eski derazalarni almashtirishimiz kerak.",
+  "level": "B1"
+ },
+ {
+  "word": "succeed",
+  "transcription": "/səkˈsiːd/",
+  "translation_uz": "muvaffaqiyatga erishmoq",
+  "example_en": "If you work hard, you will succeed.",
+  "example_uz": "Qattiq mehnat qilsangiz, muvaffaqiyatga erishasiz.",
+  "level": "B1"
+ },
+ {
+  "word": "survive",
+  "transcription": "/səˈvaɪv/",
+  "translation_uz": "omon qolmoq",
+  "example_en": "Plants can't survive without water.",
+  "example_uz": "O'simliklar suvsiz yashay olmaydi.",
+  "level": "B1"
+ },
+ {
+  "word": "waste",
+  "transcription": "/weɪst/",
+  "translation_uz": "isrof qilmoq",
+  "example_en": "Don't waste your time.",
+  "example_uz": "Vaqtingizni behuda sarflamang.",
+  "level": "B1"
+ },
+ {
+  "word": "arrange",
+  "transcription": "/əˈreɪndʒ/",
+  "translation_uz": "kelishmoq, tartibga solmoq",
+  "example_en": "I arranged a meeting with the manager.",
+  "example_uz": "Rahbar bilan uchrashuv belgiladim.",
+  "level": "B1"
+ },
+ {
+  "word": "apply",
+  "transcription": "/əˈplaɪ/",
+  "translation_uz": "ariza bermoq",
+  "example_en": "She applied for a job at the bank.",
+  "example_uz": "U bankdagi ishga ariza topshirdi.",
+  "level": "B1"
+ },
+ {
+  "word": "accept",
+  "transcription": "/əkˈsept/",
+  "translation_uz": "qabul qilmoq",
+  "example_en": "Please accept my apology.",
+  "example_uz": "Iltimos, uzrimni qabul qiling.",
+  "level": "B1"
+ },
+ {
+  "word": "available",
+  "transcription": "/əˈveɪləbl/",
+  "translation_uz": "mavjud, bo'sh",
+  "example_en": "Is this room available tonight?",
+  "example_uz": "Bu xona bugun kechaga bo'shmi?",
+  "level": "B1"
+ },
+ {
+  "word": "necessary",
+  "transcription": "/ˈnesəsəri/",
+  "translation_uz": "zarur, kerakli",
+  "example_en": "Is it necessary to book a table?",
+  "example_uz": "Stolni oldindan band qilish shartmi?",
+  "level": "B1"
+ },
+ {
+  "word": "possible",
+  "transcription": "/ˈpɒsəbl/",
+  "translation_uz": "mumkin",
+  "example_en": "Is it possible to change the date?",
+  "example_uz": "Sanani o'zgartirish mumkinmi?",
+  "level": "B1"
+ },
+ {
+  "word": "impossible",
+  "transcription": "/ɪmˈpɒsəbl/",
+  "translation_uz": "imkonsiz",
+  "example_en": "Nothing is impossible.",
+  "example_uz": "Imkonsiz narsaning o'zi yo'q.",
+  "level": "B1"
+ },
+ {
+  "word": "obvious",
+  "transcription": "/ˈɒbviəs/",
+  "translation_uz": "aniq, ravshan",
+  "example_en": "The answer is obvious.",
+  "example_uz": "Javob ochiq-oydin.",
+  "level": "B1"
+ },
+ {
+  "word": "serious",
+  "transcription": "/ˈsɪəriəs/",
+  "translation_uz": "jiddiy",
+  "example_en": "This is a serious problem.",
+  "example_uz": "Bu jiddiy muammo.",
+  "level": "B1"
+ },
+ {
+  "word": "terrible",
+  "transcription": "/ˈterəbl/",
+  "translation_uz": "dahshatli",
+  "example_en": "The traffic was terrible today.",
+  "example_uz": "Bugun tirbandlik dahshatli edi.",
+  "level": "B1"
+ },
+ {
+  "word": "reliable",
+  "transcription": "/rɪˈlaɪəbl/",
+  "translation_uz": "ishonchli",
+  "example_en": "He is a reliable friend.",
+  "example_uz": "U ishonchli do'st.",
+  "level": "B1"
+ },
+ {
+  "word": "responsible",
+  "transcription": "/rɪˈspɒnsəbl/",
+  "translation_uz": "mas'uliyatli, javobgar",
+  "example_en": "Who is responsible for this project?",
+  "example_uz": "Bu loyihaga kim javobgar?",
+  "level": "B1"
+ },
+ {
+  "word": "patient",
+  "transcription": "/ˈpeɪʃnt/",
+  "translation_uz": "sabrli; bemor",
+  "example_en": "Be patient, the bus will come soon.",
+  "example_uz": "Sabr qiling, avtobus hozir keladi.",
+  "level": "B1"
+ },
+ {
+  "word": "honest",
+  "transcription": "/ˈɒnɪst/",
+  "translation_uz": "halol, rostgo'y",
+  "example_en": "Please be honest with me.",
+  "example_uz": "Iltimos, men bilan ochiq gaplashing.",
+  "level": "B1"
+ },
+ {
+  "word": "polite",
+  "transcription": "/pəˈlaɪt/",
+  "translation_uz": "xushmuomala, odobli",
+  "example_en": "She is always polite to customers.",
+  "example_uz": "U mijozlarga doim xushmuomala.",
+  "level": "B1"
+ },
+ {
+  "word": "rude",
+  "transcription": "/ruːd/",
+  "translation_uz": "qo'pol",
+  "example_en": "It's rude to interrupt people.",
+  "example_uz": "Odamlarning gapini bo'lish odobsizlik.",
+  "level": "B1"
+ },
+ {
+  "word": "generous",
+  "transcription": "/ˈdʒenərəs/",
+  "translation_uz": "saxiy",
+  "example_en": "Uzbek people are very generous.",
+  "example_uz": "O'zbeklar juda saxiy xalq.",
+  "level": "B1"
+ },
+ {
+  "word": "jealous",
+  "transcription": "/ˈdʒeləs/",
+  "translation_uz": "rashkchi, hasadgo'y",
+  "example_en": "He is jealous of his brother's success.",
+  "example_uz": "U akasining muvaffaqiyatiga hasad qiladi.",
+  "level": "B1"
+ },
+ {
+  "word": "curious",
+  "transcription": "/ˈkjʊəriəs/",
+  "translation_uz": "qiziquvchan",
+  "example_en": "Children are naturally curious.",
+  "example_uz": "Bolalar tabiatan qiziquvchan bo'ladi.",
+  "level": "B1"
+ },
+ {
+  "word": "confident",
+  "transcription": "/ˈkɒnfɪdənt/",
+  "translation_uz": "o'ziga ishongan",
+  "example_en": "She feels confident before the exam.",
+  "example_uz": "U imtihon oldidan o'ziga ishonadi.",
+  "level": "B1"
+ },
+ {
+  "word": "nervous",
+  "transcription": "/ˈnɜːvəs/",
+  "translation_uz": "asabiy, hayajonlangan",
+  "example_en": "I always get nervous before a speech.",
+  "example_uz": "Nutq oldidan doim hayajonlanaman.",
+  "level": "B1"
+ },
+ {
+  "word": "anxious",
+  "transcription": "/ˈæŋkʃəs/",
+  "translation_uz": "xavotirli, bezovta",
+  "example_en": "She was anxious about her exam results.",
+  "example_uz": "U imtihon natijalaridan xavotirda edi.",
+  "level": "B1"
+ },
+ {
+  "word": "grateful",
+  "transcription": "/ˈɡreɪtfl/",
+  "translation_uz": "minnatdor",
+  "example_en": "I am grateful for your help.",
+  "example_uz": "Yordamingiz uchun minnatdorman.",
+  "level": "B1"
+ },
+ {
+  "word": "independent",
+  "transcription": "/ˌɪndɪˈpendənt/",
+  "translation_uz": "mustaqil",
+  "example_en": "She is very independent for her age.",
+  "example_uz": "U yoshiga nisbatan juda mustaqil.",
+  "level": "B1"
+ },
+ {
+  "word": "familiar",
+  "transcription": "/fəˈmɪliə/",
+  "translation_uz": "tanish",
+  "example_en": "His face looks familiar.",
+  "example_uz": "Uning yuzi tanishdek ko'rinadi.",
+  "level": "B1"
+ },
+ {
+  "word": "typical",
+  "transcription": "/ˈtɪpɪkl/",
+  "translation_uz": "odatiy, xos",
+  "example_en": "This is a typical Uzbek breakfast.",
+  "example_uz": "Bu odatiy o'zbekcha nonushta.",
+  "level": "B1"
+ },
+ {
+  "word": "ordinary",
+  "transcription": "/ˈɔːdnri/",
+  "translation_uz": "oddiy",
+  "example_en": "It was an ordinary day.",
+  "example_uz": "Oddiy bir kun edi.",
+  "level": "B1"
+ },
+ {
+  "word": "modern",
+  "transcription": "/ˈmɒdn/",
+  "translation_uz": "zamonaviy",
+  "example_en": "Tashkent has many modern buildings.",
+  "example_uz": "Toshkentda zamonaviy binolar ko'p.",
+  "level": "B1"
+ },
+ {
+  "word": "ancient",
+  "transcription": "/ˈeɪnʃənt/",
+  "translation_uz": "qadimiy",
+  "example_en": "Bukhara is an ancient city.",
+  "example_uz": "Buxoro — qadimiy shahar.",
+  "level": "B1"
+ },
+ {
+  "word": "professional",
+  "transcription": "/prəˈfeʃənl/",
+  "translation_uz": "professional, kasbiy",
+  "example_en": "He is a professional photographer.",
+  "example_uz": "U professional fotograf.",
+  "level": "B1"
+ },
+ {
+  "word": "financial",
+  "transcription": "/faɪˈnænʃl/",
+  "translation_uz": "moliyaviy",
+  "example_en": "The company has financial problems.",
+  "example_uz": "Kompaniyaning moliyaviy muammolari bor.",
+  "level": "B1"
+ },
+ {
+  "word": "physical",
+  "transcription": "/ˈfɪzɪkl/",
+  "translation_uz": "jismoniy",
+  "example_en": "Physical activity is good for you.",
+  "example_uz": "Jismoniy faollik foydali.",
+  "level": "B1"
+ },
+ {
+  "word": "mental",
+  "transcription": "/ˈmentl/",
+  "translation_uz": "ruhiy, aqliy",
+  "example_en": "Mental health is as important as physical health.",
+  "example_uz": "Ruhiy salomatlik jismoniy salomatlik kabi muhim.",
+  "level": "B1"
+ },
+ {
+  "word": "social",
+  "transcription": "/ˈsəʊʃl/",
+  "translation_uz": "ijtimoiy",
+  "example_en": "Social media takes a lot of my time.",
+  "example_uz": "Ijtimoiy tarmoqlar ko'p vaqtimni oladi.",
+  "level": "B1"
+ },
+ {
+  "word": "local",
+  "transcription": "/ˈləʊkl/",
+  "translation_uz": "mahalliy",
+  "example_en": "We buy vegetables from local farmers.",
+  "example_uz": "Biz sabzavotni mahalliy dehqonlardan olamiz.",
+  "level": "B1"
+ },
+ {
+  "word": "global",
+  "transcription": "/ˈɡləʊbl/",
+  "translation_uz": "global, jahon miqyosidagi",
+  "example_en": "Climate change is a global problem.",
+  "example_uz": "Iqlim o'zgarishi — global muammo.",
+  "level": "B1"
+ },
+ {
+  "word": "international",
+  "transcription": "/ˌɪntəˈnæʃnəl/",
+  "translation_uz": "xalqaro",
+  "example_en": "She works for an international company.",
+  "example_uz": "U xalqaro kompaniyada ishlaydi.",
+  "level": "B1"
+ },
+ {
+  "word": "private",
+  "transcription": "/ˈpraɪvət/",
+  "translation_uz": "xususiy, shaxsiy",
+  "example_en": "This is a private conversation.",
+  "example_uz": "Bu shaxsiy suhbat.",
+  "level": "B1"
+ },
+ {
+  "word": "public",
+  "transcription": "/ˈpʌblɪk/",
+  "translation_uz": "jamoat, ommaviy",
+  "example_en": "Use public transport to save money.",
+  "example_uz": "Pul tejash uchun jamoat transportidan foydalaning.",
+  "level": "B1"
+ },
+ {
+  "word": "convenient",
+  "transcription": "/kənˈviːniənt/",
+  "translation_uz": "qulay",
+  "example_en": "Is Monday convenient for you?",
+  "example_uz": "Dushanba sizga qulaymi?",
+  "level": "B1"
+ },
+ {
+  "word": "crowded",
+  "transcription": "/ˈkraʊdɪd/",
+  "translation_uz": "gavjum, odam ko'p",
+  "example_en": "The metro is crowded in the morning.",
+  "example_uz": "Ertalab metroda odam ko'p bo'ladi.",
+  "level": "B1"
+ },
+ {
+  "word": "valuable",
+  "transcription": "/ˈvæljuəbl/",
+  "translation_uz": "qimmatli",
+  "example_en": "Time is more valuable than money.",
+  "example_uz": "Vaqt puldan qimmatroq.",
+  "level": "B1"
+ },
+ {
+  "word": "actually",
+  "transcription": "/ˈæktʃuəli/",
+  "translation_uz": "aslida",
+  "example_en": "Actually, I don't like coffee.",
+  "example_uz": "Aslida, men qahvani yoqtirmayman.",
+  "level": "B1"
+ },
+ {
+  "word": "recently",
+  "transcription": "/ˈriːsntli/",
+  "translation_uz": "yaqinda, so'nggi paytlarda",
+  "example_en": "I have recently started running.",
+  "example_uz": "Yaqinda yugurishni boshladim.",
+  "level": "B1"
+ },
+ {
+  "word": "especially",
+  "transcription": "/ɪˈspeʃəli/",
+  "translation_uz": "ayniqsa",
+  "example_en": "I love fruit, especially grapes.",
+  "example_uz": "Men mevani, ayniqsa uzumni yaxshi ko'raman.",
+  "level": "B1"
+ },
+ {
+  "word": "immediately",
+  "transcription": "/ɪˈmiːdiətli/",
+  "translation_uz": "darhol, zudlik bilan",
+  "example_en": "Call me immediately.",
+  "example_uz": "Darhol menga qo'ng'iroq qiling.",
+  "level": "B1"
+ },
+ {
+  "word": "unfortunately",
+  "transcription": "/ʌnˈfɔːtʃənətli/",
+  "translation_uz": "afsuski",
+  "example_en": "Unfortunately, I can't come.",
+  "example_uz": "Afsuski, kela olmayman.",
+  "level": "B1"
+ },
+ {
+  "word": "eventually",
+  "transcription": "/ɪˈventʃuəli/",
+  "translation_uz": "oxir-oqibat",
+  "example_en": "Eventually, he found a job.",
+  "example_uz": "Oxir-oqibat u ish topdi.",
+  "level": "B1"
+ },
+ {
+  "word": "gradually",
+  "transcription": "/ˈɡrædʒuəli/",
+  "translation_uz": "asta-sekin",
+  "example_en": "My English is gradually improving.",
+  "example_uz": "Ingliz tilim asta-sekin yaxshilanyapti.",
+  "level": "B1"
+ },
+ {
+  "word": "nearly",
+  "transcription": "/ˈnɪəli/",
+  "translation_uz": "qariyb, deyarli",
+  "example_en": "We waited for nearly an hour.",
+  "example_uz": "Biz qariyb bir soat kutdik.",
+  "level": "B1"
+ },
+ {
+  "word": "rarely",
+  "transcription": "/ˈreəli/",
+  "translation_uz": "kamdan-kam",
+  "example_en": "I rarely watch TV.",
+  "example_uz": "Men kamdan-kam televizor ko'raman.",
+  "level": "B1"
+ },
+ {
+  "word": "instead",
+  "transcription": "/ɪnˈsted/",
+  "translation_uz": "o'rniga",
+  "example_en": "Let's walk instead of taking a taxi.",
+  "example_uz": "Taksi o'rniga piyoda boraylik.",
+  "level": "B1"
+ },
+ {
+  "word": "consequence",
+  "transcription": "/ˈkɒnsɪkwəns/",
+  "translation_uz": "oqibat",
+  "example_en": "Every decision has consequences.",
+  "example_uz": "Har bir qarorning oqibati bor.",
+  "level": "B2"
+ },
+ {
+  "word": "perspective",
+  "transcription": "/pəˈspektɪv/",
+  "translation_uz": "nuqtai nazar",
+  "example_en": "Try to see it from my perspective.",
+  "example_uz": "Bunga mening nuqtai nazarimdan qarashga harakat qiling.",
+  "level": "B2"
+ },
+ {
+  "word": "assumption",
+  "transcription": "/əˈsʌmpʃn/",
+  "translation_uz": "taxmin, faraz",
+  "example_en": "Your assumption is wrong.",
+  "example_uz": "Taxminingiz noto'g'ri.",
+  "level": "B2"
+ },
+ {
+  "word": "evidence",
+  "transcription": "/ˈevɪdəns/",
+  "translation_uz": "dalil",
+  "example_en": "There is no evidence that he did it.",
+  "example_uz": "Buni u qilganiga hech qanday dalil yo'q.",
+  "level": "B2"
+ },
+ {
+  "word": "controversy",
+  "transcription": "/ˈkɒntrəvɜːsi/",
+  "translation_uz": "bahs-munozara, tortishuv",
+  "example_en": "The new law caused a lot of controversy.",
+  "example_uz": "Yangi qonun ko'p bahs-munozaralarga sabab bo'ldi.",
+  "level": "B2"
+ },
+ {
+  "word": "dilemma",
+  "transcription": "/dɪˈlemə/",
+  "translation_uz": "ikkilanish, qiyin tanlov",
+  "example_en": "I'm in a dilemma about which job to take.",
+  "example_uz": "Qaysi ishni tanlashni bilmay ikkilanib turibman.",
+  "level": "B2"
+ },
+ {
+  "word": "priority",
+  "transcription": "/praɪˈɒrəti/",
+  "translation_uz": "ustuvorlik, birinchi navbatdagi ish",
+  "example_en": "My family is my first priority.",
+  "example_uz": "Oilam men uchun birinchi o'rinda.",
+  "level": "B2"
+ },
+ {
+  "word": "framework",
+  "transcription": "/ˈfreɪmwɜːk/",
+  "translation_uz": "asos, doira",
+  "example_en": "The law provides a framework for business.",
+  "example_uz": "Qonun biznes uchun asos yaratadi.",
+  "level": "B2"
+ },
+ {
+  "word": "outcome",
+  "transcription": "/ˈaʊtkʌm/",
+  "translation_uz": "natija",
+  "example_en": "We are waiting for the outcome of the talks.",
+  "example_uz": "Biz muzokaralar natijasini kutyapmiz.",
+  "level": "B2"
+ },
+ {
+  "word": "approach",
+  "transcription": "/əˈprəʊtʃ/",
+  "translation_uz": "yondashuv",
+  "example_en": "We need a new approach to this problem.",
+  "example_uz": "Bu muammoga yangicha yondashuv kerak.",
+  "level": "B2"
+ },
+ {
+  "word": "strategy",
+  "transcription": "/ˈstrætədʒi/",
+  "translation_uz": "strategiya",
+  "example_en": "The company has a clear strategy.",
+  "example_uz": "Kompaniyaning aniq strategiyasi bor.",
+  "level": "B2"
+ },
+ {
+  "word": "initiative",
+  "transcription": "/ɪˈnɪʃətɪv/",
+  "translation_uz": "tashabbus",
+  "example_en": "She took the initiative and called first.",
+  "example_uz": "U tashabbus ko'rsatib, birinchi qo'ng'iroq qildi.",
+  "level": "B2"
+ },
+ {
+  "word": "incentive",
+  "transcription": "/ɪnˈsentɪv/",
+  "translation_uz": "rag'bat",
+  "example_en": "Bonuses are an incentive to work harder.",
+  "example_uz": "Mukofotlar ko'proq ishlashga rag'bat beradi.",
+  "level": "B2"
+ },
+ {
+  "word": "obstacle",
+  "transcription": "/ˈɒbstəkl/",
+  "translation_uz": "to'siq",
+  "example_en": "Fear is the biggest obstacle to success.",
+  "example_uz": "Qo'rquv — muvaffaqiyat yo'lidagi eng katta to'siq.",
+  "level": "B2"
+ },
+ {
+  "word": "burden",
+  "transcription": "/ˈbɜːdn/",
+  "translation_uz": "yuk, og'irlik",
+  "example_en": "I don't want to be a burden to my family.",
+  "example_uz": "Oilamga yuk bo'lishni istamayman.",
+  "level": "B2"
+ },
+ {
+  "word": "compromise",
+  "transcription": "/ˈkɒmprəmaɪz/",
+  "translation_uz": "murosa",
+  "example_en": "After a long discussion, they reached a compromise.",
+  "example_uz": "Uzoq muhokamadan keyin ular murosaga kelishdi.",
+  "level": "B2"
+ },
+ {
+  "word": "consensus",
+  "transcription": "/kənˈsensəs/",
+  "translation_uz": "kelishuv, yakdil fikr",
+  "example_en": "There is no consensus on this issue.",
+  "example_uz": "Bu masalada yakdil fikr yo'q.",
+  "level": "B2"
+ },
+ {
+  "word": "commitment",
+  "transcription": "/kəˈmɪtmənt/",
+  "translation_uz": "sadoqat, majburiyat",
+  "example_en": "Learning a language requires commitment.",
+  "example_uz": "Til o'rganish sabot talab qiladi.",
+  "level": "B2"
+ },
+ {
+  "word": "contribution",
+  "transcription": "/ˌkɒntrɪˈbjuːʃn/",
+  "translation_uz": "hissa",
+  "example_en": "He made a great contribution to science.",
+  "example_uz": "U ilm-fanga katta hissa qo'shgan.",
+  "level": "B2"
+ },
+ {
+  "word": "phenomenon",
+  "transcription": "/fəˈnɒmɪnən/",
+  "translation_uz": "hodisa",
+  "example_en": "Social media is a modern phenomenon.",
+  "example_uz": "Ijtimoiy tarmoqlar — zamonaviy hodisa.",
+  "level": "B2"
+ },
+ {
+  "word": "hypothesis",
+  "transcription": "/haɪˈpɒθəsɪs/",
+  "translation_uz": "gipoteza, faraz",
+  "example_en": "The experiment proved his hypothesis.",
+  "example_uz": "Tajriba uning farazini isbotladi.",
+  "level": "B2"
+ },
+ {
+  "word": "scope",
+  "transcription": "/skəʊp/",
+  "translation_uz": "ko'lam, doira",
+  "example_en": "This question is outside the scope of our study.",
+  "example_uz": "Bu savol tadqiqotimiz doirasidan tashqarida.",
+  "level": "B2"
+ },
+ {
+  "word": "insight",
+  "transcription": "/ˈɪnsaɪt/",
+  "translation_uz": "chuqur tushuncha",
+  "example_en": "The book gives an insight into Eastern culture.",
+  "example_uz": "Kitob Sharq madaniyatini chuqurroq tushunishga yordam beradi.",
+  "level": "B2"
+ },
+ {
+  "word": "integrity",
+  "transcription": "/ɪnˈteɡrəti/",
+  "translation_uz": "halollik, vijdonlilik",
+  "example_en": "He is a man of great integrity.",
+  "example_uz": "U juda vijdonli inson.",
+  "level": "B2"
+ },
+ {
+  "word": "legacy",
+  "transcription": "/ˈleɡəsi/",
+  "translation_uz": "meros",
+  "example_en": "Ulugh Beg left a great scientific legacy.",
+  "example_uz": "Ulug'bek katta ilmiy meros qoldirgan.",
+  "level": "B2"
+ },
+ {
+  "word": "prejudice",
+  "transcription": "/ˈpredʒudɪs/",
+  "translation_uz": "xurofot, noto'g'ri qarash",
+  "example_en": "We must fight against prejudice.",
+  "example_uz": "Biz noto'g'ri qarashlarga qarshi kurashishimiz kerak.",
+  "level": "B2"
+ },
+ {
+  "word": "discrimination",
+  "transcription": "/dɪˌskrɪmɪˈneɪʃn/",
+  "translation_uz": "kamsitish",
+  "example_en": "Discrimination at work is against the law.",
+  "example_uz": "Ishda kamsitish qonunga zid.",
+  "level": "B2"
+ },
+ {
+  "word": "inequality",
+  "transcription": "/ˌɪnɪˈkwɒləti/",
+  "translation_uz": "tengsizlik",
+  "example_en": "Income inequality is growing.",
+  "example_uz": "Daromadlardagi tengsizlik o'smoqda.",
+  "level": "B2"
+ },
+ {
+  "word": "welfare",
+  "transcription": "/ˈwelfeə/",
+  "translation_uz": "farovonlik",
+  "example_en": "The government cares about the welfare of children.",
+  "example_uz": "Hukumat bolalar farovonligi haqida qayg'uradi.",
+  "level": "B2"
+ },
+ {
+  "word": "revenue",
+  "transcription": "/ˈrevənjuː/",
+  "translation_uz": "daromad, tushum",
+  "example_en": "Tourism brings a lot of revenue.",
+  "example_uz": "Turizm katta daromad keltiradi.",
+  "level": "B2"
+ },
+ {
+  "word": "investment",
+  "transcription": "/ɪnˈvestmənt/",
+  "translation_uz": "investitsiya, sarmoya",
+  "example_en": "Education is the best investment.",
+  "example_uz": "Ta'lim — eng yaxshi sarmoya.",
+  "level": "B2"
+ },
+ {
+  "word": "inflation",
+  "transcription": "/ɪnˈfleɪʃn/",
+  "translation_uz": "inflyatsiya",
+  "example_en": "Inflation makes everything more expensive.",
+  "example_uz": "Inflyatsiya hamma narsani qimmatlashtiradi.",
+  "level": "B2"
+ },
+ {
+  "word": "recession",
+  "transcription": "/rɪˈseʃn/",
+  "translation_uz": "iqtisodiy tanazzul",
+  "example_en": "Many people lost their jobs during the recession.",
+  "example_uz": "Tanazzul paytida ko'p odamlar ishsiz qoldi.",
+  "level": "B2"
+ },
+ {
+  "word": "shortage",
+  "transcription": "/ˈʃɔːtɪdʒ/",
+  "translation_uz": "tanqislik, yetishmovchilik",
+  "example_en": "There is a shortage of doctors in villages.",
+  "example_uz": "Qishloqlarda shifokorlar yetishmaydi.",
+  "level": "B2"
+ },
+ {
+  "word": "negotiation",
+  "transcription": "/nɪˌɡəʊʃiˈeɪʃn/",
+  "translation_uz": "muzokara",
+  "example_en": "The negotiations lasted all night.",
+  "example_uz": "Muzokaralar tun bo'yi davom etdi.",
+  "level": "B2"
+ },
+ {
+  "word": "authority",
+  "transcription": "/ɔːˈθɒrəti/",
+  "translation_uz": "hokimiyat, vakolat",
+  "example_en": "Only the manager has the authority to decide.",
+  "example_uz": "Faqat rahbar qaror qabul qilish vakolatiga ega.",
+  "level": "B2"
+ },
+ {
+  "word": "legislation",
+  "transcription": "/ˌledʒɪsˈleɪʃn/",
+  "translation_uz": "qonunchilik",
+  "example_en": "New legislation protects consumers.",
+  "example_uz": "Yangi qonunchilik iste'molchilarni himoya qiladi.",
+  "level": "B2"
+ },
+ {
+  "word": "regulation",
+  "transcription": "/ˌreɡjuˈleɪʃn/",
+  "translation_uz": "qoida, tartibga solish",
+  "example_en": "Safety regulations must be followed.",
+  "example_uz": "Xavfsizlik qoidalariga rioya qilish shart.",
+  "level": "B2"
+ },
+ {
+  "word": "policy",
+  "transcription": "/ˈpɒləsi/",
+  "translation_uz": "siyosat, tartib",
+  "example_en": "The company has a strict no-smoking policy.",
+  "example_uz": "Kompaniyada chekish qat'iyan taqiqlangan.",
+  "level": "B2"
+ },
+ {
+  "word": "infrastructure",
+  "transcription": "/ˈɪnfrəstrʌktʃə/",
+  "translation_uz": "infratuzilma",
+  "example_en": "The city needs better infrastructure.",
+  "example_uz": "Shaharga yaxshiroq infratuzilma kerak.",
+  "level": "B2"
+ },
+ {
+  "word": "innovation",
+  "transcription": "/ˌɪnəˈveɪʃn/",
+  "translation_uz": "innovatsiya, yangilik",
+  "example_en": "Innovation drives economic growth.",
+  "example_uz": "Innovatsiya iqtisodiy o'sishni harakatlantiradi.",
+  "level": "B2"
+ },
+ {
+  "word": "prosperity",
+  "transcription": "/prɒˈsperəti/",
+  "translation_uz": "farovonlik, gullab-yashnash",
+  "example_en": "Peace brings prosperity.",
+  "example_uz": "Tinchlik farovonlik keltiradi.",
+  "level": "B2"
+ },
+ {
+  "word": "sustainability",
+  "transcription": "/səˌsteɪnəˈbɪləti/",
+  "translation_uz": "barqarorlik",
+  "example_en": "Sustainability is important for future generations.",
+  "example_uz": "Barqarorlik kelajak avlodlar uchun muhim.",
+  "level": "B2"
+ },
+ {
+  "word": "awareness",
+  "transcription": "/əˈweənəs/",
+  "translation_uz": "xabardorlik, ong",
+  "example_en": "We need to raise awareness about this disease.",
+  "example_uz": "Bu kasallik haqida xabardorlikni oshirishimiz kerak.",
+  "level": "B2"
+ },
+ {
+  "word": "tendency",
+  "transcription": "/ˈtendənsi/",
+  "translation_uz": "moyillik, tendensiya",
+  "example_en": "He has a tendency to exaggerate.",
+  "example_uz": "Unda mubolag'a qilishga moyillik bor.",
+  "level": "B2"
+ },
+ {
+  "word": "trait",
+  "transcription": "/treɪt/",
+  "translation_uz": "xususiyat, fazilat",
+  "example_en": "Patience is her best trait.",
+  "example_uz": "Sabr — uning eng yaxshi fazilati.",
+  "level": "B2"
+ },
+ {
+  "word": "motive",
+  "transcription": "/ˈməʊtɪv/",
+  "translation_uz": "sabab, niyat",
+  "example_en": "The police don't know the motive for the crime.",
+  "example_uz": "Politsiya jinoyat sababini bilmaydi.",
+  "level": "B2"
+ },
+ {
+  "word": "threat",
+  "transcription": "/θret/",
+  "translation_uz": "tahdid, xavf",
+  "example_en": "Climate change is a threat to all of us.",
+  "example_uz": "Iqlim o'zgarishi barchamizga tahdid soladi.",
+  "level": "B2"
+ },
+ {
+  "word": "crisis",
+  "transcription": "/ˈkraɪsɪs/",
+  "translation_uz": "inqiroz",
+  "example_en": "The country is facing an economic crisis.",
+  "example_uz": "Mamlakat iqtisodiy inqirozga duch kelmoqda.",
+  "level": "B2"
+ },
+ {
+  "word": "conflict",
+  "transcription": "/ˈkɒnflɪkt/",
+  "translation_uz": "ziddiyat, nizo",
+  "example_en": "They tried to avoid conflict.",
+  "example_uz": "Ular nizodan qochishga harakat qilishdi.",
+  "level": "B2"
+ },
+ {
+  "word": "acknowledge",
+  "transcription": "/əkˈnɒlɪdʒ/",
+  "translation_uz": "tan olmoq, e'tirof etmoq",
+  "example_en": "He acknowledged that he had made a mistake.",
+  "example_uz": "U xato qilganini tan oldi.",
+  "level": "B2"
+ },
+ {
+  "word": "anticipate",
+  "transcription": "/ænˈtɪsɪpeɪt/",
+  "translation_uz": "oldindan ko'rmoq, kutmoq",
+  "example_en": "We didn't anticipate so many problems.",
+  "example_uz": "Bunchalik ko'p muammolarni kutmagan edik.",
+  "level": "B2"
+ },
+ {
+  "word": "assess",
+  "transcription": "/əˈses/",
+  "translation_uz": "baholamoq",
+  "example_en": "Teachers assess students' progress.",
+  "example_uz": "O'qituvchilar o'quvchilar yutug'ini baholaydi.",
+  "level": "B2"
+ },
+ {
+  "word": "attribute",
+  "transcription": "/əˈtrɪbjuːt/",
+  "translation_uz": "bog'lamoq, -ga yo'ymoq",
+  "example_en": "He attributes his success to hard work.",
+  "example_uz": "U muvaffaqiyatini mehnatga bog'laydi.",
+  "level": "B2"
+ },
+ {
+  "word": "collapse",
+  "transcription": "/kəˈlæps/",
+  "translation_uz": "qulamoq, barbod bo'lmoq",
+  "example_en": "The old bridge collapsed.",
+  "example_uz": "Eski ko'prik qulab tushdi.",
+  "level": "B2"
+ },
+ {
+  "word": "comprise",
+  "transcription": "/kəmˈpraɪz/",
+  "translation_uz": "tashkil topmoq, iborat bo'lmoq",
+  "example_en": "The team comprises five engineers.",
+  "example_uz": "Jamoa beshta muhandisdan iborat.",
+  "level": "B2"
+ },
+ {
+  "word": "contradict",
+  "transcription": "/ˌkɒntrəˈdɪkt/",
+  "translation_uz": "qarshi gapirmoq, zid kelmoq",
+  "example_en": "His actions contradict his words.",
+  "example_uz": "Uning qilmishi gapiga zid.",
+  "level": "B2"
+ },
+ {
+  "word": "deteriorate",
+  "transcription": "/dɪˈtɪəriəreɪt/",
+  "translation_uz": "yomonlashmoq",
+  "example_en": "His health began to deteriorate.",
+  "example_uz": "Uning sog'lig'i yomonlasha boshladi.",
+  "level": "B2"
+ },
+ {
+  "word": "diminish",
+  "transcription": "/dɪˈmɪnɪʃ/",
+  "translation_uz": "kamaymoq, susaymoq",
+  "example_en": "The pain will diminish over time.",
+  "example_uz": "Vaqt o'tishi bilan og'riq susayadi.",
+  "level": "B2"
+ },
+ {
+  "word": "emphasize",
+  "transcription": "/ˈemfəsaɪz/",
+  "translation_uz": "ta'kidlamoq",
+  "example_en": "The teacher emphasized the importance of reading.",
+  "example_uz": "O'qituvchi kitob o'qish muhimligini ta'kidladi.",
+  "level": "B2"
+ },
+ {
+  "word": "enhance",
+  "transcription": "/ɪnˈhɑːns/",
+  "translation_uz": "kuchaytirmoq, yaxshilamoq",
+  "example_en": "Good lighting enhances the room.",
+  "example_uz": "Yaxshi yorug'lik xonani chiroyli ko'rsatadi.",
+  "level": "B2"
+ },
+ {
+  "word": "exaggerate",
+  "transcription": "/ɪɡˈzædʒəreɪt/",
+  "translation_uz": "bo'rttirmoq, mubolag'a qilmoq",
+  "example_en": "Don't exaggerate, it wasn't that bad.",
+  "example_uz": "Bo'rttirmang, unchalik yomon emas edi.",
+  "level": "B2"
+ },
+ {
+  "word": "facilitate",
+  "transcription": "/fəˈsɪlɪteɪt/",
+  "translation_uz": "osonlashtirmoq",
+  "example_en": "New technology facilitates communication.",
+  "example_uz": "Yangi texnologiya muloqotni osonlashtiradi.",
+  "level": "B2"
+ },
+ {
+  "word": "implement",
+  "transcription": "/ˈɪmplɪment/",
+  "translation_uz": "amalga oshirmoq, joriy etmoq",
+  "example_en": "The school implemented a new system.",
+  "example_uz": "Maktab yangi tizimni joriy etdi.",
+  "level": "B2"
+ },
+ {
+  "word": "imply",
+  "transcription": "/ɪmˈplaɪ/",
+  "translation_uz": "nazarda tutmoq, ishora qilmoq",
+  "example_en": "What are you implying?",
+  "example_uz": "Nimaga ishora qilyapsiz?",
+  "level": "B2"
+ },
+ {
+  "word": "interpret",
+  "transcription": "/ɪnˈtɜːprɪt/",
+  "translation_uz": "izohlamoq, talqin qilmoq",
+  "example_en": "How do you interpret this poem?",
+  "example_uz": "Bu she'rni qanday talqin qilasiz?",
+  "level": "B2"
+ },
+ {
+  "word": "justify",
+  "transcription": "/ˈdʒʌstɪfaɪ/",
+  "translation_uz": "oqlamoq, asoslamoq",
+  "example_en": "Nothing can justify violence.",
+  "example_uz": "Hech narsa zo'ravonlikni oqlay olmaydi.",
+  "level": "B2"
+ },
+ {
+  "word": "maintain",
+  "transcription": "/meɪnˈteɪn/",
+  "translation_uz": "saqlab turmoq, ta'mirlamoq",
+  "example_en": "It's expensive to maintain an old car.",
+  "example_uz": "Eski mashinani saqlab turish qimmatga tushadi.",
+  "level": "B2"
+ },
+ {
+  "word": "minimize",
+  "transcription": "/ˈmɪnɪmaɪz/",
+  "translation_uz": "kamaytirmoq (eng kam darajaga)",
+  "example_en": "We should minimize the risks.",
+  "example_uz": "Xatarlarni kamaytirishimiz kerak.",
+  "level": "B2"
+ },
+ {
+  "word": "neglect",
+  "transcription": "/nɪˈɡlekt/",
+  "translation_uz": "e'tiborsiz qoldirmoq",
+  "example_en": "Don't neglect your health.",
+  "example_uz": "Sog'lig'ingizni e'tiborsiz qoldirmang.",
+  "level": "B2"
+ },
+ {
+  "word": "obtain",
+  "transcription": "/əbˈteɪn/",
+  "translation_uz": "qo'lga kiritmoq, olmoq",
+  "example_en": "You need to obtain a visa first.",
+  "example_uz": "Avval viza olishingiz kerak.",
+  "level": "B2"
+ },
+ {
+  "word": "overcome",
+  "transcription": "/ˌəʊvəˈkʌm/",
+  "translation_uz": "yengmoq, bartaraf etmoq",
+  "example_en": "She overcame her fear of flying.",
+  "example_uz": "U samolyotda uchish qo'rquvini yengdi.",
+  "level": "B2"
+ },
+ {
+  "word": "perceive",
+  "transcription": "/pəˈsiːv/",
+  "translation_uz": "idrok etmoq, qabul qilmoq",
+  "example_en": "People perceive colours differently.",
+  "example_uz": "Odamlar ranglarni turlicha idrok etadi.",
+  "level": "B2"
+ },
+ {
+  "word": "pursue",
+  "transcription": "/pəˈsjuː/",
+  "translation_uz": "intilmoq, davom ettirmoq",
+  "example_en": "He decided to pursue a career in medicine.",
+  "example_uz": "U tibbiyot sohasida ishlashga qaror qildi.",
+  "level": "B2"
+ },
+ {
+  "word": "reinforce",
+  "transcription": "/ˌriːɪnˈfɔːs/",
+  "translation_uz": "mustahkamlamoq",
+  "example_en": "Repetition reinforces memory.",
+  "example_uz": "Takrorlash xotirani mustahkamlaydi.",
+  "level": "B2"
+ },
+ {
+  "word": "resolve",
+  "transcription": "/rɪˈzɒlv/",
+  "translation_uz": "hal qilmoq",
+  "example_en": "We resolved the problem quickly.",
+  "example_uz": "Muammoni tezda hal qildik.",
+  "level": "B2"
+ },
+ {
+  "word": "restrict",
+  "transcription": "/rɪˈstrɪkt/",
+  "translation_uz": "cheklamoq",
+  "example_en": "The new rules restrict the use of phones in class.",
+  "example_uz": "Yangi qoidalar darsda telefondan foydalanishni cheklaydi.",
+  "level": "B2"
+ },
+ {
+  "word": "retain",
+  "transcription": "/rɪˈteɪn/",
+  "translation_uz": "saqlab qolmoq",
+  "example_en": "The town has retained its old charm.",
+  "example_uz": "Shaharcha o'zining eski jozibasini saqlab qolgan.",
+  "level": "B2"
+ },
+ {
+  "word": "reveal",
+  "transcription": "/rɪˈviːl/",
+  "translation_uz": "oshkor qilmoq",
+  "example_en": "He refused to reveal his secret.",
+  "example_uz": "U sirini oshkor qilishdan bosh tortdi.",
+  "level": "B2"
+ },
+ {
+  "word": "sustain",
+  "transcription": "/səˈsteɪn/",
+  "translation_uz": "qo'llab turmoq, saqlab turmoq",
+  "example_en": "It's hard to sustain motivation.",
+  "example_uz": "Motivatsiyani saqlab turish qiyin.",
+  "level": "B2"
+ },
+ {
+  "word": "undergo",
+  "transcription": "/ˌʌndəˈɡəʊ/",
+  "translation_uz": "boshdan kechirmoq, o'tmoq",
+  "example_en": "He will undergo surgery next week.",
+  "example_uz": "U keyingi hafta jarrohlik amaliyotini o'taydi.",
+  "level": "B2"
+ },
+ {
+  "word": "undermine",
+  "transcription": "/ˌʌndəˈmaɪn/",
+  "translation_uz": "putur yetkazmoq",
+  "example_en": "Lies undermine trust.",
+  "example_uz": "Yolg'on ishonchga putur yetkazadi.",
+  "level": "B2"
+ },
+ {
+  "word": "witness",
+  "transcription": "/ˈwɪtnəs/",
+  "translation_uz": "guvoh bo'lmoq; guvoh",
+  "example_en": "She witnessed the accident.",
+  "example_uz": "U avariyaga guvoh bo'ldi.",
+  "level": "B2"
+ },
+ {
+  "word": "accomplish",
+  "transcription": "/əˈkʌmplɪʃ/",
+  "translation_uz": "bajarmoq, uddalamoq",
+  "example_en": "We accomplished a lot this year.",
+  "example_uz": "Bu yil ko'p ishlarni uddaladik.",
+  "level": "B2"
+ },
+ {
+  "word": "advocate",
+  "transcription": "/ˈædvəkeɪt/",
+  "translation_uz": "yoqlamoq, tarafdori bo'lmoq",
+  "example_en": "She advocates equal rights for women.",
+  "example_uz": "U ayollar uchun teng huquqlarni yoqlaydi.",
+  "level": "B2"
+ },
+ {
+  "word": "alter",
+  "transcription": "/ˈɔːltə/",
+  "translation_uz": "o'zgartirmoq",
+  "example_en": "We had to alter our plans.",
+  "example_uz": "Rejalarimizni o'zgartirishga majbur bo'ldik.",
+  "level": "B2"
+ },
+ {
+  "word": "cease",
+  "transcription": "/siːs/",
+  "translation_uz": "to'xtamoq, to'xtatmoq",
+  "example_en": "The factory ceased production.",
+  "example_uz": "Zavod ishlab chiqarishni to'xtatdi.",
+  "level": "B2"
+ },
+ {
+  "word": "cope",
+  "transcription": "/kəʊp/",
+  "translation_uz": "uddalamoq, bardosh bermoq",
+  "example_en": "How do you cope with stress?",
+  "example_uz": "Stressni qanday yengasiz?",
+  "level": "B2"
+ },
+ {
+  "word": "demonstrate",
+  "transcription": "/ˈdemənstreɪt/",
+  "translation_uz": "namoyish qilmoq, ko'rsatmoq",
+  "example_en": "Let me demonstrate how it works.",
+  "example_uz": "Qanday ishlashini ko'rsatib beray.",
+  "level": "B2"
+ },
+ {
+  "word": "derive",
+  "transcription": "/dɪˈraɪv/",
+  "translation_uz": "kelib chiqmoq, olmoq",
+  "example_en": "Many English words derive from Latin.",
+  "example_uz": "Ko'plab inglizcha so'zlar lotinchadan kelib chiqqan.",
+  "level": "B2"
+ },
+ {
+  "word": "distinguish",
+  "transcription": "/dɪˈstɪŋɡwɪʃ/",
+  "translation_uz": "farqlamoq",
+  "example_en": "Can you distinguish between these two colours?",
+  "example_uz": "Bu ikki rangni farqlay olasizmi?",
+  "level": "B2"
+ },
+ {
+  "word": "endure",
+  "transcription": "/ɪnˈdjʊə/",
+  "translation_uz": "chidamoq, bardosh bermoq",
+  "example_en": "They endured many hardships.",
+  "example_uz": "Ular ko'p qiyinchiliklarga bardosh berishdi.",
+  "level": "B2"
+ },
+ {
+  "word": "evaluate",
+  "transcription": "/ɪˈvæljueɪt/",
+  "translation_uz": "baholamoq",
+  "example_en": "We need to evaluate the results.",
+  "example_uz": "Natijalarni baholashimiz kerak.",
+  "level": "B2"
+ },
+ {
+  "word": "exceed",
+  "transcription": "/ɪkˈsiːd/",
+  "translation_uz": "oshib ketmoq",
+  "example_en": "Don't exceed the speed limit.",
+  "example_uz": "Tezlik chegarasidan oshmang.",
+  "level": "B2"
+ },
+ {
+  "word": "exploit",
+  "transcription": "/ɪkˈsplɔɪt/",
+  "translation_uz": "ekspluatatsiya qilmoq, foydalanmoq",
+  "example_en": "The company exploited its workers.",
+  "example_uz": "Kompaniya ishchilaridan nohaq foydalangan.",
+  "level": "B2"
+ },
+ {
+  "word": "foster",
+  "transcription": "/ˈfɒstə/",
+  "translation_uz": "rivojlantirmoq, qo'llab-quvvatlamoq",
+  "example_en": "Teachers should foster creativity.",
+  "example_uz": "O'qituvchilar ijodkorlikni rivojlantirishi kerak.",
+  "level": "B2"
+ },
+ {
+  "word": "highlight",
+  "transcription": "/ˈhaɪlaɪt/",
+  "translation_uz": "alohida ta'kidlamoq",
+  "example_en": "The report highlights several problems.",
+  "example_uz": "Hisobotda bir nechta muammolar alohida ko'rsatilgan.",
+  "level": "B2"
+ },
+ {
+  "word": "illustrate",
+  "transcription": "/ˈɪləstreɪt/",
+  "translation_uz": "misol bilan tushuntirmoq",
+  "example_en": "Let me illustrate this with an example.",
+  "example_uz": "Buni misol bilan tushuntirib beray.",
+  "level": "B2"
+ },
+ {
+  "word": "investigate",
+  "transcription": "/ɪnˈvestɪɡeɪt/",
+  "translation_uz": "tergov qilmoq, tekshirmoq",
+  "example_en": "The police are investigating the case.",
+  "example_uz": "Politsiya ishni tergov qilyapti.",
+  "level": "B2"
+ },
+ {
+  "word": "negotiate",
+  "transcription": "/nɪˈɡəʊʃieɪt/",
+  "translation_uz": "muzokara olib bormoq",
+  "example_en": "We negotiated a better price.",
+  "example_uz": "Biz yaxshiroq narx bo'yicha kelishdik.",
+  "level": "B2"
+ },
+ {
+  "word": "predict",
+  "transcription": "/prɪˈdɪkt/",
+  "translation_uz": "bashorat qilmoq",
+  "example_en": "Nobody can predict the future.",
+  "example_uz": "Kelajakni hech kim bashorat qila olmaydi.",
+  "level": "B2"
+ },
+ {
+  "word": "emerge",
+  "transcription": "/ɪˈmɜːdʒ/",
+  "translation_uz": "paydo bo'lmoq, ma'lum bo'lmoq",
+  "example_en": "New problems emerged during the project.",
+  "example_uz": "Loyiha davomida yangi muammolar paydo bo'ldi.",
+  "level": "B2"
+ },
+ {
+  "word": "abandon",
+  "transcription": "/əˈbændən/",
+  "translation_uz": "tashlab ketmoq, voz kechmoq",
+  "example_en": "They had to abandon the car in the snow.",
+  "example_uz": "Ular mashinani qorda tashlab ketishga majbur bo'lishdi.",
+  "level": "B2"
+ },
+ {
+  "word": "adapt",
+  "transcription": "/əˈdæpt/",
+  "translation_uz": "moslashmoq",
+  "example_en": "Children adapt quickly to new places.",
+  "example_uz": "Bolalar yangi joyga tez moslashadi.",
+  "level": "B2"
+ },
+ {
+  "word": "allocate",
+  "transcription": "/ˈæləkeɪt/",
+  "translation_uz": "ajratmoq (mablag', vaqt)",
+  "example_en": "The government allocated money for new schools.",
+  "example_uz": "Hukumat yangi maktablar uchun mablag' ajratdi.",
+  "level": "B2"
+ },
+ {
+  "word": "compensate",
+  "transcription": "/ˈkɒmpenseɪt/",
+  "translation_uz": "qoplamoq, tovon to'lamoq",
+  "example_en": "The company compensated us for the delay.",
+  "example_uz": "Kompaniya kechikish uchun bizga tovon to'ladi.",
+  "level": "B2"
+ },
+ {
+  "word": "convey",
+  "transcription": "/kənˈveɪ/",
+  "translation_uz": "yetkazmoq, ifodalamoq",
+  "example_en": "It's hard to convey emotions in a text message.",
+  "example_uz": "Matnli xabarda his-tuyg'ularni ifodalash qiyin.",
+  "level": "B2"
+ },
+ {
+  "word": "criticize",
+  "transcription": "/ˈkrɪtɪsaɪz/",
+  "translation_uz": "tanqid qilmoq",
+  "example_en": "He was criticized for his decision.",
+  "example_uz": "U qarori uchun tanqid qilindi.",
+  "level": "B2"
+ },
+ {
+  "word": "dedicate",
+  "transcription": "/ˈdedɪkeɪt/",
+  "translation_uz": "bag'ishlamoq",
+  "example_en": "She dedicated her life to teaching.",
+  "example_uz": "U hayotini o'qituvchilikka bag'ishladi.",
+  "level": "B2"
+ },
+ {
+  "word": "disrupt",
+  "transcription": "/dɪsˈrʌpt/",
+  "translation_uz": "izdan chiqarmoq, buzmoq",
+  "example_en": "The storm disrupted flights.",
+  "example_uz": "Bo'ron reyslarni izdan chiqardi.",
+  "level": "B2"
+ },
+ {
+  "word": "ambiguous",
+  "transcription": "/æmˈbɪɡjuəs/",
+  "translation_uz": "noaniq, ikki ma'noli",
+  "example_en": "His answer was ambiguous.",
+  "example_uz": "Uning javobi noaniq edi.",
+  "level": "B2"
+ },
+ {
+  "word": "inevitable",
+  "transcription": "/ɪnˈevɪtəbl/",
+  "translation_uz": "muqarrar",
+  "example_en": "Change is inevitable.",
+  "example_uz": "O'zgarish muqarrar.",
+  "level": "B2"
+ },
+ {
+  "word": "substantial",
+  "transcription": "/səbˈstænʃl/",
+  "translation_uz": "salmoqli, katta",
+  "example_en": "They received a substantial amount of money.",
+  "example_uz": "Ular salmoqli miqdorda pul olishdi.",
+  "level": "B2"
+ },
+ {
+  "word": "significant",
+  "transcription": "/sɪɡˈnɪfɪkənt/",
+  "translation_uz": "muhim, sezilarli",
+  "example_en": "There has been a significant improvement.",
+  "example_uz": "Sezilarli yaxshilanish bo'ldi.",
+  "level": "B2"
+ },
+ {
+  "word": "considerable",
+  "transcription": "/kənˈsɪdərəbl/",
+  "translation_uz": "ancha, katta",
+  "example_en": "It took a considerable amount of time.",
+  "example_uz": "Bu ancha vaqt oldi.",
+  "level": "B2"
+ },
+ {
+  "word": "adequate",
+  "transcription": "/ˈædɪkwət/",
+  "translation_uz": "yetarli, munosib",
+  "example_en": "The pay is not adequate for this work.",
+  "example_uz": "Bu ish uchun maosh yetarli emas.",
+  "level": "B2"
+ },
+ {
+  "word": "appropriate",
+  "transcription": "/əˈprəʊpriət/",
+  "translation_uz": "mos, o'rinli",
+  "example_en": "Jeans are not appropriate for the meeting.",
+  "example_uz": "Jinsi shim bu uchrashuvga mos emas.",
+  "level": "B2"
+ },
+ {
+  "word": "relevant",
+  "transcription": "/ˈreləvənt/",
+  "translation_uz": "tegishli, dolzarb",
+  "example_en": "Your experience is relevant to this job.",
+  "example_uz": "Tajribangiz bu ishga mos keladi.",
+  "level": "B2"
+ },
+ {
+  "word": "sufficient",
+  "transcription": "/səˈfɪʃnt/",
+  "translation_uz": "yetarli",
+  "example_en": "We have sufficient food for a week.",
+  "example_uz": "Bir haftaga yetarli ovqatimiz bor.",
+  "level": "B2"
+ },
+ {
+  "word": "comprehensive",
+  "transcription": "/ˌkɒmprɪˈhensɪv/",
+  "translation_uz": "har tomonlama, to'liq",
+  "example_en": "The book gives a comprehensive overview.",
+  "example_uz": "Kitob har tomonlama sharh beradi.",
+  "level": "B2"
+ },
+ {
+  "word": "consistent",
+  "transcription": "/kənˈsɪstənt/",
+  "translation_uz": "izchil, barqaror",
+  "example_en": "You need to be consistent in your studies.",
+  "example_uz": "O'qishda izchil bo'lishingiz kerak.",
+  "level": "B2"
+ },
+ {
+  "word": "crucial",
+  "transcription": "/ˈkruːʃl/",
+  "translation_uz": "hal qiluvchi, o'ta muhim",
+  "example_en": "The next few days are crucial.",
+  "example_uz": "Keyingi bir necha kun hal qiluvchi.",
+  "level": "B2"
+ },
+ {
+  "word": "essential",
+  "transcription": "/ɪˈsenʃl/",
+  "translation_uz": "zarur, asosiy",
+  "example_en": "Water is essential for life.",
+  "example_uz": "Suv hayot uchun zarur.",
+  "level": "B2"
+ },
+ {
+  "word": "explicit",
+  "transcription": "/ɪkˈsplɪsɪt/",
+  "translation_uz": "aniq, ochiq",
+  "example_en": "The instructions were explicit.",
+  "example_uz": "Ko'rsatmalar aniq edi.",
+  "level": "B2"
+ },
+ {
+  "word": "implicit",
+  "transcription": "/ɪmˈplɪsɪt/",
+  "translation_uz": "yashirin, bilvosita",
+  "example_en": "There was an implicit threat in his words.",
+  "example_uz": "Uning so'zlarida yashirin tahdid bor edi.",
+  "level": "B2"
+ },
+ {
+  "word": "feasible",
+  "transcription": "/ˈfiːzəbl/",
+  "translation_uz": "amalga oshirsa bo'ladigan",
+  "example_en": "Is this plan feasible?",
+  "example_uz": "Bu rejani amalga oshirsa bo'ladimi?",
+  "level": "B2"
+ },
+ {
+  "word": "genuine",
+  "transcription": "/ˈdʒenjuɪn/",
+  "translation_uz": "haqiqiy, samimiy",
+  "example_en": "She showed genuine interest.",
+  "example_uz": "U samimiy qiziqish bildirdi.",
+  "level": "B2"
+ },
+ {
+  "word": "hostile",
+  "transcription": "/ˈhɒstaɪl/",
+  "translation_uz": "dushmanona",
+  "example_en": "The crowd was hostile.",
+  "example_uz": "Olomon dushmanona kayfiyatda edi.",
+  "level": "B2"
+ },
+ {
+  "word": "inherent",
+  "transcription": "/ɪnˈhɪərənt/",
+  "translation_uz": "xos, ajralmas",
+  "example_en": "Risk is inherent in business.",
+  "example_uz": "Tavakkal biznesning ajralmas qismi.",
+  "level": "B2"
+ },
+ {
+  "word": "keen",
+  "transcription": "/kiːn/",
+  "translation_uz": "ishtiyoqli, qiziquvchan",
+  "example_en": "He is keen on football.",
+  "example_uz": "U futbolga juda qiziqadi.",
+  "level": "B2"
+ },
+ {
+  "word": "profound",
+  "transcription": "/prəˈfaʊnd/",
+  "translation_uz": "chuqur",
+  "example_en": "The book had a profound effect on me.",
+  "example_uz": "Kitob menga chuqur ta'sir qildi.",
+  "level": "B2"
+ },
+ {
+  "word": "rigid",
+  "transcription": "/ˈrɪdʒɪd/",
+  "translation_uz": "qattiq, o'zgarmas",
+  "example_en": "The rules are too rigid.",
+  "example_uz": "Qoidalar haddan tashqari qattiq.",
+  "level": "B2"
+ },
+ {
+  "word": "subtle",
+  "transcription": "/ˈsʌtl/",
+  "translation_uz": "nozik, sezilar-sezilmas",
+  "example_en": "There is a subtle difference between the two words.",
+  "example_uz": "Ikki so'z orasida nozik farq bor.",
+  "level": "B2"
+ },
+ {
+  "word": "vulnerable",
+  "transcription": "/ˈvʌlnərəbl/",
+  "translation_uz": "zaif, himoyasiz",
+  "example_en": "Old people are vulnerable to the flu.",
+  "example_uz": "Keksalar grippga moyil bo'ladi.",
+  "level": "B2"
+ },
+ {
+  "word": "viable",
+  "transcription": "/ˈvaɪəbl/",
+  "translation_uz": "hayotiy, yashashga qodir",
+  "example_en": "Is this business idea viable?",
+  "example_uz": "Bu biznes g'oyasi hayotiymi?",
+  "level": "B2"
+ },
+ {
+  "word": "versatile",
+  "transcription": "/ˈvɜːsətaɪl/",
+  "translation_uz": "ko'p qirrali",
+  "example_en": "She is a versatile actress.",
+  "example_uz": "U ko'p qirrali aktrisa.",
+  "level": "B2"
+ },
+ {
+  "word": "thorough",
+  "transcription": "/ˈθʌrə/",
+  "translation_uz": "sinchkov, puxta",
+  "example_en": "The doctor did a thorough examination.",
+  "example_uz": "Shifokor puxta tekshiruv o'tkazdi.",
+  "level": "B2"
+ },
+ {
+  "word": "tremendous",
+  "transcription": "/trəˈmendəs/",
+  "translation_uz": "ulkan, juda katta",
+  "example_en": "The concert was a tremendous success.",
+  "example_uz": "Konsert ulkan muvaffaqiyat qozondi.",
+  "level": "B2"
+ },
+ {
+  "word": "controversial",
+  "transcription": "/ˌkɒntrəˈvɜːʃl/",
+  "translation_uz": "bahsli",
+  "example_en": "It's a controversial topic.",
+  "example_uz": "Bu bahsli mavzu.",
+  "level": "B2"
+ },
+ {
+  "word": "sophisticated",
+  "transcription": "/səˈfɪstɪkeɪtɪd/",
+  "translation_uz": "murakkab, nozik didli",
+  "example_en": "This is a very sophisticated system.",
+  "example_uz": "Bu juda murakkab tizim.",
+  "level": "B2"
+ },
+ {
+  "word": "efficient",
+  "transcription": "/ɪˈfɪʃnt/",
+  "translation_uz": "samarali",
+  "example_en": "We need a more efficient way to work.",
+  "example_uz": "Bizga samaraliroq ish usuli kerak.",
+  "level": "B2"
+ },
+ {
+  "word": "sustainable",
+  "transcription": "/səˈsteɪnəbl/",
+  "translation_uz": "barqaror",
+  "example_en": "We need sustainable energy sources.",
+  "example_uz": "Bizga barqaror energiya manbalari kerak.",
+  "level": "B2"
+ },
+ {
+  "word": "mandatory",
+  "transcription": "/ˈmændətəri/",
+  "translation_uz": "majburiy",
+  "example_en": "Wearing a seat belt is mandatory.",
+  "example_uz": "Xavfsizlik kamarini taqish majburiy.",
+  "level": "B2"
+ },
+ {
+  "word": "prominent",
+  "transcription": "/ˈprɒmɪnənt/",
+  "translation_uz": "taniqli, ko'zga ko'ringan",
+  "example_en": "He is a prominent scientist.",
+  "example_uz": "U taniqli olim.",
+  "level": "B2"
+ },
+ {
+  "word": "plausible",
+  "transcription": "/ˈplɔːzəbl/",
+  "translation_uz": "ishonarli",
+  "example_en": "His explanation sounds plausible.",
+  "example_uz": "Uning izohi ishonarli eshitiladi.",
+  "level": "B2"
+ },
+ {
+  "word": "arbitrary",
+  "transcription": "/ˈɑːbɪtrəri/",
+  "translation_uz": "o'zboshimcha, tasodifiy",
+  "example_en": "The decision seemed arbitrary.",
+  "example_uz": "Qaror o'zboshimchalik bilan qilingandek tuyuldi.",
+  "level": "B2"
+ },
+ {
+  "word": "deliberate",
+  "transcription": "/dɪˈlɪbərət/",
+  "translation_uz": "ataylab qilingan",
+  "example_en": "It was a deliberate mistake.",
+  "example_uz": "Bu ataylab qilingan xato edi.",
+  "level": "B2"
+ },
+ {
+  "word": "diverse",
+  "transcription": "/daɪˈvɜːs/",
+  "translation_uz": "turli-tuman, xilma-xil",
+  "example_en": "Uzbekistan has a diverse culture.",
+  "example_uz": "O'zbekistonning madaniyati xilma-xil.",
+  "level": "B2"
+ },
+ {
+  "word": "ethical",
+  "transcription": "/ˈeθɪkl/",
+  "translation_uz": "axloqiy",
+  "example_en": "Is it ethical to test products on animals?",
+  "example_uz": "Mahsulotlarni hayvonlarda sinash axloqqa to'g'ri keladimi?",
+  "level": "B2"
+ },
+ {
+  "word": "flexible",
+  "transcription": "/ˈfleksəbl/",
+  "translation_uz": "moslashuvchan",
+  "example_en": "I have flexible working hours.",
+  "example_uz": "Ish vaqtim moslashuvchan.",
+  "level": "B2"
+ },
+ {
+  "word": "reluctant",
+  "transcription": "/rɪˈlʌktənt/",
+  "translation_uz": "istamay, ikkilangan",
+  "example_en": "He was reluctant to talk about it.",
+  "example_uz": "U bu haqda gapirishni istamadi.",
+  "level": "B2"
+ },
+ {
+  "word": "skeptical",
+  "transcription": "/ˈskeptɪkl/",
+  "translation_uz": "shubhali, ishonqiramaydigan",
+  "example_en": "I'm skeptical about his promises.",
+  "example_uz": "Uning va'dalariga shubha bilan qarayman.",
+  "level": "B2"
+ },
+ {
+  "word": "temporary",
+  "transcription": "/ˈtemprəri/",
+  "translation_uz": "vaqtinchalik",
+  "example_en": "This is only a temporary solution.",
+  "example_uz": "Bu faqat vaqtinchalik yechim.",
+  "level": "B2"
+ },
+ {
+  "word": "trivial",
+  "transcription": "/ˈtrɪviəl/",
+  "translation_uz": "arzimas, mayda",
+  "example_en": "Don't argue about trivial things.",
+  "example_uz": "Arzimas narsalar ustida bahslashmang.",
+  "level": "B2"
+ },
+ {
+  "word": "vague",
+  "transcription": "/veɪɡ/",
+  "translation_uz": "noaniq, mavhum",
+  "example_en": "He gave a vague answer.",
+  "example_uz": "U mavhum javob berdi.",
+  "level": "B2"
+ },
+ {
+  "word": "widespread",
+  "transcription": "/ˈwaɪdspred/",
+  "translation_uz": "keng tarqalgan",
+  "example_en": "The use of smartphones is widespread.",
+  "example_uz": "Smartfonlardan foydalanish keng tarqalgan.",
+  "level": "B2"
+ },
+ {
+  "word": "nevertheless",
+  "transcription": "/ˌnevəðəˈles/",
+  "translation_uz": "shunga qaramay",
+  "example_en": "It was raining. Nevertheless, we went out.",
+  "example_uz": "Yomg'ir yog'ayotgan edi. Shunga qaramay, tashqariga chiqdik.",
+  "level": "B2"
+ },
+ {
+  "word": "furthermore",
+  "transcription": "/ˌfɜːðəˈmɔː/",
+  "translation_uz": "bundan tashqari",
+  "example_en": "The hotel is cheap; furthermore, it's near the centre.",
+  "example_uz": "Mehmonxona arzon, bundan tashqari, markazga yaqin.",
+  "level": "B2"
+ },
+ {
+  "word": "consequently",
+  "transcription": "/ˈkɒnsɪkwəntli/",
+  "translation_uz": "natijada, shuning uchun",
+  "example_en": "He didn't study; consequently, he failed.",
+  "example_uz": "U o'qimadi, natijada imtihondan yiqildi.",
+  "level": "B2"
+ },
+ {
+  "word": "approximately",
+  "transcription": "/əˈprɒksɪmətli/",
+  "translation_uz": "taxminan",
+  "example_en": "The trip takes approximately two hours.",
+  "example_uz": "Safar taxminan ikki soat davom etadi.",
+  "level": "B2"
+ },
+ {
+  "word": "predominantly",
+  "transcription": "/prɪˈdɒmɪnəntli/",
+  "translation_uz": "asosan, ko'pincha",
+  "example_en": "The audience was predominantly young.",
+  "example_uz": "Tomoshabinlar asosan yoshlar edi.",
+  "level": "B2"
+ },
+ {
+  "word": "seemingly",
+  "transcription": "/ˈsiːmɪŋli/",
+  "translation_uz": "tashqaridan qaraganda, go'yo",
+  "example_en": "It was a seemingly simple question.",
+  "example_uz": "Bu tashqaridan oddiy ko'ringan savol edi.",
+  "level": "B2"
+ },
+ {
+  "word": "merely",
+  "transcription": "/ˈmɪəli/",
+  "translation_uz": "shunchaki, faqat",
+  "example_en": "It was merely a joke.",
+  "example_uz": "Bu shunchaki hazil edi.",
+  "level": "B2"
+ },
+ {
+  "word": "arguably",
+  "transcription": "/ˈɑːɡjuəbli/",
+  "translation_uz": "ehtimol, deyish mumkinki",
+  "example_en": "He is arguably the best player in the team.",
+  "example_uz": "U, ehtimol, jamoadagi eng yaxshi o'yinchi.",
+  "level": "B2"
+ },
+ {
+  "word": "whereas",
+  "transcription": "/ˌweərˈæz/",
+  "translation_uz": "holbuki, -sa, ...esa",
+  "example_en": "I like tea, whereas my wife prefers coffee.",
+  "example_uz": "Men choyni yoqtiraman, xotinim esa qahvani afzal ko'radi.",
+  "level": "B2"
+ },
+ {
+  "word": "thereby",
+  "transcription": "/ˌðeəˈbaɪ/",
+  "translation_uz": "shu orqali, shu tariqa",
+  "example_en": "He saved money, thereby avoiding debt.",
+  "example_uz": "U pul tejadi va shu tariqa qarzdan qutuldi.",
+  "level": "B2"
+ }
+]

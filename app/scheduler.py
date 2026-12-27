@@ -1,0 +1,81 @@
+"""Kunlik eslatmalar.
+
+Har daqiqada bitta vazifa ishlaydi va bazadagi holatga qarab qaror qiladi. Bazada
+`last_morning_sent` / `last_evening_sent` saqlangani uchun bot qayta ishga
+tushganda eslatmalar o'zi tiklanadi va bir kunda takror yuborilmaydi.
+"""
+import logging
+from datetime import datetime, timezone
+
+from aiogram import Bot
+from apscheduler.schedulers.asyncio import AsyncIOScheduler
+
+from . import keyboards as K
+from . import texts as T
+from .common import local_now, today_plan
+from .db import DB
+from .safe_send import safe_send
+
+log = logging.getLogger(__name__)
+
+
+def due_reminders(user, now: datetime, evening_time: str) -> list[str]:
+    """Hozir qaysi eslatmalar vaqti kelgan (hali yuborilmagan)."""
+    hm = now.strftime("%H:%M")
+    today = now.date().isoformat()
+    kinds = []
+    if hm >= user["remind_time"] and user["last_morning_sent"] != today:
+        kinds.append("morning")
+    if (user["remind_time"] < evening_time and hm >= evening_time
+            and user["last_evening_sent"] != today):
+        kinds.append("evening")
+    return kinds
+
+
+async def process_user(bot: Bot, db: DB, user, evening_time: str, now: datetime | None = None) -> str | None:
+    """Bitta foydalanuvchi uchun eslatma. Yuborilgan eslatma turini qaytaradi."""
+    now = now or local_now(user["tz"])
+    kinds = due_reminders(user, now, evening_time)
+    if not kinds:
+        return None
+    uid = user["user_id"]
+    day = now.date()
+    due, new = today_plan(db, uid, day)
+
+    if "morning" in kinds:
+        if not db.claim_reminder(uid, "last_morning_sent", day):
+            return None
+        if "evening" in kinds:
+            # Bot kechgacha ishlamagan bo'lsa: bitta eslatma yetarli.
+            db.claim_reminder(uid, "last_evening_sent", day)
+        if due + new == 0:
+            return None
+        ok = await safe_send(bot, db, uid, T.REMIND_MORNING.format(due=due, new=new),
+                             reply_markup=K.start_today())
+        return "morning" if ok else None
+
+    if not db.claim_reminder(uid, "last_evening_sent", day):
+        return None
+    if due + new == 0:
+        return None
+    ok = await safe_send(bot, db, uid, T.REMIND_EVENING.format(due=due, new=new),
+                         reply_markup=K.start_today())
+    return "evening" if ok else None
+
+
+async def tick(bot: Bot, db: DB, evening_time: str) -> None:
+    for user in db.active_users():
+        try:
+            await process_user(bot, db, user, evening_time)
+        except Exception:
+            log.exception("Eslatmada xato, foydalanuvchi %s", user["user_id"])
+
+
+def setup_scheduler(bot: Bot, db: DB, evening_time: str) -> AsyncIOScheduler:
+    sched = AsyncIOScheduler(timezone="UTC")
+    sched.add_job(
+        tick, "interval", seconds=60, args=(bot, db, evening_time),
+        next_run_time=datetime.now(timezone.utc), max_instances=1, coalesce=True,
+        misfire_grace_time=30, id="reminders", replace_existing=True,
+    )
+    return sched

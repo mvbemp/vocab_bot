@@ -1,0 +1,15 @@
+[Unit]
+Description=Ingliz tili so'zlari Telegram boti
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=vocabbot
+WorkingDirectory=/opt/vocab_bot
+ExecStart=/opt/vocab_bot/.venv/bin/python -m app.main
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
