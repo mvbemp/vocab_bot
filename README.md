@@ -69,6 +69,20 @@ pytest -q
 
 Server sifatida Ubuntu 22.04/24.04 VPS misol qilib olingan. Quyidagi ikki usuldan birini tanlang.
 
+### Bepul server: Oracle Cloud "Always Free" + bitta buyruq
+
+1. https://www.oracle.com/cloud/free/ da akkaunt oching (karta faqat tasdiqlash uchun, pul yechilmaydi).
+2. *Compute → Instances → Create instance*: obraz **Ubuntu 24.04**, shakl **VM.Standard.A1.Flex**
+   (yoki E2.1.Micro), *Add SSH keys* bo'limiga `~/.ssh/vocab_bot_deploy.pub` mazmunini qo'ying.
+3. *Networking → Virtual cloud network → Security List → Add Ingress Rules*: manba `0.0.0.0/0`,
+   TCP portlar `80,443`.
+4. Kompyuterda (bot lokal ishlayotgan bo'lsa, avval to'xtating):
+   ```bash
+   COPY_DB=1 scripts/deploy.sh <server-ip>
+   ```
+   Skript Docker'ni o'rnatadi, fayllar va bazani ko'chiradi, HTTPS (Caddy + bepul `<ip>.sslip.io`)
+   bilan ishga tushiradi. Yangilash uchun keyin shunchaki `scripts/deploy.sh <server-ip>`.
+
 ### A usul: Docker (eng oson)
 
 ```bash
