@@ -9,3 +9,6 @@ storage/
 *.db-wal
 *.db-shm
 wordlists/
+
+# Telegram Serverless: tayyor ovozlar skript bilan yaratiladi (scripts/gen_audio.py)
+serverless/webapp/a/

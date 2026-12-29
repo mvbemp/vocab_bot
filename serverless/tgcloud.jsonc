@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json",
+  // Mini App: webapp/index.html + tayyor ovoz fayllari (webapp/a/*.mp3)
+  "static": {
+    "source": "webapp",
+    "headers": [
+      { "path": "/a/*", "set": { "Cache-Control": "public, max-age=604800" } },
+      { "path": "/index.html", "set": { "Cache-Control": "no-cache" } }
+    ]
+  },
+  // Eslatmalar har daqiqada tekshiriladi (vaqt mintaqasi kodda hisoblanadi; cron — UTC)
+  "schedules": {
+    "reminders": { "task": "reminders", "cron": "* * * * *" }
+  }
+}

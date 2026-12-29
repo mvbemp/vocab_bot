@@ -99,7 +99,8 @@ class TelegramBackup:
                 return False
             data = self._snapshot()
             stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-            caption = f"💾 Bot bazasi · {stamp}\nBu xabarni o'chirmang va mahkamdan olmang."
+            caption = (f"💾 Bot bazasi (zaxira) · {stamp}\n"
+                       "Natijalaringiz shu faylda saqlanadi — xabarni o'chirmang va mahkamdan olmang.")
             doc = BufferedInputFile(data, filename=FILENAME)
             if self.message_id:
                 try:
@@ -116,7 +117,7 @@ class TelegramBackup:
                 self.message_id = msg.message_id
                 await self.bot.pin_chat_message(self.chat_id, msg.message_id,
                                                 disable_notification=True)
-            if self.archive_day != today:
+            if self.archive_day != today and self.chat_id < 0:  # arxiv faqat kanal/guruhda
                 # kunlik tarix nusxasi (mahkamlanmaydi)
                 await self.bot.send_document(
                     self.chat_id, BufferedInputFile(data, filename=f"archive-{today}.db.gz"),
